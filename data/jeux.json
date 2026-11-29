@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T13:45:00+01:00",
+ "maj": "2026-11-29T13:50:00+01:00",
  "offres": [
   {
    "id": "falloutnv",
@@ -51,7 +51,7 @@
    "prix": "16,99 €",
    "fin": "2026-11-30T15:00:00+01:00",
    "finTxt": "Jusqu'au 30 nov. 15h",
-   "nouveau": true,
+   "nouveau": false,
    "desc": "RPG de survie zombie au tour par tour, offert à garder sur GOG pour le Black Friday.",
    "conditions": "Compte GOG gratuit.",
    "pieges": [
@@ -190,37 +190,36 @@
    "source": ""
   },
   {
-   "id": "tinystickertale",
    "cat": "jeu",
-   "titre": "A Tiny Sticker Tale (Android)",
-   "plateforme": "android",
    "via": "",
-   "genre": "Aventure puzzle",
    "tags": [
     "Solo",
-    "Mobile"
+    "À garder",
+    "Open world"
    ],
    "acces": "direct",
    "rarete": "rar",
    "gratuit": true,
-   "prix": "3,99 $",
-   "fin": "2026-12-04T00:59:00+01:00",
-   "finTxt": "Jusqu'au 3 déc. 23h59 (heure UK)",
+   "fin": "2026-12-15T00:00:00+01:00",
    "nouveau": true,
-   "desc": "Jolie petite aventure où tu décolles et recolles des autocollants pour résoudre des énigmes, offerte sur mobile.",
    "conditions": "",
-   "pieges": [
-    "Lien de recherche : prends bien le jeu d'Ogre Pixel affiché à 0 €"
-   ],
+   "pieges": [],
+   "fiabilite": "Confirmé (Screen Rant)",
+   "source": "https://screenrant.com/steam-open-world-free-game-december-2026/",
+   "emoji": "",
+   "id": "ruinsfortress",
+   "titre": "Ruins to Fortress",
+   "plateforme": "steam",
+   "genre": "Survie open world pixel",
+   "prix": "6,99 $ dès le 15 déc.",
+   "finTxt": "Gratuit à garder si ajouté avant le 15 déc.",
+   "desc": "Survie/construction en monde ouvert pixel art : reconstruis une forteresse à partir de ruines. Gratuit en accès anticipé, il deviendra payant à la sortie 1.0 le 15 déc. ; ceux qui l'ont ajouté avant le gardent.",
    "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "Choisis A Tiny Sticker Tale",
-    "Installe-le tant qu'il est à 0 €"
+    "Ouvre la page Steam",
+    "« Ajouter à la bibliothèque » / « Jouer » avant le 15 déc."
    ],
-   "fiabilite": "Vérifié (newsletter Burnt & Toast)",
-   "lien": "https://play.google.com/store/search?q=A%20Tiny%20Sticker%20Tale&c=apps",
-   "source": "https://buttondown.com/DealsBurntAndToast/archive/free-bread-and-fred-ends-thu-4pm-14-more/",
-   "avis": "Très bien noté, court et mignon : bon jeu de pause."
+   "lien": "https://store.steampowered.com/app/2585860/Ruins_To_Fortress/",
+   "avis": "À ajouter maintenant : ça ne coûte rien et ça deviendra payant."
   },
   {
    "cat": "jeu",
@@ -384,6 +383,39 @@
     "À garder"
    ],
    "source": "https://worthplaying.com/article/2026/11/19/news/151480-mark-of-the-deep-free-on-epic-games-store-bread-fred-and-firestone-idle-clicker-online-rpg-next-week/"
+  },
+  {
+   "id": "tinystickertale",
+   "cat": "jeu",
+   "titre": "A Tiny Sticker Tale (Android)",
+   "plateforme": "android",
+   "via": "",
+   "genre": "Aventure puzzle",
+   "tags": [
+    "Solo",
+    "Mobile"
+   ],
+   "acces": "direct",
+   "rarete": "rar",
+   "gratuit": true,
+   "prix": "3,99 $",
+   "fin": "2026-12-04T00:59:00+01:00",
+   "finTxt": "Jusqu'au 3 déc. 23h59 (heure UK)",
+   "nouveau": false,
+   "desc": "Jolie petite aventure où tu décolles et recolles des autocollants pour résoudre des énigmes, offerte sur mobile.",
+   "conditions": "",
+   "pieges": [
+    "Lien de recherche : prends bien le jeu d'Ogre Pixel affiché à 0 €"
+   ],
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "Choisis A Tiny Sticker Tale",
+    "Installe-le tant qu'il est à 0 €"
+   ],
+   "fiabilite": "Vérifié (newsletter Burnt & Toast)",
+   "lien": "https://play.google.com/store/search?q=A%20Tiny%20Sticker%20Tale&c=apps",
+   "source": "https://buttondown.com/DealsBurntAndToast/archive/free-bread-and-fred-ends-thu-4pm-14-more/",
+   "avis": "Très bien noté, court et mignon : bon jeu de pause."
   },
   {
    "cat": "code",
@@ -981,103 +1013,397 @@
    "source": ""
   },
   {
-   "id": "gala-nov28",
-   "cat": "cle",
-   "titre": "IndieGala : My Darkest Witch, ANCIENT EVIL, Last Room",
-   "plateforme": "gala",
-   "via": "IndieGala",
-   "genre": "Indés (horreur, aventure)",
+   "cat": "pack",
+   "via": "",
    "tags": [
-    "Solo",
-    "Horreur"
+    "DLC"
    ],
    "acces": "direct",
    "rarete": "com",
    "gratuit": true,
-   "prix": "jusqu'à 29,99 $",
-   "fin": null,
-   "finTxt": "Durée non précisée",
+   "fin": "2026-12-14T23:59:00+01:00",
    "nouveau": true,
-   "desc": "Trois nouveaux petits jeux à garder dans la page Freebies d'IndieGala.",
-   "conditions": "Compte IndieGala gratuit ; jeux dans le client/bibliothèque IndieGala.",
-   "pieges": [
-    "Ce sont des jeux indés modestes"
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "GamerPower",
+   "source": "https://drophunter.app/free-games",
+   "emoji": "",
+   "id": "sims4maker",
+   "titre": "Les Sims 4 – Maker Packs gratuits",
+   "plateforme": "ea",
+   "genre": "Simulation",
+   "prix": "Packs payants",
+   "finTxt": "Jusqu'au 14 déc.",
+   "desc": "Packs « Maker » des Sims 4 offerts (Les Sims 4 est lui-même gratuit).",
+   "etapes": [
+    "Ouvre l'EA app / la page",
+    "Récupère les packs à 0 €"
    ],
+   "lien": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs",
+   "avis": "Hors de tes genres, mais gratuit."
+  },
+  {
+   "cat": "cle",
+   "via": "IndieGala",
+   "tags": [
+    "Solo"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "Compte IndieGala gratuit.",
+   "pieges": [],
+   "fiabilite": "GamerPower",
+   "source": "https://drophunter.app/free-games",
+   "emoji": "",
+   "id": "mysterioushouse",
+   "titre": "Mysterious House (IndieGala)",
+   "plateforme": "gala",
+   "genre": "Aventure / horreur",
+   "prix": "0,99 $",
+   "finTxt": "Durée non précisée",
+   "desc": "Nouveau petit jeu à garder dans les freebies IndieGala (depuis le 27 nov.).",
    "etapes": [
     "Ouvre freebies.indiegala.com",
     "Connecte-toi",
-    "Clique sur le jeu puis « Add to library »"
+    "« Add to library »"
    ],
-   "fiabilite": "Vérifié (newsletter Burnt & Toast)",
    "lien": "https://freebies.indiegala.com",
-   "source": "https://buttondown.com/DealsBurntAndToast/archive/free-bread-and-fred-ends-thu-4pm-14-more/",
-   "avis": "Last Room est le plus intéressant (valeur 29,99 $). À prendre en passant."
+   "avis": "Tout petit jeu, à prendre si tu passes sur IndieGala."
   },
   {
-   "id": "watersort",
    "cat": "jeu",
-   "titre": "Water Sort – Color Puzzle Pro (Android)",
-   "plateforme": "android",
    "via": "",
-   "rarete": "com",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
    "acces": "direct",
+   "rarete": "com",
    "gratuit": true,
-   "prix": "3,29 €",
-   "fin": "2026-11-28T23:59:00+01:00",
-   "finTxt": "Jusqu'au 28 nov.",
-   "nouveau": false,
-   "desc": "Jeu Android normalement payant (3,29 €), gratuit à garder sur le Play Store pour un temps limité.",
+   "fin": null,
+   "nouveau": true,
    "conditions": "",
    "pieges": [
     "Vérifie que le prix affiché est bien 0 € avant d'installer"
    ],
+   "fiabilite": "9to5Toys",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "falltopia",
+   "titre": "Falltopia Plus: Epic Space RPG (Android)",
+   "plateforme": "android",
+   "genre": "Shoot'em up spatial RPG",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
    "etapes": [
-    "Page Play Store",
+    "Ouvre le lien sur ton téléphone",
     "« Installer » (affiché 0 €)"
    ],
-   "fiabilite": "Officiel",
-   "lien": "https://play.google.com/store/apps/details?id=com.IQPuzzlesGames.WaterSortColorPuzzlePro",
-   "source": "https://www.techbook.de/mobile-lifestyle/apps/donnappstag-gratis-apps-android-kw47-2026",
-   "avis": "Prends-le sur ton téléphone : il reste dans ta bibliothèque Play Store même après.",
-   "emoji": "",
-   "genre": "Puzzle",
+   "lien": "https://play.google.com/store/apps/details?id=com.thp013.idle.space.shooter.rpg",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
    "tags": [
     "Mobile",
     "À garder"
-   ]
-  },
-  {
-   "id": "wordssearch",
-   "cat": "jeu",
-   "titre": "Words Search – Word Puzzles (Android)",
-   "plateforme": "android",
-   "via": "",
-   "rarete": "com",
+   ],
    "acces": "direct",
+   "rarete": "com",
    "gratuit": true,
-   "prix": "2,69 €",
-   "fin": "2026-11-28T23:59:00+01:00",
-   "finTxt": "Jusqu'au 28 nov.",
-   "nouveau": false,
-   "desc": "Jeu Android normalement payant (2,69 €), gratuit à garder sur le Play Store pour un temps limité.",
+   "fin": null,
+   "nouveau": true,
    "conditions": "",
    "pieges": [
     "Vérifie que le prix affiché est bien 0 € avant d'installer"
    ],
+   "fiabilite": "9to5Toys",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "guardianwar",
+   "titre": "Guardian War: Ultimate Edition (Android)",
+   "plateforme": "android",
+   "genre": "RPG action",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
    "etapes": [
-    "Page Play Store",
+    "Ouvre le lien sur ton téléphone",
     "« Installer » (affiché 0 €)"
    ],
-   "fiabilite": "Officiel",
-   "lien": "https://play.google.com/store/apps/details?id=com.smartgames.word.puzzle.block.crush",
-   "source": "https://www.techbook.de/mobile-lifestyle/apps/donnappstag-gratis-apps-android-kw47-2026",
-   "avis": "Prends-le sur ton téléphone : il reste dans ta bibliothèque Play Store même après.",
-   "emoji": "",
-   "genre": "Mots",
+   "lien": "https://play.google.com/store/apps/details?id=com.zitga.guardian.war.premium.action.rpg.adventure.games",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
    "tags": [
     "Mobile",
     "À garder"
-   ]
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "9to5Toys",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "blackborder2",
+   "titre": "Black Border 2 (Android)",
+   "plateforme": "android",
+   "genre": "Simulation de douane",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.bitzooma.blackborder2",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "9to5Toys",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "blackborder",
+   "titre": "Black Border Patrol Simulator (Android)",
+   "plateforme": "android",
+   "genre": "Simulation de douane",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.bitzooma.blackborder",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "9to5Toys",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "lastsurvivor",
+   "titre": "Last Survivor: Survival Pro (Android)",
+   "plateforme": "android",
+   "genre": "Survie zombie",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.gemjam.last.survivor.zombie.survival.games.apocalypse.rpg.open.world.adventure.action.shooting.pro",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder",
+    "Multijoueur",
+    "FPS"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "9to5Toys",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "gunsatdawn",
+   "titre": "Guns at Dawn: Shooter Online (Android)",
+   "plateforme": "android",
+   "genre": "Shooter multijoueur",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.generagames.gunsatdawn.shooter",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "9to5Toys",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "liveordiezombie",
+   "titre": "Live or Die: Zombie Survival (Pro) (Android)",
+   "plateforme": "android",
+   "genre": "Survie zombie",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.survival",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "9to5Toys",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "survivalisland2",
+   "titre": "Survival Island: EVO 2 PRO (Android)",
+   "plateforme": "android",
+   "genre": "Survie",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.siepro",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "9to5Toys",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "infinitydungeon2vip",
+   "titre": "Infinity Dungeon 2! (VIP) (Android)",
+   "plateforme": "android",
+   "genre": "RPG dungeon",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.zabob.infinitydungeon2vip",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "9to5Toys",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "liveordiepro",
+   "titre": "Live or Die 1: Survival Pro (pgstudio) (Android)",
+   "plateforme": "android",
+   "genre": "Survie zombie",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
   },
   {
    "cat": "pack",
@@ -1457,6 +1783,39 @@
    "emoji": "",
    "id": "dbd100k",
    "titre": "Dead by Daylight – 100 000 Bloodpoints"
+  },
+  {
+   "id": "gala-nov28",
+   "cat": "cle",
+   "titre": "IndieGala : My Darkest Witch, ANCIENT EVIL, Last Room",
+   "plateforme": "gala",
+   "via": "IndieGala",
+   "genre": "Indés (horreur, aventure)",
+   "tags": [
+    "Solo",
+    "Horreur"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "jusqu'à 29,99 $",
+   "fin": null,
+   "finTxt": "Durée non précisée",
+   "nouveau": false,
+   "desc": "Trois nouveaux petits jeux à garder dans la page Freebies d'IndieGala.",
+   "conditions": "Compte IndieGala gratuit ; jeux dans le client/bibliothèque IndieGala.",
+   "pieges": [
+    "Ce sont des jeux indés modestes"
+   ],
+   "etapes": [
+    "Ouvre freebies.indiegala.com",
+    "Connecte-toi",
+    "Clique sur le jeu puis « Add to library »"
+   ],
+   "fiabilite": "Vérifié (newsletter Burnt & Toast)",
+   "lien": "https://freebies.indiegala.com",
+   "source": "https://buttondown.com/DealsBurntAndToast/archive/free-bread-and-fred-ends-thu-4pm-14-more/",
+   "avis": "Last Room est le plus intéressant (valeur 29,99 $). À prendre en passant."
   },
   {
    "cat": "jeu",
@@ -2700,35 +3059,215 @@
    "titre": "Packs cadeaux : Aniimo, Reverse: 1999, Arknights: Endfield, Neverwinter, Crystal Saga Nova"
   },
   {
-   "id": "steamf2pthanks",
    "cat": "essai",
-   "titre": "+4 nouveaux gratuits Steam (Terminus: Day Zero, Might and Magic: The Card Game, Amber Eyes, Lavender's Potion Shop)",
-   "plateforme": "steam",
    "via": "",
-   "genre": "Divers",
    "tags": [
-    "Free-to-play"
+    "Retiré bientôt"
    ],
    "acces": "direct",
    "rarete": "com",
    "gratuit": false,
-   "prix": "0 €",
-   "fin": null,
-   "finTxt": "Gratuits en permanence",
+   "fin": "2026-11-30T23:59:00+01:00",
    "nouveau": true,
-   "desc": "Quatre jeux sortis gratuitement sur Steam pour Thanksgiving, dont un jeu de cartes Ubisoft.",
-   "conditions": "Free-to-play (pas une promo à garder).",
-   "pieges": [
-    "Jeux gratuits en permanence, pas d'urgence"
-   ],
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Confirmé (Screen Rant)",
+   "source": "https://screenrant.com/steam-2-free-games-leaving-november-30-2026/",
+   "emoji": "",
+   "id": "demonsighting",
+   "titre": "Demon Sighting",
+   "plateforme": "steam",
+   "genre": "Action / horreur",
+   "prix": "Gratuit",
+   "finTxt": "Retiré de Steam le 30 nov.",
+   "desc": "Jeu gratuit du studio Dreamer's Anvil (comme Missile Input) retiré de Steam fin novembre : ajouté à ta bibliothèque avant = gardé.",
    "etapes": [
-    "Cherche le jeu sur Steam",
-    "Clique sur « Jouer »"
+    "Page Steam",
+    "« Jouer » / « Ajouter à la bibliothèque » avant le 30 nov."
    ],
-   "fiabilite": "Article ScreenRant du 26 nov.",
-   "lien": "https://store.steampowered.com/search/?term=Terminus%20Day%20Zero",
-   "source": "https://screenrant.com/steam-4-free-games-thanksgiving-2026/",
-   "avis": "Rien d'indispensable ; Might and Magic: The Card Game si tu aimes les cartes."
+   "lien": "https://store.steampowered.com/app/1697310/Demon_Sighting/",
+   "avis": "Petit jeu, mais ajoute-le avant qu'il disparaisse."
+  },
+  {
+   "cat": "essai",
+   "via": "",
+   "tags": [
+    "Solo"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Screen Rant / ComicBook",
+   "source": "https://screenrant.com/steam-free-10-rated-game-november-2026-keep-forever/",
+   "emoji": "",
+   "id": "jackpotcrash",
+   "titre": "Jackpot Crash Course",
+   "plateforme": "steam",
+   "genre": "Course / casse",
+   "prix": "Gratuit",
+   "finTxt": "Permanent",
+   "desc": "Petit jeu solo très bien noté, gratuit à télécharger et à garder sur Steam.",
+   "etapes": [
+    "Page Steam",
+    "« Jouer »"
+   ],
+   "lien": "https://store.steampowered.com/app/3639010/Jackpot_Crash_Course/",
+   "avis": "Gratuit et très bien noté, ça vaut 10 minutes."
+  },
+  {
+   "cat": "essai",
+   "via": "",
+   "tags": [
+    "Solo"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Nouveau F2P",
+   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
+   "emoji": "",
+   "id": "fawe",
+   "titre": "Fawe (devenu free-to-play)",
+   "plateforme": "steam",
+   "genre": "RPG fantasy",
+   "prix": "Gratuit",
+   "finTxt": "Permanent",
+   "desc": "RPG fantasy passé free-to-play le 23 nov. (un DLC « Fawe Gold » payant existe).",
+   "etapes": [
+    "Page Steam",
+    "« Jouer »"
+   ],
+   "lien": "https://store.steampowered.com/app/3528300/Fawe/",
+   "avis": "Le plus intéressant des nouveaux gratuits de la semaine."
+  },
+  {
+   "cat": "essai",
+   "via": "",
+   "tags": [
+    "Solo"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Nouveau F2P",
+   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
+   "emoji": "",
+   "id": "elisainn",
+   "titre": "Elisa: the Innkeeper (devenu gratuit)",
+   "plateforme": "steam",
+   "genre": "Visual novel",
+   "prix": "Gratuit",
+   "finTxt": "Permanent",
+   "desc": "Petit jeu narratif passé gratuit pour toujours sur Steam.",
+   "etapes": [
+    "Page Steam",
+    "« Jouer »"
+   ],
+   "lien": "https://store.steampowered.com/app/576400/Elisa_the_Innkeeper/",
+   "avis": "Bonus bibliothèque."
+  },
+  {
+   "cat": "essai",
+   "via": "",
+   "tags": [
+    "Solo",
+    "Horreur"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Nouveau F2P",
+   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
+   "emoji": "",
+   "id": "sujeto124",
+   "titre": "Sujeto 124: El hombre de traje (devenu gratuit)",
+   "plateforme": "steam",
+   "genre": "Horreur",
+   "prix": "Gratuit",
+   "finTxt": "Permanent",
+   "desc": "Jeu d'horreur passé gratuit pour toujours sur Steam.",
+   "etapes": [
+    "Page Steam",
+    "« Jouer »"
+   ],
+   "lien": "https://store.steampowered.com/app/2416260/Sujeto_124_El_hombre_de_traje/",
+   "avis": "Petit horreur indé gratuit."
+  },
+  {
+   "cat": "essai",
+   "via": "",
+   "tags": [
+    "Solo"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": null,
+   "nouveau": true,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Nouveau F2P",
+   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
+   "emoji": "",
+   "id": "elena",
+   "titre": "Elena (devenu gratuit)",
+   "plateforme": "steam",
+   "genre": "Aventure / énigmes",
+   "prix": "Gratuit",
+   "finTxt": "Permanent",
+   "desc": "Aventure à énigmes passée gratuite pour toujours sur Steam.",
+   "etapes": [
+    "Page Steam",
+    "« Jouer »"
+   ],
+   "lien": "https://store.steampowered.com/app/513860/Elena/",
+   "avis": "Bonus bibliothèque."
+  },
+  {
+   "id": "missileinput",
+   "cat": "essai",
+   "titre": "Missile Input",
+   "plateforme": "steam",
+   "via": "",
+   "rarete": "com",
+   "acces": "direct",
+   "gratuit": false,
+   "prix": "Gratuit",
+   "fin": "2026-11-30T23:59:00+01:00",
+   "finTxt": "Retiré de Steam le 30 nov.",
+   "nouveau": false,
+   "desc": "Tu pilotes des missiles anti-aériens contre une invasion alien en tapant vite au clavier. Le dev retire le jeu fin novembre : ajouté avant = gardé.",
+   "conditions": "",
+   "pieges": [],
+   "etapes": [
+    "Cherche Missile Input sur Steam",
+    "« Ajouter à la bibliothèque »"
+   ],
+   "fiabilite": "Confirmé (Screen Rant)",
+   "lien": "https://store.steampowered.com/app/1871450/Missile_Input/",
+   "avis": "Petit concept original, ajoute-le avant qu'il disparaisse.",
+   "emoji": "",
+   "genre": "Shooter de frappe au clavier",
+   "tags": [
+    "Retiré bientôt"
+   ],
+   "source": "https://screenrant.com/steam-2-free-games-leaving-november-30-2026/"
   },
   {
    "cat": "pack",
@@ -2761,6 +3300,37 @@
    "plateforme": "steam",
    "id": "deltaforcerally",
    "titre": "Delta Force – événement « Rally » (récompenses en escouade)"
+  },
+  {
+   "id": "steamf2pthanks",
+   "cat": "essai",
+   "titre": "+4 nouveaux gratuits Steam (Terminus: Day Zero, Might and Magic: The Card Game, Amber Eyes, Lavender's Potion Shop)",
+   "plateforme": "steam",
+   "via": "",
+   "genre": "Divers",
+   "tags": [
+    "Free-to-play"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "prix": "0 €",
+   "fin": null,
+   "finTxt": "Gratuits en permanence",
+   "nouveau": false,
+   "desc": "Quatre jeux sortis gratuitement sur Steam pour Thanksgiving, dont un jeu de cartes Ubisoft.",
+   "conditions": "Free-to-play (pas une promo à garder).",
+   "pieges": [
+    "Jeux gratuits en permanence, pas d'urgence"
+   ],
+   "etapes": [
+    "Cherche le jeu sur Steam",
+    "Clique sur « Jouer »"
+   ],
+   "fiabilite": "Article ScreenRant du 26 nov.",
+   "lien": "https://store.steampowered.com/search/?term=Terminus%20Day%20Zero",
+   "source": "https://screenrant.com/steam-4-free-games-thanksgiving-2026/",
+   "avis": "Rien d'indispensable ; Might and Magic: The Card Game si tu aimes les cartes."
   },
   {
    "cat": "code",
@@ -3124,36 +3694,6 @@
    "tags": [
     "Multijoueur",
     "Nouveau F2P"
-   ],
-   "source": ""
-  },
-  {
-   "id": "missileinput",
-   "cat": "essai",
-   "titre": "Missile Input",
-   "plateforme": "steam",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": false,
-   "prix": "Gratuit",
-   "fin": null,
-   "finTxt": "Retiré de Steam fin nov.",
-   "nouveau": false,
-   "desc": "Tu pilotes des missiles anti-aériens contre une invasion alien en tapant vite au clavier. Le dev retire le jeu fin novembre : ajouté avant = gardé.",
-   "conditions": "À vérifier",
-   "pieges": [],
-   "etapes": [
-    "Cherche Missile Input sur Steam",
-    "« Ajouter à la bibliothèque »"
-   ],
-   "fiabilite": "",
-   "lien": "https://webtekno.com/bu-oyun-cok-yakinda-steam-kaldirilacak-h228517.html",
-   "avis": "Petit concept original, ajoute-le avant qu'il disparaisse.",
-   "emoji": "",
-   "genre": "Shooter de frappe au clavier",
-   "tags": [
-    "À vérifier"
    ],
    "source": ""
   },
@@ -4177,6 +4717,36 @@
     "Site connu"
    ],
    "source": "https://drophunter.app/drops"
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Abonnement requis"
+   ],
+   "acces": "condition",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": "2027-01-04T23:59:00+01:00",
+   "nouveau": true,
+   "conditions": "Abonnement PS Plus actif requis (et une PS4/PS5).",
+   "pieges": [],
+   "fiabilite": "Officiel",
+   "source": "https://nexorift.blogspot.com/2026/11/free-games-to-claim-this-week-nov-27-2026.html",
+   "emoji": "",
+   "id": "psplusdec",
+   "titre": "PS Plus décembre : Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+   "plateforme": "ps",
+   "genre": "Multi",
+   "prix": "~120 € au total",
+   "finTxt": "Du 1er déc. au 4 jan.",
+   "desc": "Les jeux PS Plus du mois de décembre, à ajouter à ta bibliothèque PlayStation.",
+   "etapes": [
+    "À partir du 1er déc. : PlayStation Store > PS Plus",
+    "Ajoute chaque jeu à ta bibliothèque"
+   ],
+   "lien": "https://www.playstation.com/fr-fr/ps-plus/whats-new/",
+   "avis": "Seulement si tu as une PlayStation et PS Plus."
   },
   {
    "cat": "essai",
