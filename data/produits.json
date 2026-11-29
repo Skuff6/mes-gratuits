@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T13:40:00+01:00",
+ "maj": "2026-11-29T13:30:00+01:00",
  "offres": [
   {
    "id": "purina-one-protein-extra-chat-wamiz",
@@ -310,6 +310,44 @@
    "sansCarte": true,
    "source": "https://www.mesechantillonsgratuits.fr/echantillons-gratuits/animaux/chaussettes-gratuites-aux-couleurs-des-chiens-guides-commandez-votre-paire/",
    "livre": true
+  },
+  {
+   "id": "smyths-catalogue-noel-2026",
+   "acces": "direct",
+   "livre": true,
+   "rayon": "jouets",
+   "type": "cadeau",
+   "titre": "Catalogue de Noël Smyths Toys (≈300 pages) envoyé gratuitement chez toi",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €, envoi par La Poste",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 catalogue papier",
+   "contenu": [
+    "1 catalogue papier de Noël 2026 Smyths Toys (environ 300 pages : jouets, LEGO, jeux de société…)"
+   ],
+   "pieges": [
+    "C'est un catalogue, pas un jouet",
+    "Vérifie les cases newsletter avant de valider",
+    "Si on te demande une carte bancaire, abandonne"
+   ],
+   "etapes": [
+    "Ouvre la page Demande de catalogue de Smyths Toys",
+    "Remplis ton nom et ton adresse",
+    "Valide et attends le courrier"
+   ],
+   "fin": null,
+   "finTxt": "Selon stock (pas de date de fin)",
+   "nouveau": true,
+   "desc": "Smyths Toys envoie par la poste son gros catalogue de Noël papier, gratuit, pour faire ta liste ou des idées cadeaux.",
+   "conditions": "Formulaire avec adresse postale, gratuit et sans achat.",
+   "lien": "https://www.smythstoys.com/fr/fr-fr/demande-de-catalogue",
+   "source": "https://www.mesechantillonsgratuits.fr/echantillons-gratuits/echantillon-gratuit-bebe/catalogue-smyths-toys-noel-recevez-gratuitement-le-catalogue-de-jouets-chez-vous/",
+   "avis": "Pas indispensable, mais gratuit et livré : sympa pour les idées de cadeaux de Noël.",
+   "emoji": "📖",
+   "fiabilite": "Article Mes Échantillons Gratuits du 24/11 ; le lien redirige vers la page officielle Smyths (vérifié le 29/11)",
+   "prix": ""
   },
   {
    "id": "tabac",
@@ -5408,52 +5446,6 @@
    "resilier": "Depuis ton compte My Little Box, rubrique Abonnement, bouton Résilier (en un clic), une fois la box de janvier payée."
   },
   {
-   "id": "disney-club-hachette-colis-offerts",
-   "acces": "abonnement",
-   "livre": true,
-   "rayon": "culture",
-   "type": "box",
-   "titre": "Disney Club (Hachette) : premiers colis de livres Disney offerts, tu paies le port",
-   "rarete": "rar",
-   "gratuit": false,
-   "cout": "Frais de port seulement (environ 3,90 €)",
-   "coutNum": 3.9,
-   "sansCarte": false,
-   "qty": "1er colis offert (2 premiers colis selon l'offre repérée sur Dealabs le 27-28 nov.)",
-   "contenu": [
-    "Un classique Disney en édition collector (Le Roi Lion, La Belle et la Bête ou Aladdin au choix)",
-    "Une figurine Disney",
-    "Une histoire de Mickey et ses amis"
-   ],
-   "pieges": [
-    "N'oublie pas de te désabonner avant l'envoi du premier colis payant, sinon environ 16,90 €/mois",
-    "Carte bancaire demandée pour le port et la suite de la collection",
-    "Collection pensée pour les enfants : bien pour un cadeau de Noël",
-    "Le nombre de colis offerts (1 ou 2) est à vérifier sur la page avant de valider"
-   ],
-   "etapes": [
-    "Ouvre la page Disney Club de Hachette Collections",
-    "Choisis ton premier livre",
-    "Paie seulement les frais de port",
-    "Note tout de suite dans ton agenda la date pour résilier"
-   ],
-   "fin": null,
-   "finTxt": "Pas de date de fin affichée",
-   "nouveau": true,
-   "desc": "Hachette Collections offre le premier colis Disney Club (livre collector + figurine + histoire), tu ne paies que le port ; une offre repérée cette semaine annonce même les 2 premiers colis offerts.",
-   "conditions": "Abonnement sans engagement, livraison en France. Après les colis offerts : environ 16,90 €/mois port compris.",
-   "lien": "https://www.hachette-collections.com/fr-fr/collection-disney-club/",
-   "source": "https://www.dealabs.com/bons-plans/les-2-premiers-colis-offert-disney-club-3446721",
-   "avis": "Sympa pour faire un cadeau de Noël à un enfant presque gratuitement, à condition de résilier à temps.",
-   "emoji": "📚",
-   "fiabilite": "Site officiel Hachette Collections ; titre Dealabs du 27-28 nov. et fiche Toutes les Box (ancienne) : détails exacts à vérifier sur la page",
-   "prix": "16,90 €/mois",
-   "prixApres": "Environ 16,90 €/mois port compris",
-   "resilierLe": null,
-   "resilierTxt": "Avant l'envoi du premier colis payant (date dans ton espace client)",
-   "resilier": "Sans engagement : arrête la collection depuis ton espace client Hachette Collections ou en appelant le service client."
-  },
-  {
    "gratuit": false,
    "sansCarte": false,
    "nouveau": false,
@@ -5591,6 +5583,52 @@
    "resilierTxt": "avant 23 h 59 à la date affichée dans « Mon Menu »",
    "resilier": "Dans ton compte HelloFresh, Paramètres du plan, annule l'abonnement avant la date limite de « Mon Menu ».",
    "livre": true
+  },
+  {
+   "id": "disney-club-hachette-colis-offerts",
+   "acces": "abonnement",
+   "livre": true,
+   "rayon": "culture",
+   "type": "box",
+   "titre": "Disney Club (Hachette) : premiers colis de livres Disney offerts, tu paies le port",
+   "rarete": "rar",
+   "gratuit": false,
+   "cout": "Frais de port seulement (environ 3,90 €)",
+   "coutNum": 3.9,
+   "sansCarte": false,
+   "qty": "1er colis offert (2 premiers colis selon l'offre repérée sur Dealabs le 27-28 nov.)",
+   "contenu": [
+    "Un classique Disney en édition collector (Le Roi Lion, La Belle et la Bête ou Aladdin au choix)",
+    "Une figurine Disney",
+    "Une histoire de Mickey et ses amis"
+   ],
+   "pieges": [
+    "N'oublie pas de te désabonner avant l'envoi du premier colis payant, sinon environ 16,90 €/mois",
+    "Carte bancaire demandée pour le port et la suite de la collection",
+    "Collection pensée pour les enfants : bien pour un cadeau de Noël",
+    "Le nombre de colis offerts (1 ou 2) est à vérifier sur la page avant de valider"
+   ],
+   "etapes": [
+    "Ouvre la page Disney Club de Hachette Collections",
+    "Choisis ton premier livre",
+    "Paie seulement les frais de port",
+    "Note tout de suite dans ton agenda la date pour résilier"
+   ],
+   "fin": null,
+   "finTxt": "Pas de date de fin affichée",
+   "nouveau": false,
+   "desc": "Hachette Collections offre le premier colis Disney Club (livre collector + figurine + histoire), tu ne paies que le port ; une offre repérée cette semaine annonce même les 2 premiers colis offerts.",
+   "conditions": "Abonnement sans engagement, livraison en France. Après les colis offerts : environ 16,90 €/mois port compris.",
+   "lien": "https://www.hachette-collections.com/fr-fr/collection-disney-club/",
+   "source": "https://www.dealabs.com/bons-plans/les-2-premiers-colis-offert-disney-club-3446721",
+   "avis": "Sympa pour faire un cadeau de Noël à un enfant presque gratuitement, à condition de résilier à temps.",
+   "emoji": "📚",
+   "fiabilite": "Site officiel Hachette Collections ; titre Dealabs du 27-28 nov. et fiche Toutes les Box (ancienne) : détails exacts à vérifier sur la page",
+   "prix": "16,90 €/mois",
+   "prixApres": "Environ 16,90 €/mois port compris",
+   "resilierLe": null,
+   "resilierTxt": "Avant l'envoi du premier colis payant (date dans ton espace client)",
+   "resilier": "Sans engagement : arrête la collection depuis ton espace client Hachette Collections ou en appelant le service client."
   },
   {
    "acces": "abonnement",
@@ -12398,6 +12436,43 @@
    "livre": true
   },
   {
+   "id": "bose-quietcomfort-testerdesproduits",
+   "acces": "selection",
+   "livre": true,
+   "rayon": "tech",
+   "type": "test",
+   "titre": "Test : 3 casques Bose QuietComfort à tester (Tester des Produits)",
+   "rarete": "epi",
+   "gratuit": false,
+   "cout": "0 € si tu es choisi",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "3 casques au total",
+   "contenu": [
+    "1 casque Bose QuietComfort noir par testeur sélectionné"
+   ],
+   "pieges": [
+    "Seulement 3 places : très peu de chances",
+    "Il faut donner un avis après le test"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Tester des Produits",
+    "Inscris-toi au test Bose QuietComfort",
+    "Attends la sélection du 21 déc."
+   ],
+   "fin": "2026-12-21T00:00:00+01:00",
+   "finTxt": "Sélection le 21 déc. (inscris-toi avant)",
+   "nouveau": true,
+   "desc": "Tester des Produits fait tester 3 casques Bose QuietComfort, à garder selon l'article.",
+   "conditions": "Compte gratuit, sélection non garantie, avis demandé.",
+   "lien": "https://bonsplansmania.fr/go/test-bose-quietcomfort-testerdesproduits-decembre-2026",
+   "source": "https://bonsplansmania.fr/article/test-bose-quietcomfort-testerdesproduits-decembre-2026",
+   "avis": "Un casque à environ 300 € : ça coûte rien de tenter, mais 3 places seulement.",
+   "emoji": "🎧",
+   "fiabilite": "Article BonsPlansMania du 28/11 (lien de redirection vers Tester des Produits)",
+   "prix": "≈ 300 €"
+  },
+  {
    "id": "charal",
    "acces": "selection",
    "rayon": "bouffe",
@@ -13386,6 +13461,43 @@
    "fiabilite": "Formulaire officiel Coslys (relevé via Testons Ensemble, page de la marque non chargée de mon côté)"
   },
   {
+   "id": "dove-cremes-mains-tryandreview",
+   "acces": "selection",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Test : crèmes pour les mains Dove (Try and Review, 10 places)",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € si tu es choisi",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "10 produits au total",
+   "contenu": [
+    "1 crème mains Dove (Essential Care, avocat-calendula ou coco-amande)"
+   ],
+   "pieges": [
+    "Seulement 10 places",
+    "Avis à laisser après le test"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Try and Review",
+    "Clique sur Je postule pour le test Dove",
+    "Attends la sélection"
+   ],
+   "fin": "2027-01-03T23:59:00+01:00",
+   "finTxt": "Candidatures jusqu'au 3 janv. 2027",
+   "nouveau": true,
+   "desc": "Try and Review cherche 10 testeurs pour les crèmes mains Dove, envoyées chez toi si tu es choisi.",
+   "conditions": "Compte gratuit, sélection non garantie.",
+   "lien": "https://bonsplansmania.fr/go/test-dove-cremes-mains-try-and-review-2026",
+   "source": "https://bonsplansmania.fr/article/test-dove-cremes-mains-try-and-review-2026",
+   "avis": "Petit produit, mais ça prend 2 minutes à postuler.",
+   "emoji": "🧴",
+   "fiabilite": "Article BonsPlansMania du 28/11 (lien de redirection vers Try and Review)",
+   "prix": ""
+  },
+  {
    "id": "eno-enoliss-test",
    "acces": "selection",
    "rayon": "beaute",
@@ -14287,49 +14399,6 @@
    "sansCarte": true,
    "source": "https://bonsplansmania.fr/article/test-produit-lego-botanicals-rocking-plants-14-testeurs-2026",
    "livre": true
-  },
-  {
-   "nouveau": false,
-   "gratuit": false,
-   "prix": "78 € + 6 mois de box",
-   "sansCarte": true,
-   "livre": true,
-   "conditions": "Résidents en France. Gagnant tiré au sort le 29 novembre.",
-   "id": "mlb-laneige-concours",
-   "acces": "tirage",
-   "rayon": "beaute",
-   "type": "cadeau",
-   "titre": "Concours My Little Box x Laneige : 4 soins (78 €) + 6 mois de box",
-   "rarete": "rar",
-   "cout": "0 €",
-   "coutNum": 0,
-   "qty": "1 gagnant",
-   "contenu": [
-    "Masque de nuit repulpant Laneige",
-    "Masque de nuit yeux Laneige",
-    "Brume Cream Skin Mist",
-    "Masque en tissu hydratant",
-    "6 mois d'abonnement My Little Box"
-   ],
-   "pieges": [
-    "Tirage au sort : une seule chance",
-    "Il faut un compte Instagram",
-    "Méfie-toi des faux comptes qui t'écrivent « tu as gagné » avec un lien"
-   ],
-   "etapes": [
-    "Ouvre le compte Instagram @my_little_box et trouve le post du concours Laneige",
-    "Like le post",
-    "Abonne-toi à @my_little_box et @laneige_eu",
-    "Identifie 2 amis en commentaire"
-   ],
-   "fin": "2026-11-29T12:00:00+01:00",
-   "finTxt": "Tirage le 29 nov.",
-   "desc": "My Little Box et Laneige font gagner un lot de 4 soins et 6 mois de box beauté sur Instagram.",
-   "lien": "https://www.instagram.com/my_little_box/",
-   "source": "https://www.mesechantillonsgratuits.fr/jeux-concours/produits-beaute/concours-my-little-box-x-laneige-un-lot-de-soins-et-6-mois-dabonnement-a-gagner/",
-   "avis": "Gros lot pour 3 clics, mais un seul gagnant.",
-   "emoji": "🎁",
-   "fiabilite": "Instagram officiel My Little Box (post relevé via Mes Échantillons Gratuits)"
   },
   {
    "id": "entremont-sweats",
@@ -15387,43 +15456,6 @@
    "coutNum": 0,
    "sansCarte": true,
    "source": "https://www.mesechantillonsgratuits.fr/tests-de-produits/test-de-soins-corporels/10-coffrets-de-4-huiles-a-levres-baorder-offerts/",
-   "livre": true
-  },
-  {
-   "id": "pisse-dru-smartbox",
-   "acces": "tirage",
-   "rayon": "alcool",
-   "type": "cadeau",
-   "titre": "Pisse-Dru : Smartbox Beaujolais (149,90 €) + accessoires vin",
-   "rarete": "com",
-   "gratuit": false,
-   "cout": "0 € (tirage au sort)",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "Smartbox + 50 accessoires",
-   "contenu": [
-    "Smartbox « Terroir et saveurs du Beaujolais »",
-    "20 sommeliers et 30 bouchons/pompes Pisse-Dru"
-   ],
-   "pieges": [
-    "Le règlement se contredit sur le nombre de Smartbox",
-    "1 participation par foyer"
-   ],
-   "etapes": [
-    "Ouvre « La Cave des Lutins »",
-    "Clique sur « Je tente ma chance » et remplis le formulaire",
-    "Joue au mini-jeu"
-   ],
-   "fin": "2026-11-28T23:59:00+01:00",
-   "finTxt": "Jusqu'au 28 nov.",
-   "desc": "Petits lots vin et une Smartbox.",
-   "conditions": "Majeur, France métropolitaine, sans achat.",
-   "lien": "https://primeurs.pisse-dru.fr/la-cave-des-lutins/",
-   "source": "https://bonsplansmania.fr/article/jeu-concours-pisse-dru-cave-lutins-novembre-2026",
-   "avis": "Mini-jeu sympa, lots modestes.",
-   "emoji": "🍷",
-   "fiabilite": "Jeu officiel de la marque",
-   "nouveau": false,
    "livre": true
   },
   {
