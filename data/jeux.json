@@ -1,38 +1,6 @@
 {
- "maj": "2026-11-29T13:50:00+01:00",
+ "maj": "2026-11-30T13:35:00+01:00",
  "offres": [
-  {
-   "id": "falloutnv",
-   "cat": "avenir",
-   "titre": "Fallout: New Vegas",
-   "plateforme": "steam",
-   "via": "Lenovo",
-   "rarete": "leg",
-   "acces": "direct",
-   "gratuit": false,
-   "prix": "~10 €",
-   "fin": "2026-12-02T23:59:00+01:00",
-   "finTxt": "Drop le 2 déc. à 18 h, stock très limité",
-   "nouveau": false,
-   "desc": "Clé Steam de Fallout: New Vegas offerte par Lenovo Legion : le drop ouvre le 2 déc. à 18h, avec file d'attente.",
-   "conditions": "Compte Lenovo Legion + Twitch lié (e-mail vérifié). Stock limité.",
-   "pieges": [],
-   "etapes": [
-    "Compte Lenovo Legion Gaming + Twitch vérifié",
-    "Le 2 déc. à 18h, page Game Key Drops",
-    "Bon Gamesplanet → clé Steam"
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://gaming.lenovo.com/game-key-drops/post/coming-soon-fallout-new-vegas---game-key-drops-pe3OPbZgIvjPvyq",
-   "avis": "Un classique RPG-FPS. Crée ton compte Lenovo Legion + Twitch vérifié avant le jour J.",
-   "emoji": "",
-   "genre": "RPG / FPS culte",
-   "tags": [
-    "Officiel",
-    "Stock limité"
-   ],
-   "source": "https://www.ggrecon.com/articles/fallout-new-vegas-free-steam-lenovo/"
-  },
   {
    "id": "deadage2-gog",
    "cat": "jeu",
@@ -43,19 +11,21 @@
    "tags": [
     "Solo",
     "Survie",
-    "Black Friday"
+    "À garder",
+    "Dernières heures"
    ],
    "acces": "direct",
    "rarete": "epi",
    "gratuit": true,
    "prix": "16,99 €",
    "fin": "2026-11-30T15:00:00+01:00",
-   "finTxt": "Jusqu'au 30 nov. 15h",
+   "finTxt": "Aujourd'hui 30 nov. jusqu'à 15h",
    "nouveau": false,
-   "desc": "RPG de survie zombie au tour par tour, offert à garder sur GOG pour le Black Friday.",
+   "desc": "RPG de survie zombie au tour par tour (façon FF10 x Darkest Dungeon), offert à garder sans DRM sur GOG pour le Black Friday.",
    "conditions": "Compte GOG gratuit.",
    "pieges": [
-    "À récupérer depuis la bannière giveaway de la page d'accueil GOG avant la fin"
+    "Se termine aujourd'hui à 15h : fais-le tout de suite",
+    "Bouton « Add to library » dans la bannière giveaway de la page d'accueil GOG"
    ],
    "etapes": [
     "Connecte-toi sur GOG.com",
@@ -64,8 +34,42 @@
    ],
    "fiabilite": "Officiel (GOG)",
    "lien": "https://www.gog.com/en/game/dead_age_2",
-   "source": "https://en.gamerpapers.com/dead-age-2-gog-free-november-30/",
-   "avis": "Pas un FPS, mais un vrai jeu payant gratuit à garder : à prendre, ça ne coûte rien."
+   "source": "https://www.gog.com/en/news/gog_black_friday_claim_your_free_copy_of_dead_age_2",
+   "avis": "Pas un FPS, mais un vrai jeu payant à garder : dépêche-toi, il reste 2 heures."
+  },
+  {
+   "cat": "code",
+   "via": "",
+   "rarete": "epi",
+   "acces": "direct",
+   "gratuit": true,
+   "fin": "2026-12-11T10:00:00+01:00",
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "1 500 des Units de connexion sont temporaires (à dépenser vite)"
+   ],
+   "fiabilite": "Vérifié via sources (30 nov.)",
+   "emoji": "",
+   "tags": [
+    "FPS",
+    "Multijoueur"
+   ],
+   "source": "https://www.theclick.gg/marvel-rivals-second-anniversary-event/",
+   "id": "rivalsanniv",
+   "titre": "Marvel Rivals – 2 ans : 2 500 Units + costume Deadpool",
+   "plateforme": "steam",
+   "genre": "Hero shooter",
+   "prix": "≈ 25 € de monnaie",
+   "finTxt": "Connexions jusqu'au 11 déc. 10h",
+   "desc": "Événement Rivals' Day : 1 900 Units via 9 connexions (Galacta Bot à Times Square), 400 Units via les bornes d'arcade Ghostworks, 200 via le compte à rebours de décembre, et le costume légendaire Deadpool « Moment Stealer » en jouant.",
+   "etapes": [
+    "Lance Marvel Rivals (gratuit)",
+    "Galactic Center : parle au Galacta Bot et réclame chaque jour",
+    "Joue les 6 bornes Ghostworks Arcade pour les tampons"
+   ],
+   "lien": "https://store.steampowered.com/app/2767030/Marvel_Rivals/",
+   "avis": "De la monnaie premium et un skin légendaire gratuits : connecte-toi chaque jour jusqu'au 11 déc."
   },
   {
    "id": "gigabash",
@@ -80,23 +84,26 @@
    "fin": null,
    "finTxt": "Stock limité",
    "nouveau": false,
-   "desc": "Baston de monstres géants dans des arènes destructibles.",
-   "conditions": "Stock limité",
-   "pieges": [],
-   "etapes": [
-    "Compte STOVE",
-    "Réclame sur la page de l'offre"
+   "desc": "Baston de monstres géants dans des arènes destructibles, à garder sur STOVE.",
+   "conditions": "Compte STOVE gratuit ; stock limité.",
+   "pieges": [
+    "Lanceur STOVE, pas Steam"
    ],
-   "fiabilite": "",
+   "etapes": [
+    "Crée un compte STOVE",
+    "Ouvre la page du jeu",
+    "Réclame-le à 0 €"
+   ],
+   "fiabilite": "Confirmé (GamerPower, 29 nov.)",
    "lien": "https://store.onstove.com/en/games/3515",
-   "avis": "Party-game multijoueur. Lanceur STOVE, pas Steam.",
+   "avis": "Party-game multijoueur sympa, toujours dispo.",
    "emoji": "",
    "genre": "Combat de kaijus · 4 joueurs",
    "tags": [
-    "Stock limité",
-    "Multijoueur"
+    "Multijoueur",
+    "Stock limité"
    ],
-   "source": "https://www.gamerpower.com/open/gigabash-pc-giveaway"
+   "source": "https://www.gamerpower.com/all/free-games"
   },
   {
    "id": "witcher3dlc",
@@ -129,6 +136,39 @@
    "source": ""
   },
   {
+   "via": "",
+   "tags": [
+    "FPS",
+    "Solo",
+    "À venir"
+   ],
+   "pieges": [
+    "Date non confirmée : ces promos durent souvent 2 à 7 jours"
+   ],
+   "conditions": "Pas encore réclamable.",
+   "nouveau": true,
+   "id": "calljuarez",
+   "cat": "avenir",
+   "titre": "Call of Juarez: Gunslinger (à garder en décembre)",
+   "plateforme": "steam",
+   "genre": "FPS western",
+   "acces": "direct",
+   "rarete": "epi",
+   "gratuit": false,
+   "prix": "~15 €",
+   "fin": null,
+   "finTxt": "Date en décembre non annoncée",
+   "desc": "SteamDB a repéré un paquet « gratuit à garder » pour ce FPS western de Techland, prévu en décembre. Date exacte inconnue.",
+   "etapes": [
+    "Surveille la page Steam (ou l'appli)",
+    "Le jour J : « Ajouter au compte »"
+   ],
+   "fiabilite": "Fuite SteamDB (non officielle)",
+   "lien": "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/",
+   "source": "https://gamerant.com/steam-free-keep-game-reveal-december-2026-juarez/",
+   "avis": "Excellent FPS arcade : à surveiller de près, ne l'achète pas maintenant."
+  },
+  {
    "id": "soulframe",
    "cat": "beta",
    "titre": "Soulframe – Open Preludes",
@@ -142,14 +182,15 @@
    "finTxt": "En cours (depuis le 6 nov.)",
    "nouveau": false,
    "desc": "Le nouveau jeu des créateurs de Warframe est ouvert à tous en alpha PC, sans invitation ni Founder's Pack.",
-   "conditions": "",
+   "conditions": "Lanceur à part (pas sur Steam pour l'instant).",
    "pieges": [],
    "etapes": [
-    "Site officiel soulframe.com ou page Steam",
-    "Crée un compte et télécharge"
+    "Crée un compte sur soulframe.com",
+    "Télécharge le lanceur Soulframe (pas Steam)",
+    "Joue gratuitement"
    ],
    "fiabilite": "Officiel, Accès direct",
-   "lien": "https://godisageek.com/2026/11/soulframe-open-preludes-november/",
+   "lien": "https://www.soulframe.com/en/game/about",
    "avis": "Gros jeu attendu, jouable maintenant en avant-première.",
    "emoji": "",
    "genre": "Action-RPG en ligne",
@@ -157,7 +198,7 @@
     "Officiel",
     "Accès direct"
    ],
-   "source": ""
+   "source": "https://mixed-news.com/en/soulframe-open-preludes-free-pc-alpha-warframe-studio/"
   },
   {
    "id": "poe2",
@@ -190,36 +231,138 @@
    "source": ""
   },
   {
+   "id": "zombieage3",
    "cat": "jeu",
-   "via": "",
+   "titre": "Zombie Age 3 Premium: Survival (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Shooter zombie",
    "tags": [
-    "Solo",
-    "À garder",
-    "Open world"
+    "Mobile",
+    "À garder"
    ],
    "acces": "direct",
    "rarete": "rar",
    "gratuit": true,
-   "fin": "2026-12-15T00:00:00+01:00",
+   "prix": "0,99 €",
+   "fin": "2026-12-10T23:59:00+01:00",
+   "finTxt": "Jusqu'au 10 déc. environ",
    "nouveau": true,
+   "desc": "Shooter en 2D à défilement horizontal contre des hordes de zombies, version premium sans pub.",
    "conditions": "",
-   "pieges": [],
-   "fiabilite": "Confirmé (Screen Rant)",
-   "source": "https://screenrant.com/steam-open-world-free-game-december-2026/",
-   "emoji": "",
-   "id": "ruinsfortress",
-   "titre": "Ruins to Fortress",
-   "plateforme": "steam",
-   "genre": "Survie open world pixel",
-   "prix": "6,99 $ dès le 15 déc.",
-   "finTxt": "Gratuit à garder si ajouté avant le 15 déc.",
-   "desc": "Survie/construction en monde ouvert pixel art : reconstruis une forteresse à partir de ruines. Gratuit en accès anticipé, il deviendra payant à la sortie 1.0 le 15 déc. ; ceux qui l'ont ajouté avant le gardent.",
-   "etapes": [
-    "Ouvre la page Steam",
-    "« Ajouter à la bibliothèque » / « Jouer » avant le 15 déc."
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
    ],
-   "lien": "https://store.steampowered.com/app/2585860/Ruins_To_Fortress/",
-   "avis": "À ajouter maintenant : ça ne coûte rien et ça deviendra payant."
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable",
+   "lien": "https://play.google.com/store/apps/details?id=com.redantz.game.za3p",
+   "source": "https://www.techbook.de/mobile-lifestyle/apps/donnappstag-gratis-apps-android-kw48-2026",
+   "avis": "Un bon shooter zombie nerveux, prends-le."
+  },
+  {
+   "id": "rfs",
+   "cat": "jeu",
+   "titre": "RFS - Real Flight Simulator (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Simulateur de vol",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "rar",
+   "gratuit": true,
+   "prix": "0,99 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Simulateur de vol réaliste avec de vrais aéroports et avions de ligne.",
+   "conditions": "",
+   "pieges": [
+    "Beaucoup de contenus (cartes, multi) demandent l'abonnement Pro payant",
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable",
+   "lien": "https://play.google.com/store/apps/details?id=it.rortos.realflightsimulator",
+   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-79-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-10/",
+   "avis": "Un des meilleurs simulateurs de vol mobile, à garder."
+  },
+  {
+   "id": "rcs",
+   "cat": "jeu",
+   "titre": "RCS - Real Combat Simulator (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Simulateur de combat aérien",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "rar",
+   "gratuit": true,
+   "prix": "0,99 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Simulateur de combat aérien des studios Rortos (RFS) : avions de chasse et missions.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable",
+   "lien": "https://play.google.com/store/apps/details?id=it.rortos.rcs",
+   "source": "https://www.elgrupoinformatico.com/apps/apps-juegos-pago-android-gratis-semana-48-2026/",
+   "avis": "Bon jeu d'avions de chasse, prends-le."
+  },
+  {
+   "id": "frontlinezero",
+   "cat": "jeu",
+   "titre": "Frontline Zero - Modern War RTS (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Stratégie temps réel",
+   "tags": [
+    "Mobile",
+    "À garder",
+    "Stratégie"
+   ],
+   "acces": "direct",
+   "rarete": "rar",
+   "gratuit": true,
+   "prix": "4,99 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Jeu de stratégie en temps réel sur la guerre moderne.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "À vérifier",
+   "lien": "https://play.google.com/store/apps/details?id=com.games556.frontlinezero",
+   "source": "https://www.elgrupoinformatico.com/apps/apps-juegos-pago-android-gratis-semana-48-2026/",
+   "avis": "Un RTS mobile, rare en gratuit, prends-le."
   },
   {
    "cat": "jeu",
@@ -245,7 +388,7 @@
    "plateforme": "android",
    "genre": "Tower defense",
    "prix": "~5 €",
-   "finTxt": "Jusqu'au 30 nov. environ",
+   "finTxt": "Dernier jour (30 nov.)",
    "desc": "Tower defense cyber où tu protèges des données contre des virus, normalement payant.",
    "etapes": [
     "Page Play Store",
@@ -295,61 +438,31 @@
    "gratuit": true,
    "prix": "—",
    "fin": "2026-12-02T03:00:00+01:00",
-   "finTxt": "Jusqu'au 2 déc. 3h",
+   "finTxt": "Jusqu'au 2 déc. 3h (PC)",
    "nouveau": false,
-   "desc": "Connecte-toi chaque jour sur PUBG PC pour obtenir la tenue Snowstorm et 2 500 BP.",
+   "desc": "Check-in Event (3) : connecte-toi au lobby PUBG plusieurs jours pour la veste Snowstorm, les lunettes Snowstorm et 2 500 BP.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Ne pas confondre avec les check-in IVE / G-Coin"
+   ],
    "etapes": [
     "Lance PUBG",
-    "Onglet Événements",
-    "Connexion quotidienne"
+    "Onglet Événements → « Check-in Event (3) »",
+    "Connecte-toi chaque jour jusqu'au 2 déc."
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "Officiel + vérifié (theclick.gg)",
    "lien": "https://pubg.com/en/events/notice/11328?category=event&period=PROGRESS",
-   "avis": "Facile, juste se connecter.",
+   "avis": "Plus que 2 jours : connecte-toi aujourd'hui et demain.",
    "emoji": "",
    "genre": "Battle royale",
    "tags": [
     "FPS",
     "Multijoueur"
    ],
-   "source": "https://pubg.com/en/events/notice/11328?category=event&period=PROGRESS",
+   "source": "https://www.theclick.gg/?p=111617",
    "id": "pubgcheckin3",
    "titre": "PUBG – veste + lunettes Snowstorm + 2 500 BP (connexion)",
    "plateforme": "steam"
-  },
-  {
-   "id": "contractor2",
-   "cat": "jeu",
-   "titre": "Contractor: The Clean Up Part 2",
-   "plateforme": "epic",
-   "via": "",
-   "rarete": "rar",
-   "acces": "direct",
-   "gratuit": true,
-   "prix": "4,99 $",
-   "fin": "2026-12-02T11:00:00+01:00",
-   "finTxt": "Jusqu'au 2 déc. 11h",
-   "nouveau": false,
-   "desc": "Petit jeu de simulation offert sur l'Epic Games Store : tu pilotes une chargeuse pour déblayer gravats, béton cassé et débris sur des chantiers. À garder à vie.",
-   "conditions": "",
-   "pieges": [
-    "Signalé « VPN requis » sur mydealz : peut-être bloqué en France"
-   ],
-   "etapes": [
-    "Page Epic du jeu",
-    "« Obtenir » (vérifie que le prix affiché est 0 €)"
-   ],
-   "fiabilite": "Site connu",
-   "lien": "https://store.epicgames.com/p/contractor-the-clean-up-part-ii-1b1b57",
-   "avis": "Pas un FPS, mais gratuit et sans effort : ajoute-le à ta bibliothèque Epic.",
-   "emoji": "",
-   "genre": "Simulation de chantier",
-   "tags": [
-    "Site connu"
-   ],
-   "source": "https://www.gamerpower.com/contractor-the-clean-up-part-2-epic-games-giveaway"
   },
   {
    "id": "breadfred",
@@ -362,92 +475,93 @@
    "gratuit": true,
    "prix": "14,99 €",
    "fin": "2026-12-03T17:00:00+01:00",
-   "finTxt": "26 nov. 17h → 3 déc. 17h",
+   "finTxt": "Jusqu'au 3 déc. 17h",
    "nouveau": false,
-   "desc": "Le jeu gratuit Epic de la semaine (dès 17h aujourd'hui) : plateforme en coop (local ou en ligne) où deux pingouins attachés par une corde grimpent une montagne ensemble. À garder à vie.",
+   "desc": "Le jeu gratuit Epic de la semaine : deux pingouins attachés par une corde grimpent une montagne enneigée, en coop local ou en ligne. À garder à vie.",
    "conditions": "",
    "pieges": [],
    "etapes": [
-    "Après 17h : ouvre la page du jeu sur Epic",
+    "Ouvre la page du jeu sur Epic",
     "Clique sur « Obtenir » puis valide la commande à 0 €"
    ],
-   "fiabilite": "Officiel",
+   "fiabilite": "Officiel (Epic)",
    "lien": "https://store.epicgames.com/p/bread-and-fred-1db362",
-   "avis": "Nouveau concept multijoueur à deux, parfait avec un pote.",
+   "avis": "Parfait pour jouer avec un pote, à prendre.",
    "emoji": "",
-   "genre": "Plateforme coop à 2 · pingouins encordés",
+   "genre": "Plateforme coop à 2",
    "tags": [
-    "Officiel",
     "Coop",
     "Multijoueur",
-    "À garder"
+    "À garder",
+    "Officiel"
    ],
-   "source": "https://worthplaying.com/article/2026/11/19/news/151480-mark-of-the-deep-free-on-epic-games-store-bread-fred-and-firestone-idle-clicker-online-rpg-next-week/"
+   "source": "https://kyberscorner.com/epic-games-free-games-november-26-december-3-2026/"
   },
   {
    "id": "tinystickertale",
    "cat": "jeu",
-   "titre": "A Tiny Sticker Tale (Android)",
+   "titre": "A Tiny Sticker Tale (Epic mobile)",
    "plateforme": "android",
-   "via": "",
+   "via": "Epic Games Store mobile",
    "genre": "Aventure puzzle",
    "tags": [
     "Solo",
-    "Mobile"
+    "Mobile",
+    "À garder"
    ],
    "acces": "direct",
    "rarete": "rar",
    "gratuit": true,
    "prix": "3,99 $",
-   "fin": "2026-12-04T00:59:00+01:00",
-   "finTxt": "Jusqu'au 3 déc. 23h59 (heure UK)",
+   "fin": "2026-12-03T17:00:00+01:00",
+   "finTxt": "Jusqu'au 3 déc. 17h",
    "nouveau": false,
-   "desc": "Jolie petite aventure où tu décolles et recolles des autocollants pour résoudre des énigmes, offerte sur mobile.",
+   "desc": "Jolie petite aventure où un âne transforme les objets en autocollants pour résoudre des énigmes. Offerte par l'Epic Games Store sur Android.",
    "conditions": "",
    "pieges": [
-    "Lien de recherche : prends bien le jeu d'Ogre Pixel affiché à 0 €"
+    "Pas sur le Play Store : il faut l'appli Epic Games Store sur Android"
    ],
    "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "Choisis A Tiny Sticker Tale",
-    "Installe-le tant qu'il est à 0 €"
+    "Installe l'appli Epic Games Store sur ton téléphone (store.epicgames.com/mobile)",
+    "Connecte-toi et ouvre la page du jeu",
+    "« Obtenir » puis installe"
    ],
-   "fiabilite": "Vérifié (newsletter Burnt & Toast)",
-   "lien": "https://play.google.com/store/search?q=A%20Tiny%20Sticker%20Tale&c=apps",
-   "source": "https://buttondown.com/DealsBurntAndToast/archive/free-bread-and-fred-ends-thu-4pm-14-more/",
-   "avis": "Très bien noté, court et mignon : bon jeu de pause."
+   "fiabilite": "Officiel (Epic)",
+   "lien": "https://store.epicgames.com/p/a-tiny-sticker-tale-android-7c58b7",
+   "source": "https://www.theclick.gg/epic-games-store-december-2026-free-games-schedule/",
+   "avis": "Court et mignon, gratuit via l'appli Epic : bon jeu de pause."
   },
   {
-   "cat": "code",
+   "cat": "jeu",
    "via": "",
-   "rarete": "rar",
+   "tags": [
+    "Solo",
+    "À garder",
+    "Open world"
+   ],
    "acces": "direct",
+   "rarete": "rar",
    "gratuit": true,
-   "fin": "2026-12-11T10:00:00+01:00",
+   "fin": "2026-12-15T00:00:00+01:00",
    "nouveau": false,
    "conditions": "",
    "pieges": [],
-   "fiabilite": "Fiable",
+   "fiabilite": "Confirmé (Screen Rant)",
+   "source": "https://screenrant.com/steam-open-world-free-game-december-2026/",
    "emoji": "",
-   "tags": [
-    "FPS",
-    "Multijoueur"
-   ],
-   "source": "https://www.fpsnews.net/marvel-rivals/marvel-rivals-fete-ses-2-ans-avec-nouveaux-costumes-et-twitch-drops/",
-   "id": "rivalsanniv",
-   "titre": "Marvel Rivals – 2 ans : jusqu'à 1 900 Units",
-   "plateforme": "autre",
-   "genre": "Hero shooter",
-   "prix": "~19 € de monnaie",
-   "finTxt": "Jusqu'au 11 déc.",
-   "desc": "Événement de connexion des 2 ans : jusqu'à 1 900 Units (monnaie premium) en jeu.",
+   "id": "ruinsfortress",
+   "titre": "Ruins to Fortress",
+   "plateforme": "steam",
+   "genre": "Survie open world pixel",
+   "prix": "6,99 $ dès le 15 déc.",
+   "finTxt": "Gratuit à garder si ajouté avant le 15 déc.",
+   "desc": "Survie/construction en monde ouvert pixel art : reconstruis une forteresse à partir de ruines. Gratuit en accès anticipé, il deviendra payant à la sortie 1.0 le 15 déc. ; ceux qui l'ont ajouté avant le gardent.",
    "etapes": [
-    "Lance Marvel Rivals",
-    "Va voir le Galacta Bot à Times Square",
-    "Récupère les récompenses chaque jour"
+    "Ouvre la page Steam",
+    "« Ajouter à la bibliothèque » / « Jouer » avant le 15 déc."
    ],
-   "lien": "https://store.steampowered.com/app/2767030/Marvel_Rivals/",
-   "avis": "De la monnaie premium gratuite, connecte-toi régulièrement."
+   "lien": "https://store.steampowered.com/app/2585860/Ruins_To_Fortress/",
+   "avis": "À ajouter maintenant : ça ne coûte rien et ça deviendra payant."
   },
   {
    "id": "davediver",
@@ -492,23 +606,23 @@
    "fin": "2026-12-31T23:59:00+01:00",
    "finTxt": "Jusqu'au 31 déc.",
    "nouveau": false,
-   "desc": "Il suffit de te connecter à Halo Infinite (gratuit sur Steam et l'appli Xbox) pour débloquer 7 objets : plaques 25th Anniversary, Zeta Emissary et Zeta Trailblazer, revêtement de véhicule GEN XII, revêtement d'armure Access Denied, revêtement d'arme Lifegivers Hex et charme Ring Breaker. Halo fête ses 25 ans aujourd'hui.",
+   "desc": "Connecte-toi une fois à Halo Infinite (gratuit sur Steam / Xbox) : plaques 25th Anniversary, Zeta Emissary et Zeta Trailblazer, revêtements GEN XII, Access Denied, Lifegivers Hex et charme Ring Breaker se débloquent tout seuls.",
    "conditions": "",
    "pieges": [],
    "etapes": [
-    "Installe Halo Infinite (Steam ou Xbox)",
-    "Connecte-toi : le pack se débloque tout seul"
+    "Installe Halo Infinite (Steam ou appli Xbox)",
+    "Lance le jeu et connecte-toi : le pack se débloque instantanément"
    ],
-   "fiabilite": "Officiel",
+   "fiabilite": "Officiel (Halo Waypoint, vérifié le 30 nov.)",
    "lien": "https://www.halowaypoint.com/news/25th-anniversary-log-in-unlock",
-   "avis": "Un FPS gratuit : lance-le une fois avant la fin de l'année pour garder les objets.",
+   "avis": "FPS gratuit : une connexion suffit, 7 cosmétiques à garder.",
    "emoji": "",
-   "genre": "FPS en ligne · F2P",
+   "genre": "FPS arène",
    "tags": [
-    "Officiel",
-    "FPS"
+    "FPS",
+    "Multijoueur"
    ],
-   "source": ""
+   "source": "https://www.halowaypoint.com/news/25th-anniversary-log-in-unlock"
   },
   {
    "cat": "jeu",
@@ -585,12 +699,14 @@
    "nouveau": false,
    "desc": "RPG tactique avec des monstres.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.QuanticBit.MonsterSiegeTactics",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -598,7 +714,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "monstersiege",
    "titre": "Monster Siege Tactics: RPG (Android)",
    "plateforme": "android"
@@ -615,12 +731,14 @@
    "nouveau": false,
    "desc": "Jeu de rallye premium très bien noté.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=brownmonster.app.game.rushrally3",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -628,76 +746,10 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "rushrally3",
    "titre": "Rush Rally 3 (Android)",
    "plateforme": "android"
-  },
-  {
-   "id": "arkheron",
-   "cat": "avenir",
-   "titre": "Arkheron – week-end gratuit de lancement",
-   "plateforme": "steam",
-   "via": "",
-   "rarete": "rar",
-   "acces": "direct",
-   "gratuit": false,
-   "prix": "24,99 $",
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Gratuit du 27 au 29 nov. (jusqu'au 6 déc. via Discord partenaire)",
-   "nouveau": false,
-   "desc": "Nouveau concept multijoueur de Bonfire (ex-Blizzard) : des équipes s'affrontent en grimpant une tour, mélange battle royale et action-RPG façon Diablo. Accès anticipé le 27 nov. ; tout le monde peut jouer au jeu complet gratuitement du 27 au 29 nov. Ensuite, le « Friend Pass » gratuit permet de jouer avec un ami qui possède le jeu. Puis du 30 nov. au 6 déc. : « Partner Server Free Play Week » (rejoins un serveur Discord partenaire et lie ton compte).",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [
-    "Page Steam d'Arkheron (ajoute-la à ta liste de souhaits)",
-    "Le 27 nov. : installe et joue gratuitement jusqu'au 29",
-    "Après : Friend Pass gratuit (tutoriel + parties avec un ami propriétaire)"
-   ],
-   "fiabilite": "Officiel, Nouveau",
-   "lien": "https://store.steampowered.com/app/3333850/Arkheron/",
-   "avis": "Nouveau concept multijoueur très original : teste-le gratuitement le week-end du 27, puis avec le Friend Pass si un pote l'achète.",
-   "emoji": "",
-   "genre": "Battle royale PvP · tour à gravir en équipe",
-   "tags": [
-    "Officiel",
-    "Multijoueur",
-    "Nouveau"
-   ],
-   "source": "https://worthplaying.com/article/2026/11/9/news/151392-arkheron-reveals-its-pricing-supporter-edition-and-friend-pass/"
-  },
-  {
-   "id": "hunger",
-   "cat": "beta",
-   "titre": "HUNGER – bêta ouverte",
-   "plateforme": "steam",
-   "via": "",
-   "rarete": "rar",
-   "acces": "direct",
-   "gratuit": false,
-   "prix": "Gratuit",
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Bêta ouverte du 27 au 29 nov.",
-   "nouveau": false,
-   "desc": "Bêta ouverte de HUNGER (extraction shooter PvPvE) du 27 au 29 nov. : demande l'accès sur Steam. Accès anticipé le 3 déc.",
-   "conditions": "Ouverte à tous, rien à demander.",
-   "pieges": [],
-   "etapes": [
-    "Page Steam de HUNGER (ajoute-la à ta liste de souhaits)",
-    "Le 27 nov. : « Demander l'accès » / installer la bêta",
-    "Joue jusqu'au 29 nov."
-   ],
-   "fiabilite": "",
-   "lien": "https://store.steampowered.com/app/1752080/HUNGER/",
-   "avis": "Un des shooters multijoueur les plus attendus de la fin d'année : à tester gratuitement le week-end du 27.",
-   "emoji": "",
-   "genre": "Extraction shooter · mousquets & mêlée",
-   "tags": [
-    "FPS",
-    "Multijoueur",
-    "Nouveau concept"
-   ],
-   "source": "https://mein-mmo.de/hunger-open-beta-und-ea-release-ankuendigung/"
   },
   {
    "id": "wowsblackfriday",
@@ -737,7 +789,7 @@
    "titre": "Strange Antiquities",
    "plateforme": "epic",
    "via": "",
-   "genre": "Puzzle / gestion de boutique occulte",
+   "genre": "Puzzle / boutique occulte",
    "tags": [
     "Solo",
     "À garder"
@@ -745,21 +797,21 @@
    "acces": "direct",
    "rarete": "rar",
    "gratuit": false,
-   "prix": "~15 €",
+   "prix": "17,99 $",
    "fin": "2026-12-10T17:00:00+01:00",
    "finTxt": "3 déc. 17h → 10 déc. 17h",
    "nouveau": false,
-   "desc": "Prochain jeu gratuit Epic (après Bread & Fred) : tu tiens une boutique d'antiquités magiques et tu identifies des objets étranges pour tes clients. Par les créateurs de Strange Horticulture.",
+   "desc": "Prochain jeu gratuit Epic : tu tiens une boutique d'antiquités occultes et identifies des objets étranges. Par les créateurs de Strange Horticulture.",
    "conditions": "Pas encore réclamable : à partir du 3 déc. 17h.",
    "pieges": [],
    "etapes": [
-    "Le 3 déc. après 17h : ouvre la page du jeu sur Epic",
+    "Le 3 déc. après 17h : page Epic du jeu",
     "« Obtenir »"
    ],
-   "fiabilite": "Fiable (annoncé par les agrégateurs, à confirmer par Epic)",
-   "lien": "https://store.epicgames.com/fr/p/strange-antiquities-e37660",
-   "source": "https://drophunter.app/free-games",
-   "avis": "Petit jeu d'énigmes très bien noté, ça vaut le clic gratuit."
+   "fiabilite": "Annoncé (Epic, plusieurs sites)",
+   "lien": "https://store.epicgames.com/p/strange-antiquities-e37660",
+   "source": "https://gamingroute.com/free-games-december-2026/",
+   "avis": "Jeu d'énigmes très bien noté, à prendre jeudi."
   },
   {
    "id": "wotamd",
@@ -888,38 +940,6 @@
    "source": ""
   },
   {
-   "id": "hllredsteel",
-   "cat": "dlc",
-   "titre": "Hell Let Loose – DLC Red Steel",
-   "plateforme": "steam",
-   "via": "SteelSeries GG",
-   "rarete": "rar",
-   "acces": "direct",
-   "gratuit": false,
-   "prix": "DLC payant",
-   "fin": null,
-   "finTxt": "Tant qu'il y a des clés",
-   "nouveau": false,
-   "desc": "Pack cosmétique soviétique pour le FPS Hell Let Loose, offert via l'appli SteelSeries GG (onglet Giveaways).",
-   "conditions": "À vérifier",
-   "pieges": [],
-   "etapes": [
-    "Appli SteelSeries GG (compte gratuit)",
-    "Onglet Giveaways → Hell Let Loose",
-    "Active la clé sur Steam"
-   ],
-   "fiabilite": "",
-   "lien": "https://www.mydealz.de/deals/steam-hell-let-loose-red-steel-dlc-gratis-uber-steelseries-gg-2867003",
-   "avis": "Si tu joues à Hell Let Loose, c'est gratuit.",
-   "emoji": "",
-   "genre": "FPS militaire 50v50",
-   "tags": [
-    "FPS",
-    "À vérifier"
-   ],
-   "source": ""
-  },
-  {
    "id": "deadswitch",
    "cat": "pack",
    "titre": "Deadswitch Combat – packs Soldier, Weapon Skins, Vehicle",
@@ -1013,522 +1033,533 @@
    "source": ""
   },
   {
-   "cat": "pack",
    "via": "",
    "tags": [
-    "DLC"
+    "Solo",
+    "À garder"
    ],
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 $"
+   ],
+   "conditions": "",
+   "nouveau": true,
+   "id": "outbreakbreaker",
+   "cat": "jeu",
+   "titre": "OUTBREAK BREAKER",
+   "plateforme": "itch",
+   "genre": "Action / boss rush",
    "acces": "direct",
    "rarete": "com",
    "gratuit": true,
-   "fin": "2026-12-14T23:59:00+01:00",
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [],
-   "fiabilite": "GamerPower",
+   "prix": "3,99 $",
+   "fin": "2026-12-02T23:59:00+01:00",
+   "finTxt": "Jusqu'au 2 déc. environ",
+   "desc": "Jeu d'action indé : nettoie l'épidémie, bats le boss et développe ta recherche. À 100 % de réduction sur itch.io.",
+   "etapes": [
+    "Ouvre la page itch.io",
+    "« Download Now » / « Buy Now » à 0 $",
+    "« No thanks, just take me to the downloads »"
+   ],
+   "fiabilite": "Site connu (GamerPower)",
+   "lien": "https://hallangmallang.itch.io/outbreak-breaker",
    "source": "https://drophunter.app/free-games",
-   "emoji": "",
-   "id": "sims4maker",
-   "titre": "Les Sims 4 – Maker Packs gratuits",
-   "plateforme": "ea",
-   "genre": "Simulation",
-   "prix": "Packs payants",
-   "finTxt": "Jusqu'au 14 déc.",
-   "desc": "Packs « Maker » des Sims 4 offerts (Les Sims 4 est lui-même gratuit).",
-   "etapes": [
-    "Ouvre l'EA app / la page",
-    "Récupère les packs à 0 €"
-   ],
-   "lien": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs",
-   "avis": "Hors de tes genres, mais gratuit."
+   "avis": "Petit jeu d'action gratuit, ça se prend."
   },
   {
-   "cat": "cle",
-   "via": "IndieGala",
-   "tags": [
-    "Solo"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "Compte IndieGala gratuit.",
-   "pieges": [],
-   "fiabilite": "GamerPower",
-   "source": "https://drophunter.app/free-games",
-   "emoji": "",
-   "id": "mysterioushouse",
-   "titre": "Mysterious House (IndieGala)",
-   "plateforme": "gala",
-   "genre": "Aventure / horreur",
-   "prix": "0,99 $",
-   "finTxt": "Durée non précisée",
-   "desc": "Nouveau petit jeu à garder dans les freebies IndieGala (depuis le 27 nov.).",
-   "etapes": [
-    "Ouvre freebies.indiegala.com",
-    "Connecte-toi",
-    "« Add to library »"
-   ],
-   "lien": "https://freebies.indiegala.com",
-   "avis": "Tout petit jeu, à prendre si tu passes sur IndieGala."
-  },
-  {
+   "id": "secrettowervip",
    "cat": "jeu",
-   "via": "",
+   "titre": "Secret Tower VIP (Idle RPG) (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "RPG idle",
    "tags": [
     "Mobile",
     "À garder"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "9to5Toys",
-   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-   "emoji": "",
-   "id": "falltopia",
-   "titre": "Falltopia Plus: Epic Space RPG (Android)",
-   "plateforme": "android",
-   "genre": "Shoot'em up spatial RPG",
-   "prix": "1 $",
-   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
-   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
-   "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.thp013.idle.space.shooter.rpg",
-   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "9to5Toys",
-   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-   "emoji": "",
-   "id": "guardianwar",
-   "titre": "Guardian War: Ultimate Edition (Android)",
-   "plateforme": "android",
-   "genre": "RPG action",
-   "prix": "1 $",
-   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
-   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
-   "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.zitga.guardian.war.premium.action.rpg.adventure.games",
-   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "9to5Toys",
-   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-   "emoji": "",
-   "id": "blackborder2",
-   "titre": "Black Border 2 (Android)",
-   "plateforme": "android",
-   "genre": "Simulation de douane",
-   "prix": "1 $",
-   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
-   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
-   "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.bitzooma.blackborder2",
-   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "9to5Toys",
-   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-   "emoji": "",
-   "id": "blackborder",
-   "titre": "Black Border Patrol Simulator (Android)",
-   "plateforme": "android",
-   "genre": "Simulation de douane",
-   "prix": "1 $",
-   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
-   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
-   "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.bitzooma.blackborder",
-   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "9to5Toys",
-   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-   "emoji": "",
-   "id": "lastsurvivor",
-   "titre": "Last Survivor: Survival Pro (Android)",
-   "plateforme": "android",
-   "genre": "Survie zombie",
-   "prix": "1 $",
-   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
-   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
-   "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.gemjam.last.survivor.zombie.survival.games.apocalypse.rpg.open.world.adventure.action.shooting.pro",
-   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "tags": [
-    "Mobile",
-    "À garder",
-    "Multijoueur",
-    "FPS"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "9to5Toys",
-   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-   "emoji": "",
-   "id": "gunsatdawn",
-   "titre": "Guns at Dawn: Shooter Online (Android)",
-   "plateforme": "android",
-   "genre": "Shooter multijoueur",
-   "prix": "1 $",
-   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
-   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
-   "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.generagames.gunsatdawn.shooter",
-   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "9to5Toys",
-   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-   "emoji": "",
-   "id": "liveordiezombie",
-   "titre": "Live or Die: Zombie Survival (Pro) (Android)",
-   "plateforme": "android",
-   "genre": "Survie zombie",
-   "prix": "1 $",
-   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
-   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
-   "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.survival",
-   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "9to5Toys",
-   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-   "emoji": "",
-   "id": "survivalisland2",
-   "titre": "Survival Island: EVO 2 PRO (Android)",
-   "plateforme": "android",
-   "genre": "Survie",
-   "prix": "1 $",
-   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
-   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
-   "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.siepro",
-   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "9to5Toys",
-   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-   "emoji": "",
-   "id": "infinitydungeon2vip",
-   "titre": "Infinity Dungeon 2! (VIP) (Android)",
-   "plateforme": "android",
-   "genre": "RPG dungeon",
-   "prix": "1 $",
-   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
-   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
-   "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.zabob.infinitydungeon2vip",
-   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "9to5Toys",
-   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
-   "emoji": "",
-   "id": "liveordiepro",
-   "titre": "Live or Die 1: Survival Pro (pgstudio) (Android)",
-   "plateforme": "android",
-   "genre": "Survie zombie",
-   "prix": "1 $",
-   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
-   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
-   "etapes": [
-    "Ouvre le lien sur ton téléphone",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro",
-   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
-  },
-  {
-   "cat": "pack",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "prix": "—",
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov. (pronostics avant le 28 nov. 10h50)",
-   "nouveau": false,
-   "desc": "Regarde les finales dans l'onglet Livestreams du jeu pour gagner des sprays d'équipe et des Chrono Tokens ; bons pronostics = Units.",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [
-    "Lance Marvel Rivals",
-    "Onglet Esports / Livestreams"
-   ],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://store.steampowered.com/app/2767030/Marvel_Rivals/",
-   "avis": "Rien à payer, dans le jeu.",
-   "emoji": "",
-   "genre": "Hero shooter",
-   "tags": [
-    "FPS",
-    "Multijoueur"
-   ],
-   "source": "https://www.player.one/marvel-rivals-players-can-earn-free-ignite-finals-rewards-first-prediction-deadline-november-23-164515",
-   "id": "rivalsignite",
-   "titre": "Marvel Rivals – finales IGNITE : sprays + Chrono Tokens",
-   "plateforme": "autre"
-  },
-  {
-   "id": "cookingkawaii",
-   "cat": "jeu",
-   "titre": "Cooking Kawaii (Android)",
-   "plateforme": "android",
-   "via": "",
-   "genre": "Cuisine / gestion",
-   "tags": [
-    "Mobile"
    ],
    "acces": "direct",
    "rarete": "com",
    "gratuit": true,
    "prix": "0,99 €",
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "desc": "Jeu de cuisine mignon en temps limité, version payante offerte.",
-   "conditions": "",
-   "pieges": [
-    "Vérifie le prix avant d'installer"
-   ],
-   "etapes": [
-    "Ouvre le Play Store",
-    "Installer"
-   ],
-   "fiabilite": "Fiable",
-   "lien": "https://play.google.com/store/apps/details?id=com.cscmobi.cooking.love",
-   "source": "AppsApk (23/11/2026)",
-   "avis": "Pour de petites parties.",
-   "nouveau": false
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "fin": "2026-11-29T23:59:00+01:00",
-   "nouveau": false,
+   "fin": "2026-12-04T23:59:00+01:00",
+   "finTxt": "Jusqu'au 4 déc. environ",
+   "nouveau": true,
+   "desc": "RPG idle où tu grimpes une tour mystérieuse en améliorant ton héros, version VIP.",
    "conditions": "",
    "pieges": [
     "Vérifie que le prix affiché est bien 0 € avant d'installer"
    ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
    "fiabilite": "Fiable",
-   "emoji": "",
+   "lien": "https://play.google.com/store/apps/details?id=me.nextdoors.towervip",
+   "source": "https://www.appsapk.com/paid-games-free-today-maya-nov-29-2026/",
+   "avis": "Sympa pour jouer en fond, gratuit, pourquoi pas."
+  },
+  {
+   "id": "exilepro",
+   "cat": "jeu",
+   "titre": "Exile: Wasteland Survival PRO (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Survie RPG",
    "tags": [
     "Mobile",
     "À garder"
    ],
-   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-68-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-11",
-   "id": "pixelbladevip",
-   "titre": "Pixel Blade M VIP (Android)",
-   "plateforme": "android",
-   "genre": "Action-RPG",
-   "prix": "Payant",
-   "finTxt": "Jusqu'au 29 nov.",
-   "desc": "Action-RPG pixel art, version VIP normalement payante.",
-   "etapes": [
-    "Page Play Store",
-    "« Installer » (affiché 0 €)"
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "0,49 €",
+   "fin": "2026-12-04T23:59:00+01:00",
+   "finTxt": "Jusqu'au 4 déc. environ",
+   "nouveau": true,
+   "desc": "Jeu de survie dans un désert hostile : craft, base, combats, version Pro sans pub.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
    ],
-   "lien": "https://play.google.com/store/apps/details?id=com.pixelstar.PixelFBladeVIP",
-   "avis": "Sympa en pixel art."
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable",
+   "lien": "https://play.google.com/store/apps/details?id=com.gemjam.exile.survival.pro.god.of.war.rpg.games.conan.exiles.last.nomad.barbarian.desert",
+   "source": "https://www.elgrupoinformatico.com/apps/apps-juegos-pago-android-gratis-semana-48-2026/",
+   "avis": "Survie classique mais complète, à prendre."
   },
   {
-   "cat": "pack",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "prix": "~1 € (Premium 1 j)",
-   "fin": "2026-11-30T10:00:00+01:00",
-   "finTxt": "Jusqu'au 30 nov. 10h",
-   "nouveau": false,
-   "desc": "10 tampons = 1 jour de Premium + kits ; 20 tampons = style 2D Black Friday + 4 réserves d'XP.",
-   "conditions": "Jouer des batailles aléatoires (tiers IV à XI).",
-   "pieges": [],
-   "etapes": [
-    "Lance World of Tanks",
-    "Fais les missions « Seasonal Spoils »"
-   ],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://worldoftanks.eu/",
-   "avis": "Gratuit en jouant, rien à payer.",
-   "emoji": "",
-   "genre": "Tanks multijoueur",
+   "id": "lonelyhacker",
+   "cat": "jeu",
+   "titre": "The Lonely Hacker (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Simulation de hacking",
    "tags": [
-    "Multijoueur"
+    "Mobile",
+    "À garder"
    ],
-   "source": "https://worldoftanks.com/en/news/specials/black-friday-sales-missions-drops-november-2026/",
-   "id": "wotspoils",
-   "titre": "World of Tanks – missions Thanksgiving : 1 jour Premium + style Black Friday",
-   "plateforme": "autre"
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "2,99 €",
+   "fin": "2026-12-06T23:59:00+01:00",
+   "finTxt": "Jusqu'au 6 déc. environ",
+   "nouveau": true,
+   "desc": "Simulateur de hacker en terminal : missions, outils, piratage de serveurs.",
+   "conditions": "",
+   "pieges": [
+    "D'après AppsApk, la 1re mission demande un outil vendu en achat intégré",
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "À vérifier",
+   "lien": "https://play.google.com/store/apps/details?id=com.TheLonelyDeveloper.TheLonelyHacker",
+   "source": "https://www.appsapk.com/paid-games-free-today-maya-nov-29-2026/",
+   "avis": "Concept original, mais attention aux achats intégrés."
+  },
+  {
+   "via": "",
+   "tags": [
+    "Solo"
+   ],
+   "pieges": [
+    "Dates de fin différentes pour chaque jeu"
+   ],
+   "conditions": "",
+   "nouveau": true,
+   "id": "itch-nov30",
+   "cat": "jeu",
+   "titre": "Autres gratuits itch.io : Tim-Tim 2, Lonely in the Winter, Boots Quest DX",
+   "plateforme": "itch",
+   "genre": "Indés",
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "3–10 $",
+   "fin": "2026-12-06T23:59:00+01:00",
+   "finTxt": "Boots Quest DX : aujourd'hui ; Tim-Tim 2 : 2 déc. ; Lonely in the Winter : 6 déc.",
+   "desc": "Trois petits jeux indés à 100 % de réduction sur itch.io : Tim-Tim 2: The Almighty Gnome, Lonely in the Winter et Boots Quest DX (9,99 $, dernier jour).",
+   "etapes": [
+    "Ouvre la page de Tim-Tim 2",
+    "« Download Now » à 0 $",
+    "Fais pareil pour les deux autres (pages itch.io de soyer et discountrealms)"
+   ],
+   "fiabilite": "Site connu (GamerPower)",
+   "lien": "https://spoonweaver.itch.io/tim-tim-2-the-almighty-gnome",
+   "source": "https://www.gamerpower.com/all/free-games",
+   "avis": "Petits bonus pour ta bibliothèque itch, rien d'indispensable."
+  },
+  {
+   "via": "",
+   "tags": [
+    "Solo",
+    "À garder"
+   ],
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 $"
+   ],
+   "conditions": "",
+   "nouveau": true,
+   "id": "rulebound",
+   "cat": "jeu",
+   "titre": "Rulebound",
+   "plateforme": "itch",
+   "genre": "Indé",
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "6,99 $",
+   "fin": "2026-12-31T23:59:00+01:00",
+   "finTxt": "Jusqu'au 31 déc. environ",
+   "desc": "Petit jeu indé normalement à 6,99 $, offert à 100 % sur itch.io.",
+   "etapes": [
+    "Ouvre la page itch.io",
+    "« Download Now » à 0 $",
+    "« No thanks, just take me to the downloads »"
+   ],
+   "fiabilite": "Site connu (GamerPower)",
+   "lien": "https://garagemonke.itch.io/rulebound",
+   "source": "https://drophunter.app/free-games",
+   "avis": "Pas urgent (fin de mois), mais gratuit."
+  },
+  {
+   "id": "religioninc2",
+   "cat": "jeu",
+   "titre": "Religion inc. 2 (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Stratégie / simulation",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "Payant d'habitude",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Simulateur de dieu à la Plague Inc. : fais grandir ta religion dans le monde.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "À vérifier",
+   "lien": "https://play.google.com/store/apps/details?id=com.gamefirst.religioninc",
+   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-79-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-10/",
+   "avis": "Façon Plague Inc., sympa pour quelques heures."
+  },
+  {
+   "id": "ecoinc",
+   "cat": "jeu",
+   "titre": "Eco Inc. Save the Earth (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Stratégie / simulation",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "0,99 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Simulation écolo : sauve la planète de la pollution avec des technologies vertes.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable",
+   "lien": "https://play.google.com/store/apps/details?id=com.gamefirst.savetheearth",
+   "source": "https://www.elgrupoinformatico.com/apps/apps-juegos-pago-android-gratis-semana-48-2026/",
+   "avis": "Petit jeu de stratégie correct."
+  },
+  {
+   "id": "truckworld2",
+   "cat": "jeu",
+   "titre": "Truck World 2: Ultimate (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Simulation camion",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "0,29 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Jeu de camion et de livraisons, version complète.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable",
+   "lien": "https://play.google.com/store/apps/details?id=com.gamefirst.truckworld2.full",
+   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-79-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-10/",
+   "avis": "Petit jeu, gratuit, sans plus."
+  },
+  {
+   "id": "soulhuntress",
+   "cat": "jeu",
+   "titre": "Soul Huntress: RPG Premium (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Action RPG",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "0,99 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Action RPG fantasy où tu chasses des démons, version premium.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable",
+   "lien": "https://play.google.com/store/apps/details?id=com.pantheraplay.soulhuntresspremium",
+   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-79-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-10/",
+   "avis": "Action RPG simple, pourquoi pas."
+  },
+  {
+   "id": "growheroesvip",
+   "cat": "jeu",
+   "titre": "Grow Heroes VIP: Idle RPG (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "RPG idle",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "1,79 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "RPG idle pixel-art : forme une équipe de héros qui progresse toute seule, version VIP.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable",
+   "lien": "https://play.google.com/store/apps/details?id=com.pixelstar.GrowHerosVIP",
+   "source": "https://www.elgrupoinformatico.com/apps/apps-juegos-pago-android-gratis-semana-48-2026/",
+   "avis": "Idle classique, à prendre si tu aimes le genre."
+  },
+  {
+   "id": "villageaftermidnight",
+   "cat": "jeu",
+   "titre": "The Village After Midnight (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Aventure / horreur",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "4,99 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Aventure d'ambiance inquiétante dans un village la nuit.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "À vérifier",
+   "lien": "https://play.google.com/store/apps/details?id=com.garydewfield.villageaftermidnight",
+   "source": "https://www.elgrupoinformatico.com/apps/apps-juegos-pago-android-gratis-semana-48-2026/",
+   "avis": "Petite aventure d'horreur indé, à tester."
+  },
+  {
+   "id": "pileofprogress",
+   "cat": "jeu",
+   "titre": "Pile of Progress (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Jeu indé",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "9,99 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Jeu indé normalement à 9,99 €, offert pour un temps limité.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "À vérifier",
+   "lien": "https://play.google.com/store/apps/details?id=com.magnit.pileofprogress",
+   "source": "https://www.elgrupoinformatico.com/apps/apps-juegos-pago-android-gratis-semana-48-2026/",
+   "avis": "Prix normal élevé, prends-le pendant qu'il est gratuit."
+  },
+  {
+   "id": "escaperunjump",
+   "cat": "jeu",
+   "titre": "Escape: Run & Jump Platformer (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Plateforme",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "5,49 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Jeu de plateforme : cours, saute et échappe-toi.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "À vérifier",
+   "lien": "https://play.google.com/store/apps/details?id=com.rich4.escape",
+   "source": "https://www.elgrupoinformatico.com/apps/apps-juegos-pago-android-gratis-semana-48-2026/",
+   "avis": "Plateforme simple, gratuit au lieu de 5 €."
+  },
+  {
+   "id": "tikal",
+   "cat": "jeu",
+   "titre": "Tikal: Jade Guardians (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Action / aventure",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "9,99 €",
+   "fin": null,
+   "finTxt": "Durée inconnue, souvent quelques jours",
+   "nouveau": true,
+   "desc": "Aventure dans un univers maya, normalement à 9,99 €.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "À vérifier",
+   "lien": "https://play.google.com/store/apps/details?id=online.tikal.guardians",
+   "source": "https://www.elgrupoinformatico.com/apps/apps-juegos-pago-android-gratis-semana-48-2026/",
+   "avis": "Prix normal élevé, à prendre."
+  },
+  {
+   "via": "FreeToGame / MMOBomb",
+   "tags": [
+    "Multijoueur",
+    "Stock limité",
+    "Nouveau compte"
+   ],
+   "conditions": "Pour un NOUVEAU compte World of Tanks.",
+   "pieges": [
+    "Ne marche que sur un compte créé avec le code"
+   ],
+   "etapes": [
+    "Ouvre la page et connecte-toi (compte FreeToGame gratuit)",
+    "« Activate Key » puis « Create Account » chez Wargaming",
+    "Lance World of Tanks"
+   ],
+   "fiabilite": "Site connu (réseau GamerPower)",
+   "source": "https://www.gamebrief.net/giveaways",
+   "nouveau": true,
+   "prix": "≈ 10 €",
+   "fin": null,
+   "id": "wotstarter",
+   "cat": "code",
+   "titre": "World of Tanks – Starter Pack (char premium + 7 j Premium)",
+   "plateforme": "autre",
+   "genre": "Tanks multijoueur",
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "finTxt": "Tant qu'il y a des clés (≈ 89 % restants)",
+   "desc": "Char premium Tier II, 200 000 crédits, 7 jours de compte Premium, 1 place de garage et équipage formé à 100 %.",
+   "lien": "https://www.freetogame.com/giveaway/world-of-tanks-starter-pack",
+   "avis": "Seulement si tu veux commencer World of Tanks : bon départ gratuit."
   },
   {
    "id": "warframemovember",
@@ -1583,7 +1614,7 @@
     "Mobile",
     "À garder"
    ],
-   "source": "https://www.techno360.in/free-apps/",
+   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-79-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-10/",
    "id": "cookingquest",
    "titre": "Cooking Quest VIP: Food Wagon (Android)",
    "plateforme": "android",
@@ -1597,6 +1628,36 @@
    ],
    "lien": "https://play.google.com/store/apps/details?id=com.catlab.cookglobalvip",
    "avis": "Casual."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "rarete": "com",
+   "acces": "direct",
+   "gratuit": true,
+   "prix": "0,89 €",
+   "fin": "2026-11-30T23:59:00+01:00",
+   "finTxt": "Dernier jour (30 nov.)",
+   "nouveau": false,
+   "desc": "Gère une forge-boutique (Cat Lab).",
+   "conditions": "",
+   "pieges": [],
+   "etapes": [
+    "Ouvre la fiche Play Store",
+    "Installer (prix 0 €)"
+   ],
+   "fiabilite": "Vérifié via sources",
+   "lien": "https://play.google.com/store/apps/details?id=com.catlab.blacksmithvip",
+   "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
+   "emoji": "",
+   "genre": "Gestion / RPG",
+   "tags": [
+    "Mobile"
+   ],
+   "source": "https://www.techbook.de/mobile-lifestyle/apps/donnappstag-gratis-apps-android-kw48-2026",
+   "id": "warriorsmarket",
+   "titre": "Warriors' Market Mayhem VIP (Android)",
+   "plateforme": "android"
   },
   {
    "cat": "pack",
@@ -1630,9 +1691,73 @@
    "plateforme": "xbox"
   },
   {
+   "cat": "jeu",
+   "via": "",
+   "rarete": "com",
+   "acces": "direct",
+   "gratuit": true,
+   "prix": "0,79 €",
+   "fin": "2026-12-01T23:59:00+01:00",
+   "finTxt": "Jusqu'au 1er déc. environ",
+   "nouveau": false,
+   "desc": "Gère des héros (VIP).",
+   "conditions": "",
+   "pieges": [],
+   "etapes": [
+    "Ouvre la fiche Play Store",
+    "Installer (prix 0 €)"
+   ],
+   "fiabilite": "Vérifié via sources",
+   "lien": "https://play.google.com/store/apps/details?id=com.bigshotgames.hero_managervip",
+   "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
+   "emoji": "",
+   "genre": "Gestion / RPG",
+   "tags": [
+    "Mobile"
+   ],
+   "source": "https://www.techbook.de/mobile-lifestyle/apps/donnappstag-gratis-apps-android-kw48-2026",
+   "id": "heromanagervip",
+   "titre": "Extreme Job Hero's Manager VIP (Android)",
+   "plateforme": "android"
+  },
+  {
+   "id": "contractor2",
+   "cat": "jeu",
+   "titre": "Contractor: The Clean Up Part 2",
+   "plateforme": "epic",
+   "via": "",
+   "rarete": "com",
+   "acces": "direct",
+   "gratuit": true,
+   "prix": "4,99 $",
+   "fin": "2026-12-02T11:00:00+01:00",
+   "finTxt": "Jusqu'au 2 déc. 11h",
+   "nouveau": false,
+   "desc": "Petit jeu de simulation offert sur l'Epic Games Store : tu pilotes une chargeuse pour déblayer des chantiers. À garder.",
+   "conditions": "",
+   "pieges": [
+    "Signalé « VPN requis » sur mydealz : peut-être pas visible en France",
+    "Vérifie que le prix affiché est 0 €"
+   ],
+   "etapes": [
+    "Page Epic du jeu",
+    "« Obtenir » (prix 0 €)"
+   ],
+   "fiabilite": "Confirmé (GamerPower, Pepper.pl)",
+   "lien": "https://store.epicgames.com/p/contractor-the-clean-up-part-ii-1b1b57",
+   "avis": "Pas un FPS, mais gratuit et rapide : ajoute-le si la page te le propose à 0 €.",
+   "emoji": "",
+   "genre": "Simulation de chantier",
+   "tags": [
+    "Solo",
+    "À garder"
+   ],
+   "source": "https://nerdzap.com/free-games/"
+  },
+  {
    "id": "firestonepack",
    "cat": "pack",
-   "titre": "Firestone: Idle Clicker – pack d'objets Epic",
+   "titre": "Firestone: Idle Clicker – pack d'objets (valeur 100 $)",
    "plateforme": "epic",
    "via": "",
    "rarete": "com",
@@ -1640,24 +1765,25 @@
    "gratuit": true,
    "prix": "Gratuit",
    "fin": "2026-12-03T17:00:00+01:00",
-   "finTxt": "26 nov. 17h → 3 déc. 17h",
+   "finTxt": "Jusqu'au 3 déc. 17h",
    "nouveau": false,
-   "desc": "Pack d'objets offert par Epic pour Firestone (idle RPG gratuit), en même temps que Bread & Fred, à partir de 17h aujourd'hui.",
-   "conditions": "",
+   "desc": "Pack d'objets Firestone offert par Epic (skin Talia, avatars, coffres, gemmes), sur PC et mobile.",
+   "conditions": "Installer et se connecter via Epic ; les nouveaux joueurs doivent atteindre l'étape 15.",
    "pieges": [],
    "etapes": [
-    "Après 17h : page Jeux gratuits Epic",
-    "« Obtenir », puis atteins le niveau 15 dans le jeu pour recevoir le pack"
+    "Page Epic de Firestone",
+    "« Obtenir » le pack",
+    "Lance le jeu et atteins l'étape 15"
    ],
-   "fiabilite": "Officiel",
+   "fiabilite": "Officiel (Epic)",
    "lien": "https://store.epicgames.com/p/firestone-online-idle-rpg-bfd04b",
-   "avis": "Petit bonus si tu joues à Firestone ; sinon tu peux passer.",
+   "avis": "Seulement si tu joues à Firestone.",
    "emoji": "",
    "genre": "Idle RPG · F2P",
    "tags": [
     "Officiel"
    ],
-   "source": "https://worthplaying.com/article/2026/11/19/news/151480-mark-of-the-deep-free-on-epic-games-store-bread-fred-and-firestone-idle-clicker-online-rpg-next-week/"
+   "source": "https://kyberscorner.com/epic-games-free-games-november-26-december-3-2026/"
   },
   {
    "id": "stickmanlegends",
@@ -1723,6 +1849,102 @@
    "source": ""
   },
   {
+   "cat": "jeu",
+   "via": "",
+   "rarete": "com",
+   "acces": "direct",
+   "gratuit": true,
+   "fin": "2026-12-04T23:59:00+01:00",
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "Fiable",
+   "emoji": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "source": "https://www.techbook.de/mobile-lifestyle/apps/donnappstag-gratis-apps-android-kw48-2026",
+   "id": "summonersera",
+   "titre": "Summoners Era: Idle Strategy (Android)",
+   "plateforme": "android",
+   "genre": "Stratégie idle",
+   "prix": "~1 €",
+   "finTxt": "Jusqu'au 4 déc. environ",
+   "desc": "Stratégie idle à héros invoqués.",
+   "etapes": [
+    "Page Play Store",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.fansipan.idle.summoners.era.heroes.afk",
+   "avis": "Bof, mais gratuit."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": "2026-12-10T23:59:00+01:00",
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "9to5Toys",
+   "source": "https://www.techbook.de/mobile-lifestyle/apps/donnappstag-gratis-apps-android-kw48-2026",
+   "emoji": "",
+   "id": "guardianwar",
+   "titre": "Guardian War: Ultimate Edition (Android)",
+   "plateforme": "android",
+   "genre": "RPG action",
+   "prix": "1,09 €",
+   "finTxt": "Jusqu'au 10 déc. environ",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.zitga.guardian.war.premium.action.rpg.adventure.games",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "pack",
+   "via": "",
+   "tags": [
+    "DLC"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": "2026-12-14T23:59:00+01:00",
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "GamerPower",
+   "source": "https://drophunter.app/free-games",
+   "emoji": "",
+   "id": "sims4maker",
+   "titre": "Les Sims 4 – Maker Packs gratuits",
+   "plateforme": "ea",
+   "genre": "Simulation",
+   "prix": "Packs payants",
+   "finTxt": "Jusqu'au 14 déc.",
+   "desc": "Packs « Maker » des Sims 4 offerts (Les Sims 4 est lui-même gratuit).",
+   "etapes": [
+    "Ouvre l'EA app / la page",
+    "Récupère les packs à 0 €"
+   ],
+   "lien": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs",
+   "avis": "Hors de tes genres, mais gratuit."
+  },
+  {
    "id": "bl4mint",
    "cat": "code",
    "titre": "Borderlands 4 – skin Loveless « Mint Chipset »",
@@ -1785,37 +2007,342 @@
    "titre": "Dead by Daylight – 100 000 Bloodpoints"
   },
   {
-   "id": "gala-nov28",
    "cat": "cle",
-   "titre": "IndieGala : My Darkest Witch, ANCIENT EVIL, Last Room",
-   "plateforme": "gala",
    "via": "IndieGala",
-   "genre": "Indés (horreur, aventure)",
    "tags": [
-    "Solo",
-    "Horreur"
+    "Solo"
    ],
    "acces": "direct",
    "rarete": "com",
    "gratuit": true,
-   "prix": "jusqu'à 29,99 $",
    "fin": null,
-   "finTxt": "Durée non précisée",
    "nouveau": false,
-   "desc": "Trois nouveaux petits jeux à garder dans la page Freebies d'IndieGala.",
-   "conditions": "Compte IndieGala gratuit ; jeux dans le client/bibliothèque IndieGala.",
-   "pieges": [
-    "Ce sont des jeux indés modestes"
-   ],
+   "conditions": "Compte IndieGala gratuit.",
+   "pieges": [],
+   "fiabilite": "Confirmé (GamerPower)",
+   "source": "https://drophunter.app/free-games",
+   "emoji": "",
+   "id": "mysterioushouse",
+   "titre": "Mysterious House (IndieGala)",
+   "plateforme": "gala",
+   "genre": "Aventure / horreur",
+   "prix": "0,99 $",
+   "finTxt": "Durée non précisée",
+   "desc": "Petit jeu à garder dans les freebies IndieGala (depuis le 27 nov.).",
    "etapes": [
     "Ouvre freebies.indiegala.com",
     "Connecte-toi",
-    "Clique sur le jeu puis « Add to library »"
+    "« Add to library »"
    ],
-   "fiabilite": "Vérifié (newsletter Burnt & Toast)",
    "lien": "https://freebies.indiegala.com",
-   "source": "https://buttondown.com/DealsBurntAndToast/archive/free-bread-and-fred-ends-thu-4pm-14-more/",
-   "avis": "Last Room est le plus intéressant (valeur 29,99 $). À prendre en passant."
+   "avis": "Tout petit jeu, à prendre si tu passes sur IndieGala."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "fiabilite": "9to5Toys",
+   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-79-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-10/",
+   "emoji": "",
+   "id": "falltopia",
+   "titre": "Falltopia Plus: Epic Space RPG (Android)",
+   "plateforme": "android",
+   "genre": "Shoot'em up spatial RPG",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.thp013.idle.space.shooter.rpg",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer",
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
+   "fiabilite": "À vérifier",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "blackborder2",
+   "titre": "Black Border 2 (Android)",
+   "plateforme": "android",
+   "genre": "Simulation de douane",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.bitzooma.blackborder2",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer",
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
+   "fiabilite": "À vérifier",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "blackborder",
+   "titre": "Black Border Patrol Simulator (Android)",
+   "plateforme": "android",
+   "genre": "Simulation de douane",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.bitzooma.blackborder",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer",
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
+   "fiabilite": "À vérifier",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "lastsurvivor",
+   "titre": "Last Survivor: Survival Pro (Android)",
+   "plateforme": "android",
+   "genre": "Survie zombie",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.gemjam.last.survivor.zombie.survival.games.apocalypse.rpg.open.world.adventure.action.shooting.pro",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder",
+    "Multijoueur",
+    "FPS"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer",
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
+   "fiabilite": "À vérifier",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "gunsatdawn",
+   "titre": "Guns at Dawn: Shooter Online (Android)",
+   "plateforme": "android",
+   "genre": "Shooter multijoueur",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.generagames.gunsatdawn.shooter",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer",
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
+   "fiabilite": "À vérifier",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "liveordiezombie",
+   "titre": "Live or Die: Zombie Survival (Pro) (Android)",
+   "plateforme": "android",
+   "genre": "Survie zombie",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.survival",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer",
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
+   "fiabilite": "À vérifier",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "survivalisland2",
+   "titre": "Survival Island: EVO 2 PRO (Android)",
+   "plateforme": "android",
+   "genre": "Survie",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.siepro",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer",
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
+   "fiabilite": "À vérifier",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "infinitydungeon2vip",
+   "titre": "Infinity Dungeon 2! (VIP) (Android)",
+   "plateforme": "android",
+   "genre": "RPG dungeon",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.zabob.infinitydungeon2vip",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer",
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
+   "fiabilite": "À vérifier",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
+   "emoji": "",
+   "id": "liveordiepro",
+   "titre": "Live or Die 1: Survival Pro (pgstudio) (Android)",
+   "plateforme": "android",
+   "genre": "Survie zombie",
+   "prix": "1 $",
+   "finTxt": "Gratuit depuis le 26 nov. (peut finir sans prévenir)",
+   "desc": "Jeu Android normalement payant affiché à 0 € sur le Play Store.",
+   "etapes": [
+    "Ouvre le lien sur ton téléphone",
+    "« Installer » (affiché 0 €)"
+   ],
+   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro",
+   "avis": "Petit jeu mobile gratuit, prends-le s'il est encore à 0 €."
   },
   {
    "cat": "jeu",
@@ -1829,12 +2356,14 @@
    "nouveau": false,
    "desc": "Jeu d'armes du studio Zabob.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.zabob.weaponwar",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -1842,7 +2371,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "weaponwar",
    "titre": "WeaponWar (Android)",
    "plateforme": "android"
@@ -1859,12 +2388,14 @@
    "nouveau": false,
    "desc": "Version VIP d'un RPG de héros.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.gdx.dh.game.asvp",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -1872,7 +2403,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "legendaryherovip",
    "titre": "Legendary Hero: VIP (Android)",
    "plateforme": "android"
@@ -1889,12 +2420,14 @@
    "nouveau": false,
    "desc": "Exploration de donjon.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.moontm.Dungeon999F",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -1902,7 +2435,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "dungeon999",
    "titre": "Dungeon999 (Android)",
    "plateforme": "android"
@@ -1919,12 +2452,14 @@
    "nouveau": false,
    "desc": "Combats de stickmen hors ligne.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.zitga.ninja.stickman.legends",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -1932,7 +2467,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "stickmanoffline",
    "titre": "Stickman Legends Offline (Android)",
    "plateforme": "android"
@@ -1949,12 +2484,14 @@
    "nouveau": false,
    "desc": "Niveaux pièges à recommencer.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.bhavesh.nevertrust",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -1962,7 +2499,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "levelcomeagain",
    "titre": "Level Come Again: Troll Game (Android)",
    "plateforme": "android"
@@ -1979,12 +2516,14 @@
    "nouveau": false,
    "desc": "Donjon avec monstres.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.zabob.monstertrainvip",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -1992,7 +2531,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "dungeonmon",
    "titre": "DungeonMon! (Android)",
    "plateforme": "android"
@@ -2009,12 +2548,14 @@
    "nouveau": false,
    "desc": "Donjon infini.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.zabob.infinitydungeon2",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -2022,7 +2563,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "infinitydungeon2",
    "titre": "Infinity Dungeon 2 (Android)",
    "plateforme": "android"
@@ -2039,12 +2580,14 @@
    "nouveau": false,
    "desc": "Machine à voyager dans le temps rouillée.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.sir.rustwagon",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -2052,7 +2595,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "rustwagon",
    "titre": "Rustwagon: Rusty Time Machine (Android)",
    "plateforme": "android"
@@ -2069,12 +2612,14 @@
    "nouveau": false,
    "desc": "RPG roguelike 2D en pixel art.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.gemjem.rpg.pixel.dungeon.roguelike.fantasy.idle.adventure.dragon",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -2082,39 +2627,9 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "darkrpg",
    "titre": "The Dark RPG: 2D Roguelike Pro (Android)",
-   "plateforme": "android"
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "prix": "1 $",
-   "fin": null,
-   "finTxt": "Gratuit temporairement (fin inconnue)",
-   "nouveau": false,
-   "desc": "Gère une forge-boutique (Cat Lab).",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [
-    "Ouvre la fiche Play Store",
-    "Installer (prix 0 €)"
-   ],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://play.google.com/store/apps/details?id=com.catlab.blacksmithvip",
-   "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
-   "emoji": "",
-   "genre": "Gestion / RPG",
-   "tags": [
-    "Mobile"
-   ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
-   "id": "warriorsmarket",
-   "titre": "Warriors' Market Mayhem VIP (Android)",
    "plateforme": "android"
   },
   {
@@ -2129,12 +2644,14 @@
    "nouveau": false,
    "desc": "Un poulet contre tous.",
    "conditions": "",
-   "pieges": [],
+   "pieges": [
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
+   ],
    "etapes": [
     "Ouvre la fiche Play Store",
     "Installer (prix 0 €)"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "À vérifier",
    "lien": "https://play.google.com/store/apps/details?id=com.eggamesstudios.chickenvsall",
    "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
    "emoji": "",
@@ -2142,7 +2659,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "chickenvsall",
    "titre": "Chicken vs ALL (Android)",
    "plateforme": "android"
@@ -2172,7 +2689,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-79-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-10/",
    "id": "empirewarriortd",
    "titre": "Empire Warrior: Tower Defense (Android)",
    "plateforme": "android"
@@ -2183,7 +2700,7 @@
    "rarete": "com",
    "acces": "direct",
    "gratuit": true,
-   "prix": "2,49 $",
+   "prix": "2,69 €",
    "fin": null,
    "finTxt": "Gratuit temporairement (fin inconnue)",
    "nouveau": false,
@@ -2202,39 +2719,9 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-79-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-10/",
    "id": "minicrossword",
    "titre": "Mini Crossword – Word Fun! (Android)",
-   "plateforme": "android"
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "prix": "payant",
-   "fin": null,
-   "finTxt": "Gratuit temporairement (fin inconnue)",
-   "nouveau": false,
-   "desc": "Gère des héros (VIP).",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [
-    "Ouvre la fiche Play Store",
-    "Installer (prix 0 €)"
-   ],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://play.google.com/store/apps/details?id=com.bigshotgames.hero_managervip",
-   "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
-   "emoji": "",
-   "genre": "Gestion / RPG",
-   "tags": [
-    "Mobile"
-   ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
-   "id": "heromanagervip",
-   "titre": "Extreme Job Hero's Manager VIP (Android)",
    "plateforme": "android"
   },
   {
@@ -2262,7 +2749,7 @@
    "tags": [
     "Mobile"
    ],
-   "source": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
+   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-79-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-10/",
    "id": "hybridwarriorvip",
    "titre": "Hybrid Warrior VIP (Android)",
    "plateforme": "android"
@@ -2339,100 +2826,6 @@
    "nouveau": false
   },
   {
-   "id": "mergecafe",
-   "cat": "jeu",
-   "titre": "Merge Cafe Premium (Android)",
-   "plateforme": "android",
-   "via": "",
-   "genre": "Fusion / déco",
-   "tags": [
-    "Mobile"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "prix": "Payant d'habitude",
-   "fin": null,
-   "finTxt": "Fin inconnue (gratuit depuis le 22 nov.)",
-   "desc": "Version Premium sans pub d'un jeu de fusion où tu décores un café.",
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le bouton dit « Installer » et pas un prix"
-   ],
-   "etapes": [
-    "Ouvre le Play Store",
-    "Installer"
-   ],
-   "fiabilite": "Moyenne",
-   "lien": "https://play.google.com/store/apps/details?id=com.cscmobi.merge.cafe.premium",
-   "source": "GoogleWatchBlog (22/11/2026)",
-   "avis": "Petit jeu tranquille.",
-   "nouveau": false
-  },
-  {
-   "id": "supertankbattle",
-   "cat": "jeu",
-   "titre": "Super Tank Battle – myCityArmy (Android)",
-   "plateforme": "android",
-   "via": "",
-   "genre": "Action / tanks",
-   "tags": [
-    "Mobile",
-    "Action"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "prix": "Payant d'habitude",
-   "fin": null,
-   "finTxt": "Fin inconnue",
-   "desc": "Combats de tanks arcade, version payante offerte.",
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le bouton dit « Installer »"
-   ],
-   "etapes": [
-    "Ouvre le Play Store",
-    "Installer"
-   ],
-   "fiabilite": "Moyenne",
-   "lien": "https://play.google.com/store/apps/details?id=com.unknownprojectx.tank.free.r",
-   "source": "GoogleWatchBlog (22/11/2026)",
-   "avis": "À prendre vu que c'est gratuit.",
-   "nouveau": false
-  },
-  {
-   "id": "masterpiecejigsaw",
-   "cat": "jeu",
-   "titre": "Master Piece – Jigsaw Puzzles (Android)",
-   "plateforme": "android",
-   "via": "",
-   "genre": "Puzzle",
-   "tags": [
-    "Mobile"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "prix": "Payant d'habitude",
-   "fin": null,
-   "finTxt": "Fin inconnue",
-   "desc": "Puzzles classiques, version payante offerte.",
-   "conditions": "",
-   "pieges": [
-    "Vérifie le prix avant d'installer"
-   ],
-   "etapes": [
-    "Ouvre le Play Store",
-    "Installer"
-   ],
-   "fiabilite": "Moyenne",
-   "lien": "https://play.google.com/store/apps/details?id=com.gamezilla.jigsawpuzzles",
-   "source": "GoogleWatchBlog (22/11/2026)",
-   "avis": "Pour se détendre.",
-   "nouveau": false
-  },
-  {
    "cat": "jeu",
    "via": "",
    "rarete": "com",
@@ -2442,15 +2835,16 @@
    "nouveau": false,
    "conditions": "",
    "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+    "Vérifie que le prix affiché est bien 0 € avant d'installer",
+    "Vu gratuit le 26 nov. (liste US), pas reconfirmé depuis : regarde le prix avant d'installer"
    ],
-   "fiabilite": "Fiable",
+   "fiabilite": "À vérifier",
    "emoji": "",
    "tags": [
     "Mobile",
     "À garder"
    ],
-   "source": "https://www.techno360.in/free-apps/",
+   "source": "https://9to5toys.com/2026/11/26/thanksgiving-android-app-deals-free/",
    "id": "liveordie",
    "titre": "Live or Die 1: Survival Pro (Android)",
    "plateforme": "android",
@@ -2466,204 +2860,6 @@
    "avis": "Correct pour passer le temps."
   },
   {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": false,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "Fiable",
-   "emoji": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-68-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-11",
-   "id": "epicheroeswar",
-   "titre": "Epic Heroes War Premium (Android)",
-   "plateforme": "android",
-   "genre": "Action-stratégie",
-   "prix": "Payant",
-   "finTxt": "Durée limitée",
-   "desc": "Bataille de héros en ligne de front, version Premium.",
-   "etapes": [
-    "Page Play Store",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.divmob.epicheroeswar.en.freemium",
-   "avis": "Bon petit jeu de stratégie."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": false,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "Fiable",
-   "emoji": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-68-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-11",
-   "id": "monsterkiller",
-   "titre": "Monster Killer Pro – Shooter (Android)",
-   "plateforme": "android",
-   "genre": "Tir",
-   "prix": "~1 €",
-   "finTxt": "Durée limitée",
-   "desc": "Jeu de tir contre des monstres, version Pro.",
-   "etapes": [
-    "Page Play Store",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.bowmasters.rpg.shooting.monster",
-   "avis": "Petit jeu, à prendre au cas où."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": false,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "Fiable",
-   "emoji": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-68-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-11",
-   "id": "summonersera",
-   "titre": "Summoners Era: Idle Strategy (Android)",
-   "plateforme": "android",
-   "genre": "Stratégie idle",
-   "prix": "~1 €",
-   "finTxt": "Durée limitée",
-   "desc": "Stratégie idle à héros invoqués.",
-   "etapes": [
-    "Page Play Store",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.fansipan.idle.summoners.era.heroes.afk",
-   "avis": "Bof, mais gratuit."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": false,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "Fiable",
-   "emoji": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-68-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-11",
-   "id": "dungeonmerge",
-   "titre": "Dungeon Merge! (Android)",
-   "plateforme": "android",
-   "genre": "Merge RPG",
-   "prix": "~0,50 €",
-   "finTxt": "Durée limitée",
-   "desc": "RPG de fusion dans un donjon.",
-   "etapes": [
-    "Page Play Store",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.brilbox.dungeonmerge",
-   "avis": "Petit jeu."
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "fin": null,
-   "nouveau": false,
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "fiabilite": "Fiable",
-   "emoji": "",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ],
-   "source": "https://www.googlewatchblog.de/2026/11/google-play-store-aktion-diese-68-android-apps-spiele-icon-packs-live-wallpaper-gibt-es-heute-gratis-11",
-   "id": "mergecity",
-   "titre": "Merge City Premium (Android)",
-   "plateforme": "android",
-   "genre": "Merge / casual",
-   "prix": "~5 €",
-   "finTxt": "Durée limitée",
-   "desc": "Jeu de fusion déco, version Premium.",
-   "etapes": [
-    "Page Play Store",
-    "« Installer » (affiché 0 €)"
-   ],
-   "lien": "https://play.google.com/store/apps/details?id=com.cscmobi.merge.city.premium",
-   "avis": "Casual."
-  },
-  {
-   "id": "cleric",
-   "cat": "jeu",
-   "titre": "Cleric (Android)",
-   "plateforme": "android",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "prix": "~2 €",
-   "fin": null,
-   "finTxt": "Durée limitée",
-   "nouveau": false,
-   "desc": "Jeu Android normalement payant (~2 €), gratuit à garder sur le Play Store pour un temps limité.",
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "etapes": [
-    "Page Play Store",
-    "« Installer » (affiché 0 €)"
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://play.google.com/store/apps/details?id=com.michalzelezny.cleric",
-   "source": "https://9to5toys.com/2026/11/20/todays-highlight-google-play-deals-53/",
-   "avis": "Prends-le sur ton téléphone : il reste dans ta bibliothèque Play Store même après.",
-   "emoji": "",
-   "genre": "RPG",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ]
-  },
-  {
    "id": "dualchroma",
    "cat": "jeu",
    "titre": "Dual Chroma: Academy Carols",
@@ -2676,80 +2872,56 @@
    "fin": null,
    "finTxt": "Tant que l'offre dure",
    "nouveau": false,
-   "desc": "Visual novel fantasy d'environ 1 h (Winterjam), offert à 100 % sur itch.io (normalement 2 $).",
+   "desc": "Visual novel fantasy d'environ 1 h, offert à 100 % sur itch.io.",
    "conditions": "",
    "pieges": [],
    "etapes": [
     "Ouvre la page itch.io",
-    "Clique sur « Download Now » puis « No thanks, just take me to the downloads »"
+    "« Download Now » puis « No thanks, just take me to the downloads »"
    ],
-   "fiabilite": "Site connu",
+   "fiabilite": "Site connu (GamerPower)",
    "lien": "https://galengames.itch.io/academy-carols",
-   "avis": "Petit bonus pour ta bibliothèque itch.io.",
+   "avis": "Petit bonus itch.io.",
    "emoji": "",
    "genre": "Visual novel",
    "tags": [
-    "Site connu"
+    "Solo"
    ],
-   "source": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway"
-  },
-  {
-   "id": "dieyoung",
-   "cat": "jeu",
-   "titre": "Die Young: Prologue",
-   "plateforme": "gala",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "prix": "Gratuit",
-   "fin": null,
-   "finTxt": "Permanent",
-   "nouveau": false,
-   "desc": "Prologue du jeu de survie Die Young, dans les freebies IndieGala (aussi gratuit sur Steam).",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [
-    "Compte IndieGala",
-    "« Add to library »"
-   ],
-   "fiabilite": "",
-   "lien": "https://freebies.indiegala.com",
-   "avis": "Pour tester la série sans payer.",
-   "emoji": "",
-   "genre": "Survie / action",
-   "tags": [],
-   "source": ""
+   "source": "https://www.gamerpower.com/all/free-games"
   },
   {
    "id": "gala",
    "cat": "cle",
-   "titre": "Freebies IndieGala (7 jeux : Best Plumber, Last Room, Sausage Hunter, Battle Ram, Leaper, My Darkest Witch, ANCIENT EVIL)",
+   "titre": "Freebies IndieGala (Last Room, Best Plumber, Battle Ram, Leaper, My Darkest Witch, ANCIENT EVIL)",
    "plateforme": "gala",
-   "via": "",
+   "via": "IndieGala",
    "rarete": "com",
    "acces": "direct",
    "gratuit": true,
    "prix": "5–30 $ affichés",
    "fin": null,
-   "finTxt": "Stock limité",
+   "finTxt": "Durée non précisée",
    "nouveau": false,
-   "desc": "Last Room, Best Plumber, Sausage Hunter, Battle Ram, My Darkest Witch, Ancient Evil, Leaper.",
-   "conditions": "Stock limité",
-   "pieges": [],
+   "desc": "Six petits jeux à garder dans la page Freebies d'IndieGala (bibliothèque IndieGala, sans DRM).",
+   "conditions": "Compte IndieGala gratuit.",
+   "pieges": [
+    "Prix affichés gonflés : jeux indés modestes"
+   ],
    "etapes": [
-    "Compte IndieGala",
-    "« Add to library »"
+    "Ouvre freebies.indiegala.com",
+    "Connecte-toi",
+    "Clique sur un jeu puis « Add to library »"
    ],
-   "fiabilite": "",
+   "fiabilite": "Confirmé (GameDrop 28 nov., GamerPower 29 nov.)",
    "lien": "https://freebies.indiegala.com",
-   "avis": "Petits jeux, prix affichés gonflés.",
+   "avis": "Last Room est le plus intéressant. À prendre en passant.",
    "emoji": "",
-   "genre": "Indés",
+   "genre": "Indés (horreur, aventure, action)",
    "tags": [
-    "Stock limité"
+    "Solo",
+    "Horreur"
    ],
-   "source": "https://www.gamerpower.com/all/free-games"
+   "source": "https://gamedrop.org/free-games/indiegala/"
   },
   {
    "id": "saintkotar",
@@ -3059,6 +3231,140 @@
    "titre": "Packs cadeaux : Aniimo, Reverse: 1999, Arknights: Endfield, Neverwinter, Crystal Saga Nova"
   },
   {
+   "cat": "code",
+   "via": "",
+   "rarete": "com",
+   "acces": "direct",
+   "gratuit": true,
+   "prix": "Gratuit",
+   "fin": null,
+   "finTxt": "Fin non annoncée",
+   "nouveau": false,
+   "desc": "50 Astrites, 2 potions de résonance, 2 inhalateurs, 2 sacs d'énergie et 10 000 crédits.",
+   "conditions": "Niveau d'Union 2.",
+   "pieges": [],
+   "etapes": [
+    "En jeu : Terminal → Réglages → Autres réglages → Échanger",
+    "Entre WUTHERINGGIFT",
+    "Récupère dans la boîte aux lettres"
+   ],
+   "fiabilite": "Site connu (vérifié le 10 nov.)",
+   "lien": "https://wutheringwaves.kurogames.com/",
+   "avis": "Code simple pour tout le monde.",
+   "emoji": "",
+   "genre": "Action-RPG",
+   "tags": [
+    "Code"
+   ],
+   "source": "https://levvvel.com/wuthering-waves-codes/",
+   "plateforme": "autre",
+   "id": "wuwagift",
+   "titre": "Wuthering Waves – code WUTHERINGGIFT"
+  },
+  {
+   "id": "warthunder",
+   "cat": "code",
+   "titre": "War Thunder – codes PRINCEOFDARKNESS et 52MONKEYS",
+   "plateforme": "autre",
+   "via": "",
+   "rarete": "com",
+   "acces": "direct",
+   "gratuit": true,
+   "prix": "Codes bonus",
+   "fin": null,
+   "finTxt": "Peuvent expirer sans prévenir",
+   "nouveau": false,
+   "desc": "PRINCEOFDARKNESS (décal escargot Ozzy Osbourne) et 52MONKEYS (emblème Wukong). STUDENTPILOT a expiré le 30 oct.",
+   "conditions": "",
+   "pieges": [
+    "Codes sensibles à la casse, 1 par compte"
+   ],
+   "etapes": [
+    "Site Gaijin → « Bonus code »",
+    "Entre le code"
+   ],
+   "fiabilite": "Site connu (liste vérifiée le 9 nov.)",
+   "lien": "https://store.gaijin.net/activate.php",
+   "avis": "Petits cosmétiques si tu joues à War Thunder.",
+   "emoji": "",
+   "genre": "Simu militaire · F2P",
+   "tags": [
+    "Multijoueur",
+    "Code"
+   ],
+   "source": "https://levvvel.com/war-thunder-codes/"
+  },
+  {
+   "id": "fragpunkcodes",
+   "cat": "code",
+   "titre": "FragPunk – codes Or et clés de skin (NIJIFRAGPUNK…)",
+   "plateforme": "steam",
+   "via": "",
+   "rarete": "com",
+   "acces": "direct",
+   "gratuit": true,
+   "prix": "Codes bonus",
+   "fin": null,
+   "finTxt": "Peuvent expirer sans prévenir",
+   "nouveau": false,
+   "desc": "NIJIFRAGPUNK : 1 500 Or + 10 canettes + pack d'autocollants. FRAGPUNKFPS et FRAGPUNK2025 sont peut-être expirés.",
+   "conditions": "",
+   "pieges": [
+    "Certains codes listés sont peut-être expirés"
+   ],
+   "etapes": [
+    "Lance FragPunk → engrenage en haut à droite",
+    "« Redeem Codes » → entre le code → « Use »",
+    "Récompense dans la boîte aux lettres"
+   ],
+   "fiabilite": "Site connu",
+   "lien": "https://store.steampowered.com/app/2943650/FragPunk/",
+   "avis": "De l'Or gratuit en 10 secondes.",
+   "emoji": "",
+   "genre": "FPS en équipe · F2P",
+   "tags": [
+    "FPS",
+    "Multijoueur",
+    "Code"
+   ],
+   "source": "https://www.altchar.com/guides/fragpunk-all-promo-codes-november-2026-aBkOJ8I6tyRJ"
+  },
+  {
+   "via": "",
+   "tags": [
+    "Multijoueur",
+    "Free-to-play",
+    "PvP",
+    "Coop"
+   ],
+   "pieges": [
+    "Pas d'urgence : gratuits en permanence"
+   ],
+   "conditions": "Free-to-play (pas une promo à garder).",
+   "nouveau": true,
+   "id": "steamf2p30",
+   "cat": "essai",
+   "titre": "Nouveaux gratuits Steam : Code Red RTS, Underpacked!, Radio Violence, TTM",
+   "plateforme": "steam",
+   "genre": "Stratégie / action multi",
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "prix": "0 €",
+   "fin": null,
+   "finTxt": "Gratuits en permanence",
+   "desc": "Code Red RTS : stratégie temps réel militaire gratuite (jusqu'à 8 joueurs, classé 1v1/2v2). Aussi gratuits : Underpacked! (coop), Radio Violence (4 joueurs local) et TTM (action tactique à 4).",
+   "etapes": [
+    "Ouvre la page Steam de Code Red RTS",
+    "Clique sur « Jouer »",
+    "Cherche les autres titres sur Steam"
+   ],
+   "fiabilite": "Vérifié (page Steam Code Red RTS)",
+   "lien": "https://store.steampowered.com/app/5512840/Code_Red_RTS/",
+   "source": "https://generacionxbox.com/cerramos-el-mes-con-4-nuevos-juegos-gratis-de-steam-accion-espacial-estrategia-juegos-de-mesa-y-puzles/",
+   "avis": "Code Red RTS est le seul vraiment multijoueur en ligne : à tester si tu aimes les RTS."
+  },
+  {
    "cat": "essai",
    "via": "",
    "tags": [
@@ -3068,8 +3374,8 @@
    "rarete": "com",
    "gratuit": false,
    "fin": "2026-11-30T23:59:00+01:00",
-   "nouveau": true,
-   "conditions": "",
+   "nouveau": false,
+   "conditions": "Free-to-play (pas une promo).",
    "pieges": [],
    "fiabilite": "Confirmé (Screen Rant)",
    "source": "https://screenrant.com/steam-2-free-games-leaving-november-30-2026/",
@@ -3079,165 +3385,14 @@
    "plateforme": "steam",
    "genre": "Action / horreur",
    "prix": "Gratuit",
-   "finTxt": "Retiré de Steam le 30 nov.",
-   "desc": "Jeu gratuit du studio Dreamer's Anvil (comme Missile Input) retiré de Steam fin novembre : ajouté à ta bibliothèque avant = gardé.",
+   "finTxt": "Retiré de Steam ce soir (30 nov.)",
+   "desc": "Jeu gratuit de Dreamer's Anvil retiré de Steam fin novembre : s'il est dans ta bibliothèque avant, tu le gardes.",
    "etapes": [
     "Page Steam",
-    "« Jouer » / « Ajouter à la bibliothèque » avant le 30 nov."
+    "« Jouer » / « Ajouter à la bibliothèque » aujourd'hui"
    ],
    "lien": "https://store.steampowered.com/app/1697310/Demon_Sighting/",
-   "avis": "Petit jeu, mais ajoute-le avant qu'il disparaisse."
-  },
-  {
-   "cat": "essai",
-   "via": "",
-   "tags": [
-    "Solo"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": false,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [],
-   "fiabilite": "Screen Rant / ComicBook",
-   "source": "https://screenrant.com/steam-free-10-rated-game-november-2026-keep-forever/",
-   "emoji": "",
-   "id": "jackpotcrash",
-   "titre": "Jackpot Crash Course",
-   "plateforme": "steam",
-   "genre": "Course / casse",
-   "prix": "Gratuit",
-   "finTxt": "Permanent",
-   "desc": "Petit jeu solo très bien noté, gratuit à télécharger et à garder sur Steam.",
-   "etapes": [
-    "Page Steam",
-    "« Jouer »"
-   ],
-   "lien": "https://store.steampowered.com/app/3639010/Jackpot_Crash_Course/",
-   "avis": "Gratuit et très bien noté, ça vaut 10 minutes."
-  },
-  {
-   "cat": "essai",
-   "via": "",
-   "tags": [
-    "Solo"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": false,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [],
-   "fiabilite": "Nouveau F2P",
-   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
-   "emoji": "",
-   "id": "fawe",
-   "titre": "Fawe (devenu free-to-play)",
-   "plateforme": "steam",
-   "genre": "RPG fantasy",
-   "prix": "Gratuit",
-   "finTxt": "Permanent",
-   "desc": "RPG fantasy passé free-to-play le 23 nov. (un DLC « Fawe Gold » payant existe).",
-   "etapes": [
-    "Page Steam",
-    "« Jouer »"
-   ],
-   "lien": "https://store.steampowered.com/app/3528300/Fawe/",
-   "avis": "Le plus intéressant des nouveaux gratuits de la semaine."
-  },
-  {
-   "cat": "essai",
-   "via": "",
-   "tags": [
-    "Solo"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": false,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [],
-   "fiabilite": "Nouveau F2P",
-   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
-   "emoji": "",
-   "id": "elisainn",
-   "titre": "Elisa: the Innkeeper (devenu gratuit)",
-   "plateforme": "steam",
-   "genre": "Visual novel",
-   "prix": "Gratuit",
-   "finTxt": "Permanent",
-   "desc": "Petit jeu narratif passé gratuit pour toujours sur Steam.",
-   "etapes": [
-    "Page Steam",
-    "« Jouer »"
-   ],
-   "lien": "https://store.steampowered.com/app/576400/Elisa_the_Innkeeper/",
-   "avis": "Bonus bibliothèque."
-  },
-  {
-   "cat": "essai",
-   "via": "",
-   "tags": [
-    "Solo",
-    "Horreur"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": false,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [],
-   "fiabilite": "Nouveau F2P",
-   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
-   "emoji": "",
-   "id": "sujeto124",
-   "titre": "Sujeto 124: El hombre de traje (devenu gratuit)",
-   "plateforme": "steam",
-   "genre": "Horreur",
-   "prix": "Gratuit",
-   "finTxt": "Permanent",
-   "desc": "Jeu d'horreur passé gratuit pour toujours sur Steam.",
-   "etapes": [
-    "Page Steam",
-    "« Jouer »"
-   ],
-   "lien": "https://store.steampowered.com/app/2416260/Sujeto_124_El_hombre_de_traje/",
-   "avis": "Petit horreur indé gratuit."
-  },
-  {
-   "cat": "essai",
-   "via": "",
-   "tags": [
-    "Solo"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": false,
-   "fin": null,
-   "nouveau": true,
-   "conditions": "",
-   "pieges": [],
-   "fiabilite": "Nouveau F2P",
-   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
-   "emoji": "",
-   "id": "elena",
-   "titre": "Elena (devenu gratuit)",
-   "plateforme": "steam",
-   "genre": "Aventure / énigmes",
-   "prix": "Gratuit",
-   "finTxt": "Permanent",
-   "desc": "Aventure à énigmes passée gratuite pour toujours sur Steam.",
-   "etapes": [
-    "Page Steam",
-    "« Jouer »"
-   ],
-   "lien": "https://store.steampowered.com/app/513860/Elena/",
-   "avis": "Bonus bibliothèque."
+   "avis": "Petit jeu : ajoute-le juste pour le garder, c'est le dernier jour."
   },
   {
    "id": "missileinput",
@@ -3250,18 +3405,18 @@
    "gratuit": false,
    "prix": "Gratuit",
    "fin": "2026-11-30T23:59:00+01:00",
-   "finTxt": "Retiré de Steam le 30 nov.",
+   "finTxt": "Retiré de Steam ce soir (30 nov.)",
    "nouveau": false,
-   "desc": "Tu pilotes des missiles anti-aériens contre une invasion alien en tapant vite au clavier. Le dev retire le jeu fin novembre : ajouté avant = gardé.",
-   "conditions": "",
+   "desc": "Tu guides des missiles contre une invasion alien en tapant vite au clavier. Retiré de Steam aujourd'hui : ajouté avant = gardé.",
+   "conditions": "Free-to-play (pas une promo).",
    "pieges": [],
    "etapes": [
-    "Cherche Missile Input sur Steam",
-    "« Ajouter à la bibliothèque »"
+    "Page Steam",
+    "« Ajouter à la bibliothèque » aujourd'hui"
    ],
    "fiabilite": "Confirmé (Screen Rant)",
    "lien": "https://store.steampowered.com/app/1871450/Missile_Input/",
-   "avis": "Petit concept original, ajoute-le avant qu'il disparaisse.",
+   "avis": "Dernier jour, ajoute-le en 10 secondes.",
    "emoji": "",
    "genre": "Shooter de frappe au clavier",
    "tags": [
@@ -3302,6 +3457,157 @@
    "titre": "Delta Force – événement « Rally » (récompenses en escouade)"
   },
   {
+   "cat": "essai",
+   "via": "",
+   "tags": [
+    "Solo"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Screen Rant / ComicBook",
+   "source": "https://screenrant.com/steam-free-10-rated-game-november-2026-keep-forever/",
+   "emoji": "",
+   "id": "jackpotcrash",
+   "titre": "Jackpot Crash Course",
+   "plateforme": "steam",
+   "genre": "Course / casse",
+   "prix": "Gratuit",
+   "finTxt": "Permanent",
+   "desc": "Petit jeu solo très bien noté, gratuit à télécharger et à garder sur Steam.",
+   "etapes": [
+    "Page Steam",
+    "« Jouer »"
+   ],
+   "lien": "https://store.steampowered.com/app/3639010/Jackpot_Crash_Course/",
+   "avis": "Gratuit et très bien noté, ça vaut 10 minutes."
+  },
+  {
+   "cat": "essai",
+   "via": "",
+   "tags": [
+    "Solo"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Nouveau F2P",
+   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
+   "emoji": "",
+   "id": "fawe",
+   "titre": "Fawe (devenu free-to-play)",
+   "plateforme": "steam",
+   "genre": "RPG fantasy",
+   "prix": "Gratuit",
+   "finTxt": "Permanent",
+   "desc": "RPG fantasy passé free-to-play le 23 nov. (un DLC « Fawe Gold » payant existe).",
+   "etapes": [
+    "Page Steam",
+    "« Jouer »"
+   ],
+   "lien": "https://store.steampowered.com/app/3528300/Fawe/",
+   "avis": "Le plus intéressant des nouveaux gratuits de la semaine."
+  },
+  {
+   "cat": "essai",
+   "via": "",
+   "tags": [
+    "Solo"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Nouveau F2P",
+   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
+   "emoji": "",
+   "id": "elisainn",
+   "titre": "Elisa: the Innkeeper (devenu gratuit)",
+   "plateforme": "steam",
+   "genre": "Visual novel",
+   "prix": "Gratuit",
+   "finTxt": "Permanent",
+   "desc": "Petit jeu narratif passé gratuit pour toujours sur Steam.",
+   "etapes": [
+    "Page Steam",
+    "« Jouer »"
+   ],
+   "lien": "https://store.steampowered.com/app/576400/Elisa_the_Innkeeper/",
+   "avis": "Bonus bibliothèque."
+  },
+  {
+   "cat": "essai",
+   "via": "",
+   "tags": [
+    "Solo",
+    "Horreur"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Nouveau F2P",
+   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
+   "emoji": "",
+   "id": "sujeto124",
+   "titre": "Sujeto 124: El hombre de traje (devenu gratuit)",
+   "plateforme": "steam",
+   "genre": "Horreur",
+   "prix": "Gratuit",
+   "finTxt": "Permanent",
+   "desc": "Jeu d'horreur passé gratuit pour toujours sur Steam.",
+   "etapes": [
+    "Page Steam",
+    "« Jouer »"
+   ],
+   "lien": "https://store.steampowered.com/app/2416260/Sujeto_124_El_hombre_de_traje/",
+   "avis": "Petit horreur indé gratuit."
+  },
+  {
+   "cat": "essai",
+   "via": "",
+   "tags": [
+    "Solo"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": null,
+   "nouveau": false,
+   "conditions": "",
+   "pieges": [],
+   "fiabilite": "Nouveau F2P",
+   "source": "https://vgtimes.com/gaming-news/175952-four-games-have-become-permanently-free-on-steam-including-a-horror-game-and-a-fantasy-rpg.html",
+   "emoji": "",
+   "id": "elena",
+   "titre": "Elena (devenu gratuit)",
+   "plateforme": "steam",
+   "genre": "Aventure / énigmes",
+   "prix": "Gratuit",
+   "finTxt": "Permanent",
+   "desc": "Aventure à énigmes passée gratuite pour toujours sur Steam.",
+   "etapes": [
+    "Page Steam",
+    "« Jouer »"
+   ],
+   "lien": "https://store.steampowered.com/app/513860/Elena/",
+   "avis": "Bonus bibliothèque."
+  },
+  {
    "id": "steamf2pthanks",
    "cat": "essai",
    "titre": "+4 nouveaux gratuits Steam (Terminus: Day Zero, Might and Magic: The Card Game, Amber Eyes, Lavender's Potion Shop)",
@@ -3331,36 +3637,6 @@
    "lien": "https://store.steampowered.com/search/?term=Terminus%20Day%20Zero",
    "source": "https://screenrant.com/steam-4-free-games-thanksgiving-2026/",
    "avis": "Rien d'indispensable ; Might and Magic: The Card Game si tu aimes les cartes."
-  },
-  {
-   "cat": "code",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": false,
-   "prix": "Gratuit",
-   "fin": null,
-   "finTxt": "Fin non annoncée",
-   "nouveau": false,
-   "desc": "50 Astrites, 2 potions de résonance, 2 inhalateurs, 2 sacs d'énergie et 10 000 crédits.",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [
-    "En jeu : Terminal → Réglages → Autres réglages → Échanger",
-    "Entre WUTHERINGGIFT"
-   ],
-   "fiabilite": "Site connu",
-   "lien": "https://wutheringwaves.kurogames.com/",
-   "avis": "Code simple pour tout le monde.",
-   "emoji": "",
-   "genre": "Action-RPG",
-   "tags": [
-    "Code"
-   ],
-   "source": "https://levvvel.com/wuthering-waves-codes/",
-   "plateforme": "autre",
-   "id": "wuwagift",
-   "titre": "Wuthering Waves – code WUTHERINGGIFT"
   },
   {
    "id": "vaultbreakersdemo",
@@ -3974,66 +4250,6 @@
    "source": ""
   },
   {
-   "id": "warthunder",
-   "cat": "code",
-   "titre": "War Thunder – codes PRINCEOFDARKNESS et 52MONKEYS",
-   "plateforme": "autre",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": false,
-   "prix": "Codes bonus",
-   "fin": null,
-   "finTxt": "Peuvent expirer sans prévenir",
-   "nouveau": false,
-   "desc": "Codes actifs (liste mise à jour le 9 nov.) : PRINCEOFDARKNESS (décal escargot Ozzy Osbourne) et 52MONKEYS (emblème escadron Wukong). WTBUTCHER n'est plus listé partout.",
-   "conditions": "À vérifier",
-   "pieges": [],
-   "etapes": [
-    "Site Gaijin → onglet « Bonus code »",
-    "Entre le code"
-   ],
-   "fiabilite": "",
-   "lien": "https://store.gaijin.net/activate.php",
-   "avis": "Petits bonus cosmétiques si tu joues à War Thunder.",
-   "emoji": "",
-   "genre": "Simu militaire · F2P",
-   "tags": [
-    "À vérifier"
-   ],
-   "source": "https://levvvel.com/war-thunder-codes/"
-  },
-  {
-   "id": "kettlebell",
-   "cat": "pack",
-   "titre": "Kettlebell: Inferno Hotel – effet Afterimage",
-   "plateforme": "steam",
-   "via": "Alienware",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": false,
-   "prix": "Gratuit",
-   "fin": null,
-   "finTxt": "Tant qu'il y a des clés",
-   "nouveau": false,
-   "desc": "Effet visuel exclusif pour Kettlebell: Inferno Hotel (10 ARP).",
-   "conditions": "Stock limité",
-   "pieges": [],
-   "etapes": [
-    "Alienware Arena",
-    "« Get Key »"
-   ],
-   "fiabilite": "",
-   "lien": "https://www.gamerpower.com/open/kettlebell-inferno-hotel-afterimage-effect-key-giveaway",
-   "avis": "Seulement si tu joues au jeu.",
-   "emoji": "",
-   "genre": "Cosmétique",
-   "tags": [
-    "Stock limité"
-   ],
-   "source": ""
-  },
-  {
    "id": "superanimal",
    "cat": "pack",
    "titre": "Super Animal Royale – Bundle",
@@ -4091,34 +4307,6 @@
    "tags": [
     "Officiel"
    ],
-   "source": ""
-  },
-  {
-   "id": "everwind",
-   "cat": "pack",
-   "titre": "Everwind – AW-51 Pack",
-   "plateforme": "steam",
-   "via": "Alienware",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": false,
-   "prix": "DLC",
-   "fin": null,
-   "finTxt": "Stock limité",
-   "nouveau": false,
-   "desc": "Pack exclusif pour Everwind (10 ARP).",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [
-    "Alienware Arena",
-    "« Get Key »"
-   ],
-   "fiabilite": "",
-   "lien": "https://www.gamerpower.com/open/everwind-aw-51-pack-steam-key-giveaway",
-   "avis": "Si tu joues à Everwind.",
-   "emoji": "",
-   "genre": "DLC",
-   "tags": [],
    "source": ""
   },
   {
@@ -4238,43 +4426,48 @@
    "source": ""
   },
   {
-   "id": "fragpunkcodes",
-   "cat": "code",
-   "titre": "FragPunk – codes Or et clés de skin (NIJIFRAGPUNK…)",
-   "plateforme": "autre",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
+   "id": "falloutnv",
+   "cat": "avenir",
+   "titre": "Fallout: New Vegas (clé Steam, Lenovo Game Key Drops)",
+   "plateforme": "steam",
+   "via": "Lenovo Legion",
+   "rarete": "leg",
+   "acces": "condition",
    "gratuit": false,
-   "prix": "Codes bonus",
-   "fin": null,
-   "finTxt": "Peuvent expirer sans prévenir",
+   "prix": "≈ 10 €",
+   "fin": "2026-12-02T23:59:00+01:00",
+   "finTxt": "Le 2 déc. à 18 h (file d'attente)",
    "nouveau": false,
-   "desc": "NIJIFRAGPUNK : 1 500 Or + 10 canettes + pack d'autocollants. FRAGPUNKFPS (1 500 Or + 100 clés de skin Lancer) et FRAGPUNK2025 sont peut-être expirés.",
-   "conditions": "À vérifier",
-   "pieges": [],
+   "desc": "Le jeu de base Fallout: New Vegas en clé Steam à garder, distribué par Lenovo le mercredi 2 déc. à 18 h (heure de Paris), monde entier. Énorme scène de modding.",
+   "conditions": "Compte Lenovo Legion Gaming gratuit + compte Twitch (e-mail vérifié), suivre la chaîne demandée. Clé via un bon Gamesplanet.",
+   "pieges": [
+    "Clés limitées, distribuées par file d'attente : pas garanti",
+    "Extensions (Dead Money, Old World Blues…) non incluses"
+   ],
    "etapes": [
-    "Lance FragPunk → icône engrenage en haut à droite",
-    "« Redeem Codes » → entre le code → « Use »",
-    "Récupère la récompense dans la boîte aux lettres"
+    "Crée ton compte Lenovo Legion et lie Twitch avant le 2 déc.",
+    "Le 2 déc. à 18 h : ouvre la page et rejoins la file",
+    "Échange le bon sur Gamesplanet, puis active la clé sur Steam"
    ],
-   "fiabilite": "",
-   "lien": "https://www.altchar.com/guides/fragpunk-all-promo-codes-november-2026-aBkOJ8I6tyRJ",
-   "avis": "Si tu testes le nouveau mode Farlands de FragPunk : de l'Or gratuit en 10 secondes.",
+   "fiabilite": "Officiel (Lenovo) + sources concordantes",
+   "lien": "https://gaming.lenovo.com/game-key-drops/post/coming-soon-fallout-new-vegas---game-key-drops-pe3OPbZgIvjPvyq",
+   "avis": "Grosse pépite pour le modding : mets une alarme mercredi 17 h 55.",
    "emoji": "",
-   "genre": "FPS en équipe · F2P",
+   "genre": "RPG post-apo / FPS",
    "tags": [
-    "FPS",
-    "À vérifier"
+    "Solo",
+    "Modding",
+    "Stock limité",
+    "À garder"
    ],
-   "source": ""
+   "source": "https://www.ggrecon.com/articles/fallout-new-vegas-free-steam-lenovo/"
   },
   {
    "id": "jwe2",
    "cat": "jeu",
    "titre": "Jurassic World Evolution 2 + Radiolight",
    "plateforme": "prime",
-   "via": "",
+   "via": "Amazon Luna",
    "rarete": "leg",
    "acces": "condition",
    "gratuit": false,
@@ -4282,8 +4475,8 @@
    "fin": "2026-12-16T23:59:00+01:00",
    "finTxt": "Jusqu'au 16 déc.",
    "nouveau": false,
-   "desc": "Construis et gère ton propre Jurassic Park avec dinosaures, plus Radiolight (petit jeu d'horreur). Codes à activer sur Epic.",
-   "conditions": "Prime",
+   "desc": "Construis ton Jurassic Park, plus Radiolight (petit jeu d'horreur). Codes à activer sur Epic.",
+   "conditions": "Abonnement Amazon Prime déjà actif.",
    "pieges": [],
    "etapes": [
     "luna.amazon.com/claims avec ton compte Prime",
@@ -4291,22 +4484,22 @@
     "Active le code sur Epic"
    ],
    "fiabilite": "Officiel",
-   "lien": "https://luna.amazon.com/claims",
-   "avis": "Gros jeu payant à garder à vie : la meilleure prise Prime de la semaine.",
+   "lien": "https://luna.amazon.com/claims/home",
+   "avis": "Gros jeu payant à garder si tu as Prime.",
    "emoji": "",
    "genre": "Gestion de parc · horreur",
    "tags": [
     "Prime",
     "Officiel"
    ],
-   "source": ""
+   "source": "https://nerdzap.com/free-games/prime-gaming/"
   },
   {
    "id": "wrcgen",
    "cat": "jeu",
    "titre": "WRC Generations",
    "plateforme": "prime",
-   "via": "",
+   "via": "Amazon Luna",
    "rarete": "epi",
    "acces": "condition",
    "gratuit": false,
@@ -4315,7 +4508,7 @@
    "finTxt": "Jusqu'au 9 déc.",
    "nouveau": false,
    "desc": "Jeu de rallye officiel à garder, code Epic avec Prime.",
-   "conditions": "Prime",
+   "conditions": "Abonnement Amazon Prime déjà actif.",
    "pieges": [],
    "etapes": [
     "luna.amazon.com/claims",
@@ -4323,8 +4516,8 @@
     "Active le code sur Epic"
    ],
    "fiabilite": "Officiel",
-   "lien": "https://luna.amazon.com/claims",
-   "source": "https://nerdzap.com/free-games/",
+   "lien": "https://luna.amazon.com/claims/home",
+   "source": "https://nerdzap.com/free-games/prime-gaming/",
    "avis": "Bonne simu de rallye gratuite avec Prime.",
    "emoji": "",
    "genre": "Course / rallye",
@@ -4335,9 +4528,9 @@
   {
    "id": "werewolfprime",
    "cat": "jeu",
-   "titre": "Werewolf: The Apocalypse – Earthblood + Clem",
+   "titre": "Werewolf: The Apocalypse – Earthblood + CLeM",
    "plateforme": "prime",
-   "via": "",
+   "via": "Amazon Luna",
    "rarete": "epi",
    "acces": "condition",
    "gratuit": false,
@@ -4345,55 +4538,24 @@
    "fin": "2026-12-23T23:59:00+01:00",
    "finTxt": "Jusqu'au 23 déc.",
    "nouveau": false,
-   "desc": "Incarne un loup-garou guerrier qui alterne infiltration et carnage, plus Clem (petite aventure). Codes Prime à activer sur Epic.",
-   "conditions": "Prime",
+   "desc": "Loup-garou guerrier entre infiltration et carnage, plus CLeM (petite aventure). Codes Epic avec Prime.",
+   "conditions": "Abonnement Amazon Prime déjà actif.",
    "pieges": [],
    "etapes": [
-    "luna.amazon.com/claims avec ton compte Prime",
+    "luna.amazon.com/claims",
     "« Réclamer » → code",
     "Active le code sur Epic"
    ],
    "fiabilite": "Officiel",
-   "lien": "https://luna.amazon.com/claims",
-   "avis": "Jeu d'action payant à garder à vie, inclus dans Prime.",
+   "lien": "https://luna.amazon.com/claims/home",
+   "avis": "Jeu d'action payant à garder, inclus dans Prime.",
    "emoji": "",
-   "genre": "Action brutale · aventure",
+   "genre": "Action · aventure",
    "tags": [
     "Prime",
     "Officiel"
    ],
-   "source": ""
-  },
-  {
-   "id": "primeautres",
-   "cat": "jeu",
-   "titre": "Autres jeux Prime (Trash Goblin, KIBORG, Squirrel with a Gun, Caravan SandWitch, CLeM, WarBreeds…)",
-   "plateforme": "prime",
-   "via": "",
-   "rarete": "epi",
-   "acces": "condition",
-   "gratuit": false,
-   "prix": "15–40 €",
-   "fin": "2027-01-08T23:59:00+01:00",
-   "finTxt": "KIBORG et Trash Goblin finissent le 2 déc.",
-   "nouveau": false,
-   "desc": "Petits jeux à garder avec Prime : Trash Goblin et KIBORG (jusqu'au 2 déc.), Squirrel with a Gun (9 déc.), Caravan SandWitch (16 déc.), CLeM (23 déc.), WarBreeds sur GOG (8 janv.).",
-   "conditions": "Prime",
-   "pieges": [],
-   "etapes": [
-    "Luna avec Prime",
-    "Réclame chaque jeu"
-   ],
-   "fiabilite": "",
-   "lien": "https://luna.amazon.com/claims",
-   "avis": "KIBORG (action) et Ad Infinitum (horreur FPS) pour toi.",
-   "emoji": "",
-   "genre": "Divers",
-   "tags": [
-    "Prime",
-    "FPS"
-   ],
-   "source": ""
+   "source": "https://www.notebookcheck.net/Amazon-adds-two-new-free-games-to-Luna.1456768.0.html"
   },
   {
    "id": "gpfinals",
@@ -4446,7 +4608,7 @@
    "prix": "",
    "fin": "2027-02-10T23:59:00+01:00",
    "finTxt": "Avant le 10 fév. 2027",
-   "desc": "2 skins d'opérateur, 4 plans d'armes, exécution, emote, carte de visite animée et plus.",
+   "desc": "Skins d'opérateur, plans d'armes, exécution, emote, carte de visite animée et plus.",
    "conditions": "Abonnement Game Pass, compte Activision lié.",
    "pieges": [
     "Abonnement payant requis"
@@ -4458,7 +4620,7 @@
    "fiabilite": "Fiable",
    "lien": "https://www.xbox.com/fr-FR/xbox-game-pass/in-game-benefits",
    "source": "https://purexbox.com/guides/xbox-adds-more-perks-for-game-pass-members-november-2026",
-   "avis": "Gros pack cosmétique.",
+   "avis": "Le plus gros pack FPS du Game Pass en ce moment.",
    "nouveau": false
   },
   {
@@ -4477,24 +4639,24 @@
    "acces": "condition",
    "rarete": "epi",
    "gratuit": false,
-   "prix": "9,75 €",
+   "prix": "9,99 $",
    "fin": null,
    "finTxt": "Jusqu'à épuisement des clés",
    "nouveau": false,
-   "desc": "Action-RPG hack'n'slash (style Diablo) de 2024 en clé Steam à garder, distribué sur Alienware Arena.",
-   "conditions": "Compte Alienware Arena gratuit avec au moins 10 ARP (points obtenus en se connectant / faisant des petites quêtes).",
+   "desc": "Action-RPG hack'n'slash en clé Steam à garder, distribué sur Alienware Arena.",
+   "conditions": "Compte Alienware Arena avec au moins 10 ARP (points gagnés en se connectant / petites quêtes).",
    "pieges": [
     "Stock de clés limité",
-    "Il faut d'abord gagner 10 ARP sur le site"
+    "Il faut d'abord gagner 10 ARP"
    ],
    "etapes": [
-    "Ouvre la page de l'offre (redirige vers Alienware Arena)",
+    "Ouvre la page de l'offre sur Alienware Arena",
     "Connecte-toi / crée un compte",
-    "Clique sur « Get Key » puis active la clé dans Steam"
+    "« Get Key » puis active la clé dans Steam"
    ],
-   "fiabilite": "Fiable",
-   "lien": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
-   "source": "https://www.gamerpower.com/dwarven-realms-steam-key-giveaway",
+   "fiabilite": "Confirmé (GamerPower 29 nov.)",
+   "lien": "https://na.alienwarearena.com/ucf/show/2175676/boards/contest-and-giveaways-global/Giveaway/dwarven-realms-steam-game-key-giveaway",
+   "source": "https://www.gamerpower.com/all/free-games",
    "avis": "Bon petit ARPG coop, ça vaut les 10 ARP."
   },
   {
@@ -4542,20 +4704,23 @@
    "fin": "2026-12-09T16:00:00+01:00",
    "finTxt": "Jusqu'au 9 déc. 16h",
    "nouveau": false,
-   "desc": "Objets en jeu gratuits (combinaison Vault 21 + Joshua Tree pour Fallout 76, skin Beowulf pour Starfield). Pas les jeux complets.",
-   "conditions": "Inscription aux e-mails Bethesda",
+   "desc": "Combinaison Vault 21 + Arbre de Josué (C.A.M.P.) pour Fallout 76 et skin d'arme Beowulf « Battle-Hardened » pour Starfield. Pas les jeux.",
+   "conditions": "Compte Bethesda.net + accepter les e-mails marketing Bethesda (on peut se désinscrire après).",
    "pieges": [],
    "etapes": [
-    "Liste DLC GamerPower",
-    "Ouvre le Bethesda Bundle"
+    "Ouvre la page, connecte-toi",
+    "Accepte les e-mails puis « CLAIM NOW »",
+    "En jeu : fabrique la combinaison à l'établi d'armure, place l'arbre via C.A.M.P."
    ],
-   "fiabilite": "",
+   "fiabilite": "Officiel (vérifié le 30 nov.)",
    "lien": "https://freebundle.bethesda.net",
-   "avis": "Si tu as l'un des deux jeux.",
+   "avis": "Si tu as Fallout 76 ou Starfield : 1 minute, puis désabonne-toi des mails.",
    "emoji": "",
    "genre": "Objets en jeu",
-   "tags": [],
-   "source": "https://www.gamerpower.com/all/free-dlc"
+   "tags": [
+    "Multijoueur"
+   ],
+   "source": "https://freebundle.bethesda.net"
   },
   {
    "id": "gpfragpunk",
@@ -4575,7 +4740,7 @@
    "prix": "",
    "fin": "2026-12-10T23:59:00+01:00",
    "finTxt": "Avant le 10 déc.",
-   "desc": "Set de skins d'armes Frozen Storm à réclamer.",
+   "desc": "Set de skins d'armes Frozen Storm à réclamer en jeu.",
    "conditions": "Abonnement Game Pass.",
    "pieges": [
     "Abonnement payant requis"
@@ -4587,26 +4752,27 @@
    "fiabilite": "Fiable",
    "lien": "https://www.xbox.com/fr-FR/xbox-game-pass/in-game-benefits",
    "source": "https://purexbox.com/guides/xbox-adds-more-perks-for-game-pass-members-november-2026",
-   "avis": "À prendre si Game Pass.",
+   "avis": "À prendre avant le 10 déc. si tu as le Game Pass.",
    "nouveau": false
   },
   {
    "cat": "pack",
-   "via": "",
+   "via": "Twitch",
    "rarete": "rar",
    "acces": "condition",
    "gratuit": false,
-   "fin": "2026-12-11T10:00:00+01:00",
+   "fin": "2026-12-11T09:59:00+01:00",
    "nouveau": false,
-   "conditions": "Compte NetEase lié à Twitch",
+   "conditions": "Compte NetEase lié à Twitch, 4 h de visionnage.",
    "pieges": [],
-   "fiabilite": "Fiable",
+   "fiabilite": "Fiable (campagne toujours listée le 30 nov.)",
    "emoji": "",
    "tags": [
     "FPS",
-    "Multijoueur"
+    "Multijoueur",
+    "Twitch Drops"
    ],
-   "source": "https://insider-gaming.com/all-marvel-rivals-season-11-twitch-drops-how-to-get-them/",
+   "source": "https://badgebase.de/drops/",
    "id": "rivalss11drops",
    "titre": "Marvel Rivals – Saison 11 : costume Will of Galacta (Twitch Drops)",
    "plateforme": "autre",
@@ -4615,11 +4781,44 @@
    "finTxt": "Jusqu'au 11 déc.",
    "desc": "Spray (30 min), plaque (1 h), emote (2 h) et costume (4 h) en regardant n'importe quel stream Marvel Rivals avec drops.",
    "lien": "https://www.twitch.tv/drops/campaigns",
-   "avis": "Facile en laissant un stream tourner.",
+   "avis": "Laisse un stream tourner en fond : un costume gratuit.",
    "etapes": [
-    "Ouvre la page",
-    "Récupère-le"
+    "Lie ton compte NetEase à Twitch",
+    "Regarde un live Marvel Rivals « Drops activés »",
+    "Réclame dans l'inventaire Twitch"
    ]
+  },
+  {
+   "id": "primeautres",
+   "cat": "jeu",
+   "titre": "Autres jeux Prime (KIBORG, Trash Goblin, Squirrel with a Gun, Caravan SandWitch, Arcadia Fallen, Warbreeds)",
+   "plateforme": "prime",
+   "via": "Amazon Luna",
+   "rarete": "rar",
+   "acces": "condition",
+   "gratuit": false,
+   "prix": "15–40 €",
+   "fin": "2027-01-08T23:59:00+01:00",
+   "finTxt": "KIBORG et Trash Goblin finissent le 2 déc.",
+   "nouveau": false,
+   "desc": "Avec Prime : KIBORG et Trash Goblin (jusqu'au 2 déc.), Squirrel with a Gun (9 déc.), Caravan SandWitch (16 déc.), Arcadia Fallen (28 déc.), Warbreeds sur GOG (8 janv.). Pas encore de jeux de décembre annoncés.",
+   "conditions": "Abonnement Amazon Prime déjà actif.",
+   "pieges": [
+    "Certains passent par l'appli Amazon Games"
+   ],
+   "etapes": [
+    "luna.amazon.com/claims",
+    "Réclame chaque jeu"
+   ],
+   "fiabilite": "Confirmé (NerdZap 29 nov.)",
+   "lien": "https://luna.amazon.com/claims/home",
+   "avis": "Prends KIBORG (action/roguelite) avant le 2 déc.",
+   "emoji": "",
+   "genre": "Divers",
+   "tags": [
+    "Prime"
+   ],
+   "source": "https://nerdzap.com/free-games/prime-gaming/"
   },
   {
    "id": "gpapex",
@@ -4642,7 +4841,7 @@
    "desc": "Pack d'objets Apex offert aux abonnés Game Pass.",
    "conditions": "Abonnement Game Pass, compte EA lié.",
    "pieges": [
-    "Contenu pas détaillé"
+    "Abonnement payant requis"
    ],
    "etapes": [
     "Appli Xbox > Game Pass > Avantages",
@@ -4651,13 +4850,13 @@
    "fiabilite": "Fiable",
    "lien": "https://www.xbox.com/fr-FR/xbox-game-pass/in-game-benefits",
    "source": "https://purexbox.com/guides/xbox-adds-more-perks-for-game-pass-members-november-2026",
-   "avis": "Bonus sympa.",
+   "avis": "Si tu as le Game Pass et joues à Apex.",
    "nouveau": false
   },
   {
    "id": "playtrackerquest",
    "cat": "cle",
-   "titre": "PlayTracker Quest : clés Steam contre missions (Call of Juarez, Syberia II, Cook Serve Delicious…)",
+   "titre": "PlayTracker Quest : clés Steam contre missions (Cook Serve Delicious, Syberia II, Nova Lands…)",
    "plateforme": "steam",
    "via": "PlayTracker Quest",
    "rarete": "rar",
@@ -4667,122 +4866,133 @@
    "fin": null,
    "finTxt": "Stock limité (pas de date)",
    "nouveau": false,
-   "desc": "Site de récompenses connu : tu gagnes des points en jouant à tes propres jeux (missions), puis tu les échanges contre des clés Steam. Catalogue du moment : Call of Juarez, Syberia II et 3, Cook, Serve, Delicious!, Nova Lands, Move or Die, Hammerwatch, Epistory, FAR: Lone Sails, Roguebook, ISLANDERS…",
-   "conditions": "Stock limité",
-   "pieges": [],
+   "desc": "Tu gagnes des Gift Tokens en jouant à tes jeux (missions), puis 1 token = 1 clé Steam. En stock : Medieval Crafter: Blacksmith, Sodaman, Log Away, Pupple Pop ; stock limité : Cook, Serve, Delicious!, Nova Lands, Syberia II, Letter Quest Remastered, SLAYER MAGE, Golden Light…",
+   "conditions": "Compte PlayTracker lié à Steam, missions à faire.",
+   "pieges": [
+    "Pas instantané : il faut gagner des tokens"
+   ],
    "etapes": [
     "Compte PlayTracker + lie ton Steam",
     "Fais les missions",
-    "Échange tes points contre une clé"
+    "Échange un token contre une clé"
    ],
-   "fiabilite": "Site connu",
+   "fiabilite": "Site connu (vérifié le 30 nov.)",
    "lien": "https://playtracker.net/quest/giveaways/",
-   "avis": "Pas instantané (il faut accumuler des points), mais aucune dépense et plein de vrais jeux payants.",
+   "avis": "Aucune dépense, de vrais jeux payants, mais il faut un peu de patience.",
    "emoji": "",
    "genre": "Divers · gros catalogue",
    "tags": [
     "Site connu",
     "Stock limité"
    ],
-   "source": ""
+   "source": "https://playtracker.net/quest/giveaways/"
   },
   {
    "id": "twitchfps",
    "cat": "pack",
-   "titre": "Twitch Drops FPS (Delta Force, BF6, Warzone, Rivals…)",
+   "titre": "Twitch Drops FPS & multi (Delta Force, Warzone, Rivals, WoWs, Division 2…)",
    "plateforme": "autre",
-   "via": "",
+   "via": "Twitch",
    "rarete": "rar",
    "acces": "condition",
    "gratuit": false,
    "prix": "Gratuit",
    "fin": null,
-   "finTxt": "Selon le jeu (26 nov. → 17 déc.)",
+   "finTxt": "Selon le jeu (30 nov. → 22 déc.)",
    "nouveau": false,
-   "desc": "Objets gratuits en regardant des streams : Delta Force, THE FINALS, FragPunk, WARDOGS (≈26 nov.), PAYDAY 3, World of Warships (27 nov.), Star Citizen (28 nov.), Overwatch (1er déc.), Apex Legends (2 déc.), Warzone (4 déc.), The First Descendant (9 déc.), Marvel Rivals S11 (11 déc.), Once Human (17 déc.)…",
-   "conditions": "",
-   "pieges": [],
+   "desc": "Campagnes en cours : World of Tanks (30 nov. 17h), Overwatch Reign of Talon (1er déc.), World of Warships (3 déc.), Delta Force DFI Finals (3 déc.), The Division 2 (3 déc.), Warzone MW4 S1 (4 déc.), Once Human (4 déc.), GunZ (4 déc.), NARAKA (7 déc.), The First Descendant (9 déc.), Marvel Rivals S11 (11 déc.), Subnautica 2 (12 déc.), HITMAN (13 déc.), Dead by Daylight (22 déc.).",
+   "conditions": "Lier son compte de jeu à Twitch ; certaines campagnes (Delta Force « Sub ») demandent un abonnement à une chaîne.",
+   "pieges": [
+    "Certaines campagnes ne donnent que des badges ou demandent un abonnement payant"
+   ],
    "etapes": [
-    "Lie ton compte jeu sur la page Drops de l'éditeur",
-    "Regarde un stream avec « Drops activés »",
+    "Lie ton compte de jeu sur la page Drops de l'éditeur",
+    "Regarde un stream « Drops activés »",
     "Réclame dans l'inventaire Twitch"
    ],
-   "fiabilite": "Site connu",
+   "fiabilite": "Liste vérifiée le 30 nov.",
    "lien": "https://www.twitch.tv/drops/campaigns",
-   "avis": "Lie ton compte de jeu à Twitch et laisse tourner un stream : skins gratuits pour tes FPS.",
+   "avis": "Choisis les jeux auxquels tu joues et laisse un stream tourner.",
    "emoji": "",
    "genre": "Objets en jeu",
    "tags": [
     "FPS",
-    "Site connu"
+    "Multijoueur",
+    "Twitch Drops"
    ],
-   "source": "https://drophunter.app/drops"
+   "source": "https://badgebase.de/drops/"
   },
   {
-   "cat": "jeu",
-   "via": "",
+   "via": "Twitch",
    "tags": [
-    "Abonnement requis"
+    "FPS",
+    "Multijoueur",
+    "Twitch Drops"
    ],
-   "acces": "condition",
-   "rarete": "com",
-   "gratuit": false,
-   "fin": "2027-01-04T23:59:00+01:00",
+   "conditions": "Compte Activision lié à Twitch.",
+   "pieges": [
+    "Contenu exact à vérifier sur la page de la campagne"
+   ],
+   "etapes": [
+    "Lie ton compte Activision à Twitch",
+    "Regarde un live MW4 / Warzone « Drops activés »",
+    "Réclame dans l'inventaire Twitch"
+   ],
+   "fiabilite": "Campagne listée (badgebase, 30 nov.)",
+   "source": "https://badgebase.de/drops/",
    "nouveau": true,
-   "conditions": "Abonnement PS Plus actif requis (et une PS4/PS5).",
-   "pieges": [],
-   "fiabilite": "Officiel",
-   "source": "https://nexorift.blogspot.com/2026/11/free-games-to-claim-this-week-nov-27-2026.html",
-   "emoji": "",
-   "id": "psplusdec",
-   "titre": "PS Plus décembre : Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
-   "plateforme": "ps",
-   "genre": "Multi",
-   "prix": "~120 € au total",
-   "finTxt": "Du 1er déc. au 4 jan.",
-   "desc": "Les jeux PS Plus du mois de décembre, à ajouter à ta bibliothèque PlayStation.",
-   "etapes": [
-    "À partir du 1er déc. : PlayStation Store > PS Plus",
-    "Ajoute chaque jeu à ta bibliothèque"
-   ],
-   "lien": "https://www.playstation.com/fr-fr/ps-plus/whats-new/",
-   "avis": "Seulement si tu as une PlayStation et PS Plus."
+   "prix": "Gratuit",
+   "fin": "2026-12-04T05:59:00+01:00",
+   "id": "mw4s1drops",
+   "cat": "pack",
+   "titre": "Call of Duty MW4 / Warzone – Twitch Drops Saison 1",
+   "plateforme": "autre",
+   "genre": "FPS",
+   "acces": "condition",
+   "rarete": "com",
+   "gratuit": false,
+   "finTxt": "Jusqu'au 4 déc. 6h",
+   "desc": "Campagne Twitch Drops « Modern Warfare 4 Season 1 » : cosmétiques (emblème, carte de visite, charme d'arme…) en regardant des lives CoD avec drops. Le détail exact est sur la page de la campagne.",
+   "lien": "https://www.twitch.tv/drops/campaigns",
+   "avis": "Cosmétiques mineurs, mais rien à payer si tu joues à Warzone."
   },
   {
-   "cat": "essai",
-   "via": "",
-   "rarete": "com",
-   "acces": "condition",
-   "gratuit": false,
-   "prix": "Essai gratuit",
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "nouveau": false,
-   "desc": "Deux jeux jouables gratuitement ce week-end avec un Game Pass (pas de shooter cette semaine).",
-   "conditions": "Game Pass Ultimate, Premium ou Essential",
-   "pieges": [],
-   "etapes": [
-    "Ouvre la page Free Play Days",
-    "Installe le jeu",
-    "Joue jusqu'au 29 nov."
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://www.xbox.com/fr-FR/games/free-play-days",
-   "avis": "Bof pour toi : stratégie seulement.",
-   "emoji": "",
-   "genre": "Stratégie",
+   "via": "GamerPower / Gamebrief",
    "tags": [
-    "Essai",
-    "Game Pass"
+    "Packs",
+    "Multijoueur"
    ],
-   "source": "https://news.xbox.com/en-us/2026/11/26/free-play-days-11-26-2026/",
-   "plateforme": "xbox",
-   "id": "freeplaydays1126",
-   "titre": "Free Play Days Xbox : Warhammer 40K Mechanicus + Little Rocket Lab"
+   "conditions": "Souvent un compte Alienware Arena (quelques ARP) ; certains sont consoles uniquement.",
+   "pieges": [
+    "Plusieurs packs sont consoles ou nouveaux comptes uniquement",
+    "Stocks limités"
+   ],
+   "etapes": [
+    "Ouvre la liste Gamebrief",
+    "Clique sur le pack du jeu qui t'intéresse",
+    "Suis le lien officiel et échange la clé en jeu"
+   ],
+   "fiabilite": "Site connu (liste du 30 nov. 10h15)",
+   "source": "https://www.gamebrief.net/giveaways",
+   "nouveau": true,
+   "prix": "Gratuit",
+   "fin": null,
+   "id": "packsdivers30",
+   "cat": "pack",
+   "titre": "+12 packs repérés le 30 nov. (WoWs Godzilla vs Kong, Rocket League, Destiny 2, Minecraft…)",
+   "plateforme": "autre",
+   "genre": "Packs en jeu",
+   "acces": "condition",
+   "rarete": "com",
+   "gratuit": false,
+   "finTxt": "Variable / stock limité",
+   "desc": "World of Warships Godzilla vs. Kong Supply Drop, codes Rocket League, codes d'emblème Destiny 2 (Be True…), World of Tanks invite/bonus code, Metaball maillot, Pirate Souls pack, Farming Simulator 17 DLC Horsch, Minecraft (Peace Builders, Seaside Story, Vibrant Adventurers), MTG Arena, Genshin, Idle Champions.",
+   "lien": "https://www.gamebrief.net/giveaways",
+   "avis": "Prends seulement ceux des jeux auxquels tu joues (WoWs, Rocket League, Destiny 2)."
   },
   {
    "cat": "pack",
-   "via": "",
+   "via": "Twitch",
    "rarete": "com",
    "acces": "condition",
    "gratuit": false,
@@ -4790,26 +5000,26 @@
    "fin": "2026-11-30T17:00:00+01:00",
    "finTxt": "Jusqu'au 30 nov. 17h (réclamer avant le 7 déc.)",
    "nouveau": false,
-   "desc": "Style Thanksgiving, décalcos « Festive Turkey », emplacement de garage, kits et directives.",
-   "conditions": "Lier Wargaming + Twitch et regarder 3 h de live par campagne.",
+   "desc": "Style Thanksgiving, décalcos, emplacement de garage, kits et directives.",
+   "conditions": "Lier Wargaming + Twitch et regarder les lives WoT avec drops.",
    "pieges": [],
    "etapes": [
     "Lie tes comptes Wargaming et Twitch",
     "Regarde un live WoT avec drops",
     "Réclame dans ton inventaire Twitch"
    ],
-   "fiabilite": "Vérifié via sources",
+   "fiabilite": "Campagne listée (badgebase, 30 nov.)",
    "lien": "https://www.twitch.tv/drops/inventory",
-   "avis": "Seulement si tu joues à WoT.",
+   "avis": "Dernières heures : seulement si tu joues à WoT.",
    "emoji": "",
    "genre": "Tanks multijoueur",
    "tags": [
     "Twitch Drops",
     "Multijoueur"
    ],
-   "source": "https://worldoftanks.com/en/news/specials/black-friday-sales-missions-drops-november-2026/",
+   "source": "https://badgebase.de/drops/",
    "id": "wotdrops",
-   "titre": "World of Tanks – Twitch Drops Thanksgiving / Black Friday",
+   "titre": "World of Tanks – Twitch Drops Black Friday",
    "plateforme": "autre"
   },
   {
@@ -4862,7 +5072,7 @@
    "prix": "",
    "fin": "2026-12-29T23:59:00+01:00",
    "finTxt": "Avant le 29 déc.",
-   "desc": "Uzi, arc, lunettes à bulles et jupe vert et noir.",
+   "desc": "Pack Fall 2026 Benefits (uzi, arc, lunettes, tenue).",
    "conditions": "Abonnement Game Pass.",
    "pieges": [],
    "etapes": [
@@ -4872,8 +5082,38 @@
    "fiabilite": "Fiable",
    "lien": "https://www.xbox.com/fr-FR/xbox-game-pass/in-game-benefits",
    "source": "https://purexbox.com/guides/xbox-adds-more-perks-for-game-pass-members-november-2026",
-   "avis": "Petit bonus.",
+   "avis": "Petit bonus Game Pass.",
    "nouveau": false
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "tags": [
+    "Abonnement requis"
+   ],
+   "acces": "condition",
+   "rarete": "com",
+   "gratuit": false,
+   "fin": "2027-01-04T23:59:00+01:00",
+   "nouveau": false,
+   "conditions": "Abonnement PS Plus actif requis (et une PS4/PS5).",
+   "pieges": [],
+   "fiabilite": "Officiel",
+   "source": "https://nexorift.blogspot.com/2026/11/free-games-to-claim-this-week-nov-27-2026.html",
+   "emoji": "",
+   "id": "psplusdec",
+   "titre": "PS Plus décembre : Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+   "plateforme": "ps",
+   "genre": "Multi",
+   "prix": "~120 € au total",
+   "finTxt": "Du 1er déc. au 4 jan.",
+   "desc": "Les jeux PS Plus du mois de décembre, à ajouter à ta bibliothèque PlayStation.",
+   "etapes": [
+    "À partir du 1er déc. : PlayStation Store > PS Plus",
+    "Ajoute chaque jeu à ta bibliothèque"
+   ],
+   "lien": "https://www.playstation.com/fr-fr/ps-plus/whats-new/",
+   "avis": "Seulement si tu as une PlayStation et PS Plus."
   },
   {
    "id": "wothunter2pulsar",
@@ -4909,41 +5149,9 @@
    "nouveau": false
   },
   {
-   "id": "primearcadia",
-   "cat": "jeu",
-   "titre": "Arcadia Fallen (Prime Gaming)",
-   "plateforme": "prime",
-   "via": "Amazon Luna / Prime",
-   "genre": "RPG narratif fantasy",
-   "tags": [
-    "Solo"
-   ],
-   "acces": "condition",
-   "rarete": "com",
-   "gratuit": false,
-   "prix": "≈ 19,99 €",
-   "fin": null,
-   "finTxt": "Dispo depuis le 24 nov.",
-   "desc": "Nouveau jeu offert aux abonnés Prime depuis aujourd'hui.",
-   "conditions": "Abonnement Amazon Prime.",
-   "pieges": [
-    "Se lance via l'appli Amazon Games"
-   ],
-   "etapes": [
-    "Page des jeux offerts Luna",
-    "Récupère Arcadia Fallen",
-    "Installe via Amazon Games"
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://luna.amazon.com/claims/home",
-   "source": "https://www.ggrecon.com/articles/prime-gaming-free-games-november-2026/",
-   "avis": "Sympa si tu as déjà Prime.",
-   "nouveau": false
-  },
-  {
    "id": "bf6codes",
    "cat": "code",
-   "titre": "Battlefield 6 – codes PHOENIX, ACE, GHOSTRIDER…",
+   "titre": "Battlefield 6 / REDSEC – codes PHOENIX, ACE, GHOSTRIDER…",
    "plateforme": "ea",
    "via": "",
    "genre": "FPS militaire",
@@ -4958,77 +5166,49 @@
    "prix": "",
    "fin": null,
    "finTxt": "Sans date ; EA peut les couper",
-   "desc": "Skin d'hélico « Phoenix Flight » (PHOENIX), autocollant (ACE), écusson (GHOSTRIDER) et titres (AVIATOR, SKILLISSUES4…).",
-   "conditions": "Posséder Battlefield 6, plateforme liée au compte EA.",
+   "desc": "PHOENIX (skin d'hélico « Phoenix Flight »), ACE (autocollant), GHOSTRIDER (écusson), AVIATOR, SKILLISSUES4, ILOVEPORTALS4, BATTLEDADS4, AKAJOHNS4 (titres). Marchent aussi dans REDSEC, le battle royale gratuit.",
+   "conditions": "Compte EA ; Battlefield 6 ou REDSEC (gratuit).",
    "pieges": [
-    "Certains codes peuvent ne plus marcher"
+    "Liste vérifiée début octobre : certains codes peuvent ne plus marcher"
    ],
    "etapes": [
     "Page d'échange BF6, connecte ton compte EA",
-    "Saisis les codes"
+    "Saisis chaque code puis confirme",
+    "Récompense dans la boîte de réception en jeu"
    ],
    "fiabilite": "Moyenne",
    "lien": "https://www.ea.com/fr/games/battlefield/battlefield-6/redeem",
    "source": "https://www.gamesradar.com/games/battlefield/battlefield-6-codes/",
-   "avis": "1 minute, le skin d'hélico vaut le coup.",
+   "avis": "1 minute, le skin d'hélico vaut le coup même sur REDSEC gratuit.",
    "nouveau": false
   },
   {
    "cat": "pack",
-   "via": "",
+   "via": "Discord",
    "rarete": "com",
    "acces": "condition",
    "gratuit": false,
    "fin": null,
    "nouveau": false,
-   "conditions": "Compte Discord",
+   "conditions": "Compte Discord (PC ou navigateur).",
    "pieges": [],
    "fiabilite": "Fiable",
    "emoji": "",
    "tags": [],
-   "source": "https://insider-gaming.com/gta-6-discord-quest-free-rewards/",
+   "source": "https://khelnow.com/gaming/gta-6-discord-quest-guide-202611",
    "id": "discordgta6",
    "titre": "Discord Quest GTA VI – 240 Orbs",
    "plateforme": "autre",
    "genre": "Récompense Discord",
    "prix": "Gratuit",
    "finTxt": "Durée limitée",
-   "desc": "240 Orbs Discord pour regarder 1 min de trailer GTA VI (Orbs = boutique Discord).",
+   "desc": "240 Orbs Discord pour regarder 1 min de trailer GTA VI (Orbs = boutique Discord : décorations, crédits Nitro).",
    "lien": "https://discord.com/quests",
    "avis": "1 minute, ça ne coûte rien.",
    "etapes": [
-    "Ouvre la page",
-    "Récupère-le"
-   ]
-  },
-  {
-   "id": "ride6bikes",
-   "cat": "dlc",
-   "titre": "RIDE 6 – Welcome Bikes Pack",
-   "plateforme": "steam",
-   "via": "",
-   "rarete": "com",
-   "acces": "condition",
-   "gratuit": false,
-   "prix": "2,99 €",
-   "fin": null,
-   "finTxt": "Stock limité",
-   "nouveau": false,
-   "desc": "DLC de motos pour RIDE 6 (clé Steam via Alienware Arena).",
-   "conditions": "Compte Alienware (10 ARP) + jeu de base",
-   "pieges": [],
-   "etapes": [
-    "Ouvre la page",
-    "Récupère-le"
-   ],
-   "fiabilite": "GamerPower",
-   "lien": "https://www.gamerpower.com/open/ride-6-welcome-bikes-pack-steam-key-giveaway",
-   "source": "https://www.gamerpower.com/ride-6-welcome-bikes-pack-steam-key-giveaway",
-   "avis": "Seulement si tu as RIDE 6.",
-   "emoji": "",
-   "genre": "Course moto",
-   "tags": [
-    "Stock limité"
+    "Discord sur PC → onglet Quêtes",
+    "Quête Grand Theft Auto VI → « Watch 1m »",
+    "Regarde sans sauter puis « Claim »"
    ]
   },
   {
@@ -5116,6 +5296,39 @@
    "source": ""
   },
   {
+   "cat": "jeu",
+   "via": "",
+   "acces": "pascher",
+   "gratuit": false,
+   "fin": "2026-12-03T19:00:00+01:00",
+   "finTxt": "Jusqu'au 3 déc. 19h",
+   "nouveau": true,
+   "conditions": "Achat sur Steam (compte EA lié requis au lancement).",
+   "pieges": [
+    "Le jeu demande l'appli EA en plus de Steam"
+   ],
+   "etapes": [
+    "Ouvre la page Steam",
+    "Ajoute au panier et paie"
+   ],
+   "fiabilite": "Officiel",
+   "source": "https://store.steampowered.com/publisher/Electronic Arts",
+   "id": "bfv-95",
+   "titre": "Battlefield V à -95 %",
+   "plateforme": "steam",
+   "genre": "FPS",
+   "tags": [
+    "FPS",
+    "Multijoueur",
+    "Coop"
+   ],
+   "rarete": "epi",
+   "prix": "2,49 € au lieu de 49,99 €",
+   "desc": "Le Battlefield Seconde Guerre mondiale, avec tout le contenu sorti.",
+   "lien": "https://store.steampowered.com/app/1238810",
+   "avis": "Un gros FPS multi encore bien peuplé pour 2,50 € : prix plancher."
+  },
+  {
    "id": "humblechoicenov",
    "cat": "jeu",
    "titre": "Humble Choice novembre (Mafia: The Old Country, The Outer Worlds 2…)",
@@ -5163,7 +5376,7 @@
    "gratuit": false,
    "prix": "1,99 € au lieu de 39,99 €",
    "fin": "2026-12-03T19:00:00+01:00",
-   "finTxt": "Jusqu'au 3 déc.",
+   "finTxt": "Jusqu'au 3 déc. 19h",
    "desc": "Le Battlefield de la Grande Guerre, batailles à 64 joueurs.",
    "conditions": "Payant : 1,99 €",
    "pieges": [
@@ -5176,7 +5389,7 @@
    ],
    "fiabilite": "Fiable",
    "lien": "https://store.steampowered.com/app/1238840/",
-   "source": "90 or Nothing (23/11/2026)",
+   "source": "https://steamdb.info/app/1328670",
    "avis": "Un des meilleurs Battlefield, serveurs actifs, quasi donné.",
    "nouveau": false
   },
@@ -5196,7 +5409,7 @@
    "gratuit": false,
    "prix": "1,99 € au lieu de 39,99 €",
    "fin": "2026-12-03T19:00:00+01:00",
-   "finTxt": "Jusqu'au 3 déc.",
+   "finTxt": "Jusqu'au 3 déc. 19h",
    "desc": "FPS militaire moderne avec destruction, encore très joué.",
    "conditions": "Payant : 1,99 €",
    "pieges": [
@@ -5209,73 +5422,159 @@
    ],
    "fiabilite": "Fiable",
    "lien": "https://store.steampowered.com/app/1238860/",
-   "source": "90 or Nothing (23/11/2026)",
+   "source": "https://steamdb.info/app/1328670",
    "avis": "Le Battlefield préféré de beaucoup, pour moins de 2 €.",
    "nouveau": false
   },
   {
-   "id": "bl2-90",
    "cat": "jeu",
-   "titre": "Borderlands 2 à -90 %",
-   "plateforme": "steam",
    "via": "",
-   "rarete": "epi",
    "acces": "pascher",
    "gratuit": false,
-   "prix": "19,99 € → ~2 €",
-   "fin": null,
-   "finTxt": "Promo Steam, fin probable le 23 nov. 19h",
-   "nouveau": false,
-   "desc": "Borderlands 2 est à -90 % sur Steam (~2 € au lieu de 19,99 €).",
-   "conditions": "Payant (petit prix)",
-   "pieges": [],
+   "fin": "2026-12-03T19:00:00+01:00",
+   "finTxt": "Jusqu'au 3 déc. 19h",
+   "nouveau": true,
+   "conditions": "Achat sur Steam (compte EA lié requis au lancement).",
+   "pieges": [
+    "Le jeu demande l'appli EA en plus de Steam"
+   ],
    "etapes": [
-    "Page Steam",
+    "Ouvre la page Steam",
     "Ajoute au panier et paie"
    ],
    "fiabilite": "Officiel",
-   "lien": "https://store.steampowered.com/app/49520/",
-   "source": "https://90ornothing.substack.com/p/90-or-nothing-steam-deals-of-the-181",
-   "avis": "Un des meilleurs FPS coop pour le prix d'un café.",
-   "emoji": "",
-   "genre": "Looter shooter coop",
+   "source": "https://steamdb.info/app/1328670",
+   "id": "masseffectle-85",
+   "titre": "Mass Effect Legendary Edition à -85 %",
+   "plateforme": "steam",
+   "genre": "RPG / TPS",
    "tags": [
-    "FPS",
-    "Coop",
-    "Pas cher"
-   ]
+    "Solo",
+    "Shooter"
+   ],
+   "rarete": "rar",
+   "prix": "8,99 € au lieu de 59,99 €",
+   "desc": "Les 3 Mass Effect remasterisés avec tous les DLC.",
+   "lien": "https://store.steampowered.com/app/1328670/Mass_Effect_Legendary_Edition/",
+   "avis": "Trois jeux cultes (100 h+) pour moins de 9 € : promo confirmée jusqu'au 3 déc. (SteamDB)."
   },
   {
-   "id": "bl3-90",
    "cat": "jeu",
-   "titre": "Borderlands 3 à -90 %",
-   "plateforme": "steam",
    "via": "",
-   "rarete": "epi",
    "acces": "pascher",
    "gratuit": false,
-   "prix": "59,99 € → ~6 €",
-   "fin": null,
-   "finTxt": "Promo Steam, fin probable le 23 nov. 19h",
-   "nouveau": false,
-   "desc": "Borderlands 3 est à -90 % sur Steam (~6 € au lieu de 59,99 €).",
-   "conditions": "Payant (petit prix)",
-   "pieges": [],
+   "fin": "2026-12-03T19:00:00+01:00",
+   "finTxt": "Jusqu'au 3 déc. 19h",
+   "nouveau": true,
+   "conditions": "Achat sur Steam (compte EA lié requis au lancement).",
+   "pieges": [
+    "Le jeu demande l'appli EA en plus de Steam"
+   ],
    "etapes": [
-    "Page Steam",
+    "Ouvre la page Steam",
     "Ajoute au panier et paie"
    ],
    "fiabilite": "Officiel",
-   "lien": "https://store.steampowered.com/app/397540/",
-   "source": "https://90ornothing.substack.com/p/90-or-nothing-steam-deals-of-the-181",
-   "avis": "Gros FPS coop récent à -90 %.",
-   "emoji": "",
-   "genre": "Looter shooter coop",
+   "source": "https://store.steampowered.com/publisher/Electronic Arts",
+   "id": "jedisurvivor-85",
+   "titre": "STAR WARS Jedi: Survivor à -85 %",
+   "plateforme": "steam",
+   "genre": "Action-aventure",
    "tags": [
-    "FPS",
-    "Coop",
-    "Pas cher"
-   ]
+    "Solo"
+   ],
+   "rarete": "rar",
+   "prix": "10,49 € au lieu de 69,99 €",
+   "desc": "La suite de Fallen Order, gros jeu Star Wars récent.",
+   "lien": "https://store.steampowered.com/app/1774580",
+   "avis": "Jeu AAA de 2023 à 10 € : bon prix si tu aimes Star Wars (pas un FPS)."
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "rarete": "rar",
+   "acces": "pascher",
+   "gratuit": false,
+   "prix": "2,84 £ (≈3,30 €) au lieu de 33,49 £",
+   "fin": "2026-11-30T17:00:00+01:00",
+   "finTxt": "Aujourd'hui 17h (fin Black Friday Fanatical)",
+   "nouveau": false,
+   "desc": "Édition Définitive avec tous les DLC, clé Steam.",
+   "conditions": "Payant (petit prix)",
+   "pieges": [],
+   "etapes": [
+    "Ouvre la page Fanatical",
+    "Ajoute au panier, paie, active la clé sur Steam"
+   ],
+   "fiabilite": "Officiel",
+   "lien": "https://www.fanatical.com/en/game/shadow-of-the-tomb-raider-definitive-edition",
+   "avis": "Gros jeu complet pour le prix d'un café.",
+   "emoji": "",
+   "genre": "Action-aventure",
+   "tags": [
+    "Solo"
+   ],
+   "source": "https://fanatical.com/en/black-friday",
+   "plateforme": "fanat",
+   "id": "sottr-fanat",
+   "titre": "Shadow of the Tomb Raider Definitive à -92 %"
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "rarete": "rar",
+   "acces": "pascher",
+   "gratuit": false,
+   "prix": "1,69 £ (≈2 €) au lieu de 19,99 £",
+   "fin": "2026-11-30T17:00:00+01:00",
+   "finTxt": "Aujourd'hui 17h (fin Black Friday Fanatical)",
+   "nouveau": false,
+   "desc": "Clé Steam, édition complète.",
+   "conditions": "Payant (petit prix)",
+   "pieges": [],
+   "etapes": [
+    "Ouvre la page Fanatical",
+    "Paie, active sur Steam"
+   ],
+   "fiabilite": "Officiel",
+   "lien": "https://www.fanatical.com/en/game/rise-of-the-tomb-raider-20-year-celebration",
+   "avis": "2 € pour un gros jeu.",
+   "emoji": "",
+   "genre": "Action-aventure",
+   "tags": [
+    "Solo"
+   ],
+   "source": "https://fanatical.com/en/black-friday",
+   "plateforme": "fanat",
+   "id": "riseoftr-fanat2",
+   "titre": "Rise of the Tomb Raider 20 Year Celebration à -92 %"
+  },
+  {
+   "cat": "jeu",
+   "via": "",
+   "rarete": "rar",
+   "acces": "pascher",
+   "gratuit": false,
+   "prix": "8,41 £ (≈9,80 €) au lieu de 50,97 £",
+   "fin": "2026-11-30T17:00:00+01:00",
+   "finTxt": "Aujourd'hui 17h (fin Black Friday Fanatical)",
+   "nouveau": false,
+   "desc": "Les trois Mafia remastérisés pour 8 £.",
+   "conditions": "",
+   "pieges": [],
+   "etapes": [],
+   "fiabilite": "Vérifié via sources",
+   "lien": "https://www.fanatical.com/en/game/mafia-trilogy",
+   "avis": "Les trois Mafia remastérisés pour 8 £.",
+   "emoji": "",
+   "genre": "Action TPS",
+   "tags": [
+    "Solo"
+   ],
+   "source": "https://fanatical.com/en/black-friday",
+   "id": "mafiatrilogy-fanat",
+   "titre": "Mafia: Trilogy à -84 %",
+   "plateforme": "fanat"
   },
   {
    "cat": "jeu",
@@ -5463,7 +5762,7 @@
     "FPS",
     "Multijoueur"
    ],
-   "source": "https://www.purepc.pl/",
+   "source": "https://www.digitalcitizen.life/epic-games-store-black-friday-sale-2026-dates-deluxe-editions/",
    "id": "bf4prem-epic",
    "titre": "Battlefield 4 Premium Edition à -95 %",
    "plateforme": "epic"
@@ -5580,7 +5879,7 @@
    ],
    "fiabilite": "Fiable",
    "lien": "https://store.steampowered.com/app/2290180/",
-   "source": "Ubisoft News (19/11/2026)",
+   "source": "https://news.ubisoft.com/en-us/article/DMoSyesS7zNPfGu6suvmP/ubisofts-black-friday-sale-save-25-of-assassins-creed-black-flag-resynced-preorder-rayman-legends-retold-and-more",
    "avis": "Énorme contenu pour moins de 4 €.",
    "nouveau": false
   },
@@ -5600,7 +5899,7 @@
    "gratuit": false,
    "prix": "≈ 2,99 € au lieu de 59,99 €",
    "fin": "2026-12-03T19:00:00+01:00",
-   "finTxt": "Jusqu'au 3 déc.",
+   "finTxt": "Jusqu'au 3 déc. 19h",
    "desc": "Battlefield futuriste à 128 joueurs.",
    "conditions": "Payant : ≈ 2,99 €",
    "pieges": [
@@ -5614,7 +5913,7 @@
    ],
    "fiabilite": "Moyenne",
    "lien": "https://store.steampowered.com/publisher/EA",
-   "source": "CriticalHits (19/11/2026)",
+   "source": "https://steamdb.info/app/1328670",
    "avis": "Bien amélioré depuis la sortie.",
    "nouveau": false
   },
@@ -5633,7 +5932,7 @@
    "gratuit": false,
    "prix": "3,99 € au lieu de 39,99 €",
    "fin": "2026-12-03T19:00:00+01:00",
-   "finTxt": "Jusqu'au 3 déc.",
+   "finTxt": "Jusqu'au 3 déc. 19h",
    "desc": "Combats X-Wing/TIE en 5v5 + campagne.",
    "conditions": "Payant : 3,99 €",
    "pieges": [
@@ -5645,7 +5944,7 @@
    ],
    "fiabilite": "Fiable",
    "lien": "https://store.steampowered.com/app/1222730/",
-   "source": "90 or Nothing (23/11/2026)",
+   "source": "https://steamdb.info/app/1328670",
    "avis": "Le meilleur jeu de vaisseaux Star Wars récent.",
    "nouveau": false
   },
@@ -5664,7 +5963,7 @@
    "gratuit": false,
    "prix": "3,49 € au lieu de 69,99 €",
    "fin": "2026-12-03T19:00:00+01:00",
-   "finTxt": "Jusqu'au 3 déc.",
+   "finTxt": "Jusqu'au 3 déc. 19h",
    "desc": "Courses de rue et poursuites de nuit en monde ouvert.",
    "conditions": "Payant : 3,49 €",
    "pieges": [
@@ -5676,7 +5975,7 @@
    ],
    "fiabilite": "Fiable",
    "lien": "https://store.steampowered.com/app/1222680/",
-   "source": "90 or Nothing (23/11/2026)",
+   "source": "https://steamdb.info/app/1328670",
    "avis": "Un des meilleurs NFS récents.",
    "nouveau": false
   },
@@ -5695,7 +5994,7 @@
    "gratuit": false,
    "prix": "5,99 € au lieu de 59,99 €",
    "fin": "2026-12-03T19:00:00+01:00",
-   "finTxt": "Jusqu'au 3 déc.",
+   "finTxt": "Jusqu'au 3 déc. 19h",
    "desc": "Le remake du classique d'horreur spatiale.",
    "conditions": "Payant : 5,99 €",
    "pieges": [
@@ -5707,7 +6006,7 @@
    ],
    "fiabilite": "Fiable",
    "lien": "https://store.steampowered.com/app/1693980/",
-   "source": "90 or Nothing (23/11/2026)",
+   "source": "https://steamdb.info/app/1328670",
    "avis": "Un des meilleurs jeux d'horreur, prix plancher.",
    "nouveau": false
   },
@@ -5745,97 +6044,6 @@
    "rarete": "rar",
    "acces": "pascher",
    "gratuit": false,
-   "prix": "~3,30 € au lieu de 39,99 €",
-   "fin": null,
-   "finTxt": "Black Friday Fanatical (durée limitée)",
-   "nouveau": false,
-   "desc": "Édition Définitive avec tous les DLC, clé Steam.",
-   "conditions": "Payant (petit prix)",
-   "pieges": [],
-   "etapes": [
-    "Ouvre la page Fanatical",
-    "Ajoute au panier, paie, active la clé sur Steam"
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://www.fanatical.com/en/game/shadow-of-the-tomb-raider-definitive-edition",
-   "avis": "Gros jeu complet pour le prix d'un café.",
-   "emoji": "",
-   "genre": "Action-aventure",
-   "tags": [
-    "Solo"
-   ],
-   "source": "https://fanatical.com/en/black-friday",
-   "plateforme": "fanat",
-   "id": "sottr-fanat",
-   "titre": "Shadow of the Tomb Raider Definitive à -92 %"
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "~8,30 € au lieu de 57 €",
-   "fin": null,
-   "finTxt": "Black Friday Fanatical (durée limitée)",
-   "nouveau": false,
-   "desc": "Jeu de base + extension Iceborne, clé Steam, coop jusqu'à 4.",
-   "conditions": "Payant (petit prix)",
-   "pieges": [],
-   "etapes": [
-    "Ouvre la page Fanatical",
-    "Ajoute au panier, paie, active la clé sur Steam"
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://www.fanatical.com/en/game/monster-hunter-world-iceborne-master-edition",
-   "avis": "Des centaines d'heures de coop pour 8 €.",
-   "emoji": "",
-   "genre": "Action-RPG coop",
-   "tags": [
-    "Coop",
-    "Multijoueur"
-   ],
-   "source": "https://fanatical.com/en/black-friday",
-   "plateforme": "fanat",
-   "id": "mhwiceborne-fanat",
-   "titre": "Monster Hunter World: Iceborne Master Edition à -86 %"
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "~2 € au lieu de 23 €",
-   "fin": null,
-   "finTxt": "Black Friday Fanatical",
-   "nouveau": false,
-   "desc": "Clé Steam, édition complète.",
-   "conditions": "Payant (petit prix)",
-   "pieges": [],
-   "etapes": [
-    "Ouvre la page Fanatical",
-    "Paie, active sur Steam"
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://www.fanatical.com/en/game/rise-of-the-tomb-raider-20-year-celebration",
-   "avis": "2 € pour un gros jeu.",
-   "emoji": "",
-   "genre": "Action-aventure",
-   "tags": [
-    "Solo"
-   ],
-   "source": "https://fanatical.com/en/black-friday",
-   "plateforme": "fanat",
-   "id": "riseoftr-fanat2",
-   "titre": "Rise of the Tomb Raider 20 Year Celebration à -92 %"
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
    "prix": "≈3 € (au lieu de ≈30 €)",
    "fin": null,
    "finTxt": "Black Friday (fin non publiée)",
@@ -5856,282 +6064,6 @@
    "id": "sr3r-90",
    "titre": "Saints Row The Third Remastered à -90 %",
    "plateforme": "gog"
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "8,41 £ (au lieu de 50,97 £)",
-   "fin": null,
-   "finTxt": "Vente flash",
-   "nouveau": false,
-   "desc": "Les trois Mafia remastérisés pour 8 £.",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://www.fanatical.com/en/game/mafia-trilogy",
-   "avis": "Les trois Mafia remastérisés pour 8 £.",
-   "emoji": "",
-   "genre": "Action TPS",
-   "tags": [
-    "Solo"
-   ],
-   "source": "https://www.fanatical.com/en/black-friday",
-   "id": "mafiatrilogy-fanat",
-   "titre": "Mafia: Trilogy à -84 %",
-   "plateforme": "fanat"
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "6,59 £ (au lieu de 39,99 £)",
-   "fin": null,
-   "finTxt": "Vente flash",
-   "nouveau": false,
-   "desc": "Trois FPS cultes pour moins de 7 £.",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://www.fanatical.com/en/game/bioshock-the-collection",
-   "avis": "Trois FPS cultes pour moins de 7 £.",
-   "emoji": "",
-   "genre": "FPS",
-   "tags": [
-    "FPS"
-   ],
-   "source": "https://www.fanatical.com/en/black-friday",
-   "id": "bioshock-fanat",
-   "titre": "BioShock: The Collection à -84 %",
-   "plateforme": "fanat"
-  },
-  {
-   "id": "metroexodus-90",
-   "cat": "jeu",
-   "titre": "Metro Exodus à -90 %",
-   "plateforme": "steam",
-   "via": "",
-   "genre": "FPS post-apo",
-   "tags": [
-    "FPS",
-    "Solo"
-   ],
-   "acces": "pascher",
-   "rarete": "rar",
-   "gratuit": false,
-   "prix": "2,99 € au lieu de 29,99 €",
-   "fin": null,
-   "finTxt": "Fin non confirmée",
-   "desc": "FPS post-apocalyptique avec de grandes zones à explorer.",
-   "conditions": "Payant : 2,99 €",
-   "pieges": [
-    "Vérifie le prix sur Steam"
-   ],
-   "etapes": [
-    "Page Steam",
-    "Acheter"
-   ],
-   "fiabilite": "Moyenne",
-   "lien": "https://store.steampowered.com/app/412020/",
-   "source": "90 or Nothing (23/11/2026)",
-   "avis": "Excellent FPS solo pour le prix d'un café.",
-   "nouveau": false
-  },
-  {
-   "id": "deadisland2-90",
-   "cat": "jeu",
-   "titre": "Dead Island 2 à -90 %",
-   "plateforme": "steam",
-   "via": "",
-   "genre": "Action zombies coop",
-   "tags": [
-    "Coop",
-    "Multijoueur"
-   ],
-   "acces": "pascher",
-   "rarete": "rar",
-   "gratuit": false,
-   "prix": "6,99 € au lieu de 69,99 €",
-   "fin": null,
-   "finTxt": "Fin non confirmée",
-   "desc": "Massacre de zombies à Los Angeles, en coop à 3.",
-   "conditions": "Payant : 6,99 €",
-   "pieges": [
-    "Vérifie le prix sur Steam"
-   ],
-   "etapes": [
-    "Page Steam",
-    "Acheter"
-   ],
-   "fiabilite": "Moyenne",
-   "lien": "https://store.steampowered.com/app/934700/",
-   "source": "90 or Nothing (23/11/2026)",
-   "avis": "Très fun en coop.",
-   "nouveau": false
-  },
-  {
-   "id": "civ6-90",
-   "cat": "jeu",
-   "titre": "Civilization VI à -90 %",
-   "plateforme": "steam",
-   "via": "",
-   "genre": "Stratégie 4X",
-   "tags": [
-    "Multijoueur",
-    "Stratégie"
-   ],
-   "acces": "pascher",
-   "rarete": "rar",
-   "gratuit": false,
-   "prix": "5,99 € au lieu de 59,99 €",
-   "fin": null,
-   "finTxt": "Fin non confirmée",
-   "desc": "Bâtis une civilisation à travers les âges.",
-   "conditions": "Payant : 5,99 €",
-   "pieges": [
-    "Extensions à part"
-   ],
-   "etapes": [
-    "Page Steam",
-    "Acheter"
-   ],
-   "fiabilite": "Moyenne",
-   "lien": "https://store.steampowered.com/app/289070/",
-   "source": "90 or Nothing (23/11/2026)",
-   "avis": "Des centaines d'heures pour 6 €.",
-   "nouveau": false
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "fin": null,
-   "nouveau": false,
-   "conditions": "",
-   "pieges": [],
-   "fiabilite": "Fiable",
-   "emoji": "",
-   "tags": [
-    "FPS",
-    "Multijoueur"
-   ],
-   "source": "https://www.shacknews.com/article/151449/weekend-pc-download-deals-for-nov-20-more-black-friday-sales-reporting-in",
-   "id": "destiny2coll",
-   "titre": "Destiny 2: The Collection à -88 %",
-   "plateforme": "steam",
-   "genre": "FPS multijoueur",
-   "prix": "~17 € au lieu de ~150 €",
-   "finTxt": "Soldes Black Friday",
-   "desc": "Toutes les extensions de Destiny 2 à -88 %.",
-   "lien": "https://store.steampowered.com/app/1085660/Destiny_2/",
-   "avis": "Énorme contenu FPS pour le prix.",
-   "etapes": [
-    "Ouvre la page",
-    "Récupère-le"
-   ]
-  },
-  {
-   "id": "ro2-90",
-   "cat": "jeu",
-   "titre": "Red Orchestra 2 + Rising Storm à -90 %",
-   "plateforme": "steam",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "19,99 € → ~2 €",
-   "fin": null,
-   "finTxt": "Promo Steam, fin probable le 23 nov. 19h",
-   "nouveau": false,
-   "desc": "Red Orchestra 2 + Rising Storm est à -90 % sur Steam (~2 € au lieu de 19,99 €).",
-   "conditions": "Payant (petit prix)",
-   "pieges": [],
-   "etapes": [
-    "Page Steam",
-    "Ajoute au panier et paie"
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://store.steampowered.com/app/35450/",
-   "source": "https://90ornothing.substack.com/p/90-or-nothing-steam-deals-of-the-181",
-   "avis": "FPS multi réaliste culte, 93 % d'avis positifs.",
-   "emoji": "",
-   "genre": "FPS tactique WW2",
-   "tags": [
-    "FPS",
-    "Multijoueur",
-    "Pas cher"
-   ]
-  },
-  {
-   "id": "rs2-90",
-   "cat": "jeu",
-   "titre": "Rising Storm 2: Vietnam à -90 %",
-   "plateforme": "steam",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "24,99 € → ~2,50 €",
-   "fin": null,
-   "finTxt": "Promo Steam, fin probable le 23 nov. 19h",
-   "nouveau": false,
-   "desc": "Rising Storm 2: Vietnam est à -90 % sur Steam (~2,50 € au lieu de 24,99 €).",
-   "conditions": "Payant (petit prix)",
-   "pieges": [],
-   "etapes": [
-    "Page Steam",
-    "Ajoute au panier et paie"
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://store.steampowered.com/app/418460/",
-   "source": "https://90ornothing.substack.com/p/90-or-nothing-steam-deals-of-the-181",
-   "avis": "FPS multi 64 joueurs encore actif, prix ridicule.",
-   "emoji": "",
-   "genre": "FPS multijoueur",
-   "tags": [
-    "FPS",
-    "Multijoueur",
-    "Pas cher"
-   ]
-  },
-  {
-   "id": "se4-90",
-   "cat": "jeu",
-   "titre": "Sniper Elite 4 à -90 %",
-   "plateforme": "steam",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "59,99 € → ~6 €",
-   "fin": null,
-   "finTxt": "Promo Steam, fin probable le 23 nov. 19h",
-   "nouveau": false,
-   "desc": "Sniper Elite 4 est à -90 % sur Steam (~6 € au lieu de 59,99 €).",
-   "conditions": "Payant (petit prix)",
-   "pieges": [],
-   "etapes": [
-    "Page Steam",
-    "Ajoute au panier et paie"
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://store.steampowered.com/app/312660/",
-   "source": "https://90ornothing.substack.com/p/90-or-nothing-steam-deals-of-the-181",
-   "avis": "Excellent jeu de sniper, aussi en coop.",
-   "emoji": "",
-   "genre": "Shooter infiltration",
-   "tags": [
-    "Coop",
-    "Pas cher"
-   ]
   },
   {
    "id": "robocop-90",
@@ -6173,9 +6105,9 @@
    "rarete": "rar",
    "acces": "pascher",
    "gratuit": false,
-   "prix": "jusqu'à -90 %",
+   "prix": "Metro Saga 5,95 $ · Dead Island 2 Ultimate 7 $ · Saints Row 3 Remastered 3 $",
    "fin": null,
-   "finTxt": "Promo Black Friday, durée limitée",
+   "finTxt": "Black Friday Humble (fin non publiée)",
    "nouveau": false,
    "desc": "Clés Steam à prix cassé : Metro Saga Bundle (~6 €), Dead Island Definitive Collection (~4 €), Saints Row The Third Remastered (~3 €), LEGO Star Wars Skywalker Saga (~7 €), FF VII Rebirth (~7,50 €).",
    "conditions": "Payant (petit prix)",
@@ -6201,7 +6133,7 @@
    "rarete": "com",
    "acces": "pascher",
    "gratuit": false,
-   "fin": null,
+   "fin": "2026-12-01T23:59:00+01:00",
    "nouveau": false,
    "conditions": "",
    "pieges": [],
@@ -6210,13 +6142,13 @@
    "tags": [
     "Multijoueur"
    ],
-   "source": "https://www.shacknews.com/article/151449/weekend-pc-download-deals-for-nov-20-more-black-friday-sales-reporting-in",
+   "source": "https://news.ubisoft.com/en-us/article/DMoSyesS7zNPfGu6suvmP/ubisofts-black-friday-sale-save-25-of-assassins-creed-black-flag-resynced-preorder-rayman-legends-retold-and-more",
    "id": "forhonor85",
    "titre": "For Honor à -85 %",
    "plateforme": "ubi",
    "genre": "Combat multijoueur",
    "prix": "~4,50 €",
-   "finTxt": "Soldes Black Friday",
+   "finTxt": "Jusqu'au 1er déc.",
    "desc": "For Honor à -85 % sur l'Ubisoft Store.",
    "lien": "https://store.ubisoft.com/fr/for-honor/5638d3a3ca1a64ac4f06e0a8.html",
    "avis": "Moins de 5 € pour un gros jeu multi.",
@@ -6235,20 +6167,20 @@
    "acces": "selection",
    "gratuit": false,
    "prix": "Gratuit",
-   "fin": "2026-11-30T23:59:00+01:00",
-   "finTxt": "Inscription jusqu'au 30 nov. (test du 4 au 6 déc.)",
+   "fin": "2026-12-01T08:59:00+01:00",
+   "finTxt": "Inscription jusqu'au 30 nov. (heure US) – test du 4 au 6 déc.",
    "nouveau": false,
-   "desc": "Inscriptions ouvertes pour la grande alpha fermée Steam de Cinder City (BigFire Games / NCSoft) : shooter à la troisième personne dans un Séoul futuriste en ruines, en Europe aussi.",
+   "desc": "Shooter MMO post-apo de NCsoft : alpha fermée Steam du 4 au 6 déc. (Europe incluse).",
    "conditions": "",
    "pieges": [],
    "etapes": [
-    "Page d'inscription cinder-city.firstlook.gg (lien dans l'article)",
-    "Lie ton compte Steam et remplis le formulaire",
-    "Attends l'invitation avant le 4 déc."
+    "Ouvre la page Steam",
+    "Clique sur « Demander l'accès » avant ce soir",
+    "Attends l'invitation (non garantie)"
    ],
    "fiabilite": "Inscription",
-   "lien": "https://store.steampowered.com/app/4651830/",
-   "avis": "Gros shooter multijoueur attendu : inscris-toi avant le 30 nov. pour avoir une chance de jouer du 4 au 6 déc.",
+   "lien": "https://store.steampowered.com/app/4651830",
+   "avis": "Dernier jour pour s'inscrire : clique maintenant, ça ne coûte rien.",
    "emoji": "",
    "genre": "Shooter open world sci-fi · multijoueur",
    "tags": [
@@ -6256,7 +6188,7 @@
     "FPS",
     "Multijoueur"
    ],
-   "source": "https://massivelyop.com/2026/11/12/cinder-city-heralds-a-december-4-playtest-full-of-player-driven-updates-and-more-content/"
+   "source": "https://www.invenglobal.com/articles/28538/cinder-city-sets-december-4th-steam-closed-alpha-with-a-larger-open-world-and-two-new-dungeons"
   },
   {
    "id": "homm3remake",
@@ -6538,37 +6470,6 @@
     "Inscription",
     "Officiel",
     "Multijoueur"
-   ],
-   "source": ""
-  },
-  {
-   "id": "wolcen2",
-   "cat": "beta",
-   "titre": "Wolcen 2 – alpha fermée 2 (inscription)",
-   "plateforme": "autre",
-   "via": "",
-   "rarete": "com",
-   "acces": "selection",
-   "gratuit": false,
-   "prix": "Gratuit",
-   "fin": "2026-11-30T23:59:00+01:00",
-   "finTxt": "Alpha 26 → 30 nov.",
-   "nouveau": false,
-   "desc": "Deuxième alpha fermée de Wolcen 2 avec une nouvelle compétence au pistolet et un nouvel ennemi. Inscription via le programme de playtest du studio (contributors.wolcenstudio.com).",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [
-    "Programme de playtest Wolcen Studio",
-    "Inscris-toi avec ton compte",
-    "Attends l'invitation"
-   ],
-   "fiabilite": "Inscription",
-   "lien": "https://gamingtrend.com/news/wolcen-2-opens-closed-alpha-2-on-november-26-with-a-new-pistol-skill-and-parasitic-shadows",
-   "avis": "Pour tester un hack'n'slash avant tout le monde, si tu es pris.",
-   "emoji": "",
-   "genre": "Action-RPG",
-   "tags": [
-    "Inscription"
    ],
    "source": ""
   },
@@ -7115,22 +7016,22 @@
    "rarete": "leg",
    "gratuit": false,
    "prix": "≈ 100 €",
-   "fin": "2026-11-30T23:59:00+01:00",
-   "finTxt": "Jusqu'à fin novembre",
-   "desc": "Twitch offre au hasard chaque jour des GTA VI Ultimate aux spectateurs de lives GTA VI.",
+   "fin": "2026-12-01T08:59:00+01:00",
+   "finTxt": "Jusqu'au 1er déc. ~9h",
+   "desc": "Twitch fait gagner chaque jour des GTA VI Ultimate aux spectateurs de lives GTA VI, plus 6 badges de chat gratuits.",
    "conditions": "Regarder des lives GTA VI sur Twitch.",
    "pieges": [
-    "Règles floues, gain très aléatoire"
+    "Gain très aléatoire"
    ],
    "etapes": [
     "Connecte-toi à Twitch",
-    "Regarde des lives GTA VI",
+    "Regarde des lives GTA VI avec drops",
     "Vérifie ton inventaire Drops"
    ],
    "fiabilite": "Moyenne",
    "lien": "https://www.twitch.tv/drops/inventory",
    "source": "https://www.shacknews.com/article/151356/twitch-gta-6-ultimate-edition-code-drop-twitchcon-2026",
-   "avis": "Coup de chance possible.",
+   "avis": "Dernier jour : juste une chance.",
    "nouveau": false
   },
   {
@@ -7153,50 +7054,49 @@
    "desc": "3 h de live Kick = une caisse par jour avec une chance de gagner GTA VI Ultimate (PS5 / Xbox).",
    "conditions": "Compte Kick gratuit, 3 h de visionnage par caisse. Pas de version PC.",
    "pieges": [
-    "La plupart des caisses ne donnent que des emotes"
+    "La plupart des caisses ne donnent que des emotes",
+    "PS5 : compte PSN d'un pays éligible"
    ],
    "etapes": [
     "Crée un compte Kick",
-    "Regarde 3 h de live",
-    "Ouvre la caisse chaque jour"
+    "Regarde 3 h de n'importe quel live",
+    "Ouvre la caisse à côté de ton avatar, chaque jour"
    ],
-   "fiabilite": "Officiel",
+   "fiabilite": "Officiel (sources concordantes)",
    "lien": "https://kick.com",
-   "source": "https://about.kick.com/news-and-press/13-sunset-reward-case",
-   "avis": "Loterie gratuite, juste du temps.",
+   "source": "https://streamer.guide/blog/kick-sunset-reward-case-free-gta-6",
+   "avis": "Juste une chance, et console seulement.",
    "nouveau": false
   },
   {
    "id": "intelsweeps",
    "cat": "cle",
-   "titre": "Concours de clés Intel (Deliver At All Costs, Among the Trolls, Empyreal)",
+   "titre": "Concours Intel : clé Among the Trolls",
    "plateforme": "autre",
    "via": "Intel Gaming",
    "rarete": "com",
    "acces": "tirage",
    "gratuit": false,
-   "prix": "20–30 € chacun",
+   "prix": "≈ 20 €",
    "fin": null,
-   "finTxt": "~14 jours (Empyreal ~2 mois)",
+   "finTxt": "Environ 14 jours",
    "nouveau": false,
-   "desc": "Intel Gaming fait gagner des clés de jeux payants par tirage au sort : Deliver At All Costs (chaos en camion de livraison), Among the Trolls (aventure dans une forêt finlandaise) et Empyreal. Ce n'est pas garanti : il faut gagner.",
+   "desc": "Un seul concours encore ouvert sur Intel Gaming : clé du jeu d'aventure Among the Trolls, par tirage au sort. Les autres (Deliver At All Costs, Empyreal…) sont terminés.",
    "conditions": "Tirage au sort",
    "pieges": [],
    "etapes": [
     "game.intel.com → Giveaways",
-    "Connecte-toi et « Enter now » sur chaque concours",
-    "Lis les règles (pays éligibles)"
+    "Connecte-toi et « Enter now »"
    ],
-   "fiabilite": "Officiel",
+   "fiabilite": "Officiel (vérifié le 30 nov.)",
    "lien": "https://game.intel.com/ww/giveaways",
-   "avis": "Inscription gratuite en 1 minute, ça ne coûte rien de tenter.",
+   "avis": "Juste une chance, hors de tes genres.",
    "emoji": "",
-   "genre": "Tirage au sort · jeux payants",
+   "genre": "Aventure",
    "tags": [
-    "Officiel",
-    "Tirage au sort"
+    "Tirage"
    ],
-   "source": ""
+   "source": "https://game.intel.com/ww/giveaways"
   }
  ]
 }
