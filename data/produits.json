@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T13:30:00+01:00",
+ "maj": "2026-11-30T14:00:00+01:00",
  "offres": [
   {
    "id": "purina-one-protein-extra-chat-wamiz",
@@ -119,6 +119,80 @@
    "avis": "Tu as 23 ans : tu y as droit. Discret, livré chez toi, résultats sans passer chez le médecin.",
    "emoji": "🧪",
    "fiabilite": "Officiel Assurance Maladie (ameli.fr)"
+  },
+  {
+   "id": "capricare-echantillons-2e-age",
+   "acces": "direct",
+   "livre": true,
+   "rayon": "bebe",
+   "type": "ech",
+   "titre": "6 sachets de lait bébé Capricare 2e âge offerts",
+   "rarete": "rar",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "6 sachets (6 biberons de 180 ml)",
+   "contenu": [
+    "6 sachets de lait infantile Capricare 2e âge (lait de chèvre)"
+   ],
+   "pieges": [
+    "Pour bébé à partir de 6 mois seulement",
+    "Stock limité"
+   ],
+   "etapes": [
+    "Ouvre le formulaire Capricare (Pediact)",
+    "Clique sur « Commander mes échantillons »",
+    "Remplis ton adresse et valide"
+   ],
+   "fin": null,
+   "finTxt": "Pas de date de fin annoncée",
+   "nouveau": true,
+   "desc": "Le labo Pediact envoie gratuitement 6 sachets de son lait 2e âge Capricare pour tester avant d'acheter.",
+   "conditions": "Bébé de 6 mois et plus ; sans achat ; dans la limite des stocks.",
+   "lien": "https://contact.pediact.com/%C3%A9chantillons-capricare-2%C3%A8me_%C3%A2ge",
+   "source": "https://www.mesechantillonsgratuits.fr/echantillons-gratuits/echantillon-gratuit-bebe/recevez-gratuitement-des-echantillons-capricare-pour-votre-bebe/",
+   "avis": "Utile seulement si tu as un bébé dans ton entourage : c'est un vrai lait de marque, pas un gadget.",
+   "emoji": "🍼",
+   "fiabilite": "Page officielle Pediact ouverte le 30/11 (formulaire « Commander mes échantillons »)",
+   "prix": ""
+  },
+  {
+   "id": "system76-stickers-france",
+   "acces": "direct",
+   "livre": true,
+   "rayon": "papeterie",
+   "type": "cadeau",
+   "titre": "Autocollants System76 (Linux) gratuits via leur relais en France",
+   "rarete": "rar",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 lot d'autocollants",
+   "contenu": [
+    "Lot d'autocollants System76 / Pop!_OS"
+   ],
+   "pieges": [
+    "Il faut envoyer un e-mail au relais français (pas de formulaire)",
+    "Délai variable"
+   ],
+   "etapes": [
+    "Ouvre la page stickers de System76",
+    "Trouve le contact « France »",
+    "Envoie-lui un e-mail poli avec ton adresse postale"
+   ],
+   "fin": null,
+   "finTxt": "Pas de date de fin annoncée",
+   "nouveau": true,
+   "desc": "Le fabricant de PC Linux System76 offre des autocollants ; pour la France, un représentant les envoie sur simple e-mail.",
+   "conditions": "Gratuit ; demande par e-mail au relais France indiqué sur la page.",
+   "lien": "https://system76.com/merch/stickers",
+   "source": "https://system76.com/merch/stickers",
+   "avis": "Parfait pour décorer ton PC portable si tu aimes l'informatique.",
+   "emoji": "🐧",
+   "fiabilite": "Page officielle System76 vérifié le 30/11 (contact France listé)",
+   "prix": ""
   },
   {
    "id": "always-discreet-ech",
@@ -312,41 +386,225 @@
    "livre": true
   },
   {
-   "id": "smyths-catalogue-noel-2026",
+   "id": "aginax-echantillon-5ml",
    "acces": "direct",
    "livre": true,
-   "rayon": "jouets",
-   "type": "cadeau",
-   "titre": "Catalogue de Noël Smyths Toys (≈300 pages) envoyé gratuitement chez toi",
+   "rayon": "hygiene",
+   "type": "ech",
+   "titre": "Échantillon 5 ml Aginax (soin intime) envoyé par la poste",
    "rarete": "com",
    "gratuit": true,
-   "cout": "0 €, envoi par La Poste",
+   "cout": "0 €",
    "coutNum": 0,
    "sansCarte": true,
-   "qty": "1 catalogue papier",
+   "qty": "1 échantillon de 5 ml",
    "contenu": [
-    "1 catalogue papier de Noël 2026 Smyths Toys (environ 300 pages : jouets, LEGO, jeux de société…)"
+    "Au choix : Aginax Solution, Aginax Crème ou Aginax Procto (5 ml)"
    ],
    "pieges": [
-    "C'est un catalogue, pas un jouet",
-    "Vérifie les cases newsletter avant de valider",
-    "Si on te demande une carte bancaire, abandonne"
+    "Un seul échantillon par personne et par an",
+    "France métropolitaine et Corse uniquement"
    ],
    "etapes": [
-    "Ouvre la page Demande de catalogue de Smyths Toys",
-    "Remplis ton nom et ton adresse",
-    "Valide et attends le courrier"
+    "Ouvre le formulaire Aginax",
+    "Choisis UN produit",
+    "Remplis ton adresse complète et valide"
    ],
    "fin": null,
-   "finTxt": "Selon stock (pas de date de fin)",
+   "finTxt": "Pas de date de fin annoncée",
    "nouveau": true,
-   "desc": "Smyths Toys envoie par la poste son gros catalogue de Noël papier, gratuit, pour faire ta liste ou des idées cadeaux.",
-   "conditions": "Formulaire avec adresse postale, gratuit et sans achat.",
-   "lien": "https://www.smythstoys.com/fr/fr-fr/demande-de-catalogue",
-   "source": "https://www.mesechantillonsgratuits.fr/echantillons-gratuits/echantillon-gratuit-bebe/catalogue-smyths-toys-noel-recevez-gratuitement-le-catalogue-de-jouets-chez-vous/",
-   "avis": "Pas indispensable, mais gratuit et livré : sympa pour les idées de cadeaux de Noël.",
-   "emoji": "📖",
-   "fiabilite": "Article Mes Échantillons Gratuits du 24/11 ; le lien redirige vers la page officielle Smyths (vérifié le 29/11)",
+   "desc": "Aginax envoie gratuitement par lettre un échantillon de 5 ml d'un de ses soins (irritations intimes ou hémorroïdes).",
+   "conditions": "Sans achat ; 1 demande par personne et par an ; France métropolitaine + Corse.",
+   "lien": "https://aginax.fr/demander-lechantillon/",
+   "source": "https://bonsplansmania.fr/article/aginax-echantillon-gratuit-5ml-soins-2026",
+   "avis": "Petit format discret, à garder dans la trousse à pharmacie au cas où.",
+   "emoji": "🧴",
+   "fiabilite": "Formulaire signalé ouvert le 30/11 par Bons Plans Mania ; page de la marque non ouverte",
+   "prix": ""
+  },
+  {
+   "id": "murphy-nutrition-echantillon-proteine",
+   "acces": "direct",
+   "livre": true,
+   "rayon": "sport",
+   "type": "ech",
+   "titre": "Portion d'essai de protéine Murphy Nutrition (chocolat, vanille ou framboise)",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 portion (22 g de protéines)",
+   "contenu": [
+    "1 dose de préparation protéinée : ChocoBoost, VanilGlow ou FuelPulse"
+   ],
+   "pieges": [
+    "Frais de port pas clairement indiqués : si on te demande de payer, abandonne",
+    "Dans la limite des stocks"
+   ],
+   "etapes": [
+    "Ouvre la page échantillon Murphy Nutrition",
+    "Choisis ton parfum",
+    "Remplis tes coordonnées et valide"
+   ],
+   "fin": null,
+   "finTxt": "Pas de date de fin annoncée",
+   "nouveau": true,
+   "desc": "Murphy Nutrition propose une portion d'essai gratuite de sa préparation protéinée à recevoir chez soi.",
+   "conditions": "Majeur ; dans la limite des stocks.",
+   "lien": "https://murphy-nutrition.com/products/echantillon",
+   "source": "https://www.franceechantillonsgratuits.com/echantillons-gratuits-de-preparation-proteine-murphy-nutrition/",
+   "avis": "Bien si tu fais du sport et veux goûter avant d'acheter un gros pot.",
+   "emoji": "💪",
+   "fiabilite": "Lien relevé sur l'article du 23/11 ; page de la marque non ouverte (non vérifiée)",
+   "prix": ""
+  },
+  {
+   "id": "peta-guide-vegan-papier",
+   "acces": "direct",
+   "livre": true,
+   "rayon": "culture",
+   "type": "cadeau",
+   "titre": "Guide « Végan en herbe » de PETA envoyé chez toi",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 guide",
+   "contenu": [
+    "Guide pratique avec recettes et conseils pour manger végétal"
+   ],
+   "pieges": [
+    "Tu seras inscrit aux e-mails de PETA (désinscription possible)"
+   ],
+   "etapes": [
+    "Ouvre le formulaire PETA France",
+    "Remplis ton adresse",
+    "Valide"
+   ],
+   "fin": null,
+   "finTxt": "Pas de date de fin annoncée",
+   "nouveau": true,
+   "desc": "PETA France envoie gratuitement son guide pour débuter une alimentation végétale (recettes, astuces).",
+   "conditions": "Gratuit ; version numérique si tu habites à l'étranger.",
+   "lien": "https://secure.petafrance.com/page/34633/data/1",
+   "source": "https://www.franceechantillonsgratuits.com/recevez-le-guide-gratuit-du-vegan-en-herbe-de-peta/",
+   "avis": "Pratique pour des idées de repas pas chers sans viande, même si tu n'es pas végan.",
+   "emoji": "🥦",
+   "fiabilite": "Formulaire officiel PETA relevé sur l'article ; page non ouverte",
+   "prix": ""
+  },
+  {
+   "id": "info-journal-junior-abonnement",
+   "acces": "direct",
+   "livre": true,
+   "rayon": "culture",
+   "type": "cadeau",
+   "titre": "Magazine papier « L'Info-Journal Junior » (animaux) offert",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "Abonnement gratuit",
+   "contenu": [
+    "Magazine jeunesse sur les animaux, livré dans ta boîte aux lettres"
+   ],
+   "pieges": [
+    "Pensé pour les enfants",
+    "Délai 3 à 4 semaines"
+   ],
+   "etapes": [
+    "Ouvre le site fbbjunior.com, rubrique abonnement",
+    "Remplis le formulaire avec ton adresse",
+    "Attends 3 à 4 semaines"
+   ],
+   "fin": null,
+   "finTxt": "Pas de date de fin annoncée",
+   "nouveau": true,
+   "desc": "Un magazine jeunesse sur les animaux envoyé gratuitement par la poste.",
+   "conditions": "Gratuit, sans engagement annoncé.",
+   "lien": "https://fbbjunior.com/#abonnement",
+   "source": "https://www.franceechantillonsgratuits.com/recevez-gratuitement-chez-vous-le-magazine-linfo-journal-junior/",
+   "avis": "Sympa à offrir à un petit frère, une petite sœur ou un neveu.",
+   "emoji": "🐾",
+   "fiabilite": "Lien relevé sur l'article du 23/11 ; site non ouvert",
+   "prix": ""
+  },
+  {
+   "id": "petitfaire-part-echantillons",
+   "acces": "direct",
+   "livre": true,
+   "rayon": "papeterie",
+   "type": "ech",
+   "titre": "Échantillons de faire-part (mariage, naissance) offerts par Petit Faire-Part",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "Quelques modèles",
+   "contenu": [
+    "Échantillons de faire-part imprimés (non personnalisés)"
+   ],
+   "pieges": [
+    "Modèles selon les stocks",
+    "Il faut indiquer une date d'événement",
+    "France métropolitaine uniquement"
+   ],
+   "etapes": [
+    "Ouvre le formulaire de demande d'échantillons",
+    "Remplis tes coordonnées et la date de l'événement",
+    "Valide"
+   ],
+   "fin": null,
+   "finTxt": "Pas de date de fin annoncée",
+   "nouveau": true,
+   "desc": "La créatrice Petit Faire-Part envoie gratuitement des échantillons de ses faire-part, sans engagement.",
+   "conditions": "Gratuit et sans engagement ; France métropolitaine.",
+   "lien": "https://petitfaire-part.com/demande-echantillons-gratuits/",
+   "source": "https://petitfaire-part.com/demande-echantillons-gratuits/",
+   "avis": "Utile seulement si un mariage ou une naissance se prépare autour de toi.",
+   "emoji": "💌",
+   "fiabilite": "Page officielle vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "lefairepartfrancais-2-echantillons",
+   "acces": "direct",
+   "livre": true,
+   "rayon": "papeterie",
+   "type": "ech",
+   "titre": "2 échantillons de faire-part offerts, port compris (Le Faire-Part Français)",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "2 échantillons",
+   "contenu": [
+    "2 faire-part au choix (mariage, naissance ou baptême)",
+    "Un code promo pour une future commande"
+   ],
+   "pieges": [
+    "Code promo à saisir sinon le panier n'est pas à 0 €"
+   ],
+   "etapes": [
+    "Choisis un modèle et clique sur « Commander un échantillon »",
+    "Saisis le code ECH311222 dans « code promo »",
+    "Vérifie que le panier est à 0 € puis valide"
+   ],
+   "fin": null,
+   "finTxt": "Pas de date de fin annoncée",
+   "nouveau": true,
+   "desc": "Le Faire-Part Français envoie jusqu'à 2 échantillons gratuits, livraison offerte en France et en Europe.",
+   "conditions": "Valable toute l'année ; 2 échantillons par commande.",
+   "lien": "https://lefairepartfrancais.fr/echantillons-gratuits/",
+   "source": "https://lefairepartfrancais.fr/echantillons-gratuits/",
+   "avis": "Vrai 0 € port compris, mais ça n'a d'intérêt que si tu prépares un événement.",
+   "emoji": "✉️",
+   "fiabilite": "Page officielle vérifié le 30/11 (code ECH311222)",
    "prix": ""
   },
   {
@@ -465,6 +723,44 @@
    "avis": "Pour un bébé dans l'entourage : à offrir à des amis jeunes parents.",
    "fiabilite": "page officielle vérifiée le 25/11 (règlement jusqu'au 30/06/2027)",
    "nouveau": false
+  },
+  {
+   "id": "smyths-catalogue-noel-2026",
+   "acces": "direct",
+   "livre": true,
+   "rayon": "jouets",
+   "type": "cadeau",
+   "titre": "Catalogue de Noël Smyths Toys (≈300 pages) envoyé gratuitement chez toi",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €, envoi par La Poste",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 catalogue papier",
+   "contenu": [
+    "1 catalogue papier de Noël 2026 Smyths Toys (environ 300 pages : jouets, LEGO, jeux de société…)"
+   ],
+   "pieges": [
+    "C'est un catalogue, pas un jouet",
+    "Vérifie les cases newsletter avant de valider",
+    "Si on te demande une carte bancaire, abandonne"
+   ],
+   "etapes": [
+    "Ouvre la page Demande de catalogue de Smyths Toys",
+    "Remplis ton nom et ton adresse",
+    "Valide et attends le courrier"
+   ],
+   "fin": null,
+   "finTxt": "Selon stock (pas de date de fin)",
+   "nouveau": false,
+   "desc": "Smyths Toys envoie par la poste son gros catalogue de Noël papier, gratuit, pour faire ta liste ou des idées cadeaux.",
+   "conditions": "Formulaire avec adresse postale, gratuit et sans achat.",
+   "lien": "https://www.smythstoys.com/fr/fr-fr/demande-de-catalogue",
+   "source": "https://www.mesechantillonsgratuits.fr/echantillons-gratuits/echantillon-gratuit-bebe/catalogue-smyths-toys-noel-recevez-gratuitement-le-catalogue-de-jouets-chez-vous/",
+   "avis": "Pas indispensable, mais gratuit et livré : sympa pour les idées de cadeaux de Noël.",
+   "emoji": "📖",
+   "fiabilite": "Article Mes Échantillons Gratuits du 24/11 ; le lien redirige vers la page officielle Smyths (vérifié le 29/11)",
+   "prix": ""
   },
   {
    "nouveau": false,
@@ -1084,6 +1380,44 @@
    "avis": "Waves fait ça chaque année et les plugins sont pro. Inscris-toi maintenant pour ne pas rater les licences.",
    "fiabilite": "Article MusicRadar du 4/11/2026 + lien officiel Waves (page non chargée par l'outil), vérifié le 25/11",
    "nouveau": false
+  },
+  {
+   "id": "glenat-manga-max-chapitres-gratuits",
+   "acces": "direct",
+   "livre": false,
+   "rayon": "culture",
+   "type": "cadeau",
+   "titre": "Glénat Manga Max : premiers chapitres des tomes 1 gratuits (One Piece, Sakamoto Days…)",
+   "rarete": "rar",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "Le 1er chapitre de chaque tome 1",
+   "contenu": [
+    "Premiers chapitres des tomes 1 de tout le catalogue",
+    "Séries en simultrad comme One Piece, Sakamoto Days, Ruridragon"
+   ],
+   "pieges": [
+    "Seuls les premiers chapitres sont gratuits, la suite peut être payante",
+    "La page ne dit pas si un compte est obligatoire"
+   ],
+   "etapes": [
+    "Va sur Glénat Manga Max",
+    "Choisis une série",
+    "Lis le premier chapitre gratuitement"
+   ],
+   "fin": null,
+   "finTxt": "Permanent",
+   "nouveau": true,
+   "desc": "Le site officiel de Glénat pour lire des mangas en ligne, légalement.",
+   "conditions": "Lecture en ligne.",
+   "lien": "https://www.glenatmangamax.com/",
+   "source": "https://www.glenatmangamax.com/",
+   "avis": "Parfait pour tester une série avant d'acheter un tome, en légal.",
+   "emoji": "📖",
+   "fiabilite": "Site officiel Glénat",
+   "prix": ""
   },
   {
    "id": "plugin-schulz-jp-me-1",
@@ -2339,11 +2673,88 @@
    "livre": false
   },
   {
-   "id": "pc-vovsoft-json-csv",
+   "id": "kindle-medecine-chinoise-gratuit",
    "acces": "direct",
-   "rayon": "tech",
+   "livre": false,
+   "rayon": "culture",
    "type": "cadeau",
-   "titre": "Vovsoft JSON to CSV Converter : licence à vie (PC)",
+   "titre": "Ebook Kindle « Médecine chinoise : les bases expliquées simplement » gratuit",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 ebook",
+   "contenu": [
+    "Ebook (Kindle) sur le yin-yang, les 5 éléments, le Qi et les méridiens"
+   ],
+   "pieges": [
+    "Gratuit seulement aujourd'hui : vérifie que le prix affiche bien 0,00 € avant de valider",
+    "Il faut un compte Amazon"
+   ],
+   "etapes": [
+    "Ouvre la page Amazon du livre",
+    "Vérifie « 0,00 € » sur la version Kindle",
+    "Clique sur « Acheter en 1-Clic » / « Lire gratuitement »",
+    "Lis-le dans l'appli Kindle (gratuite) sur ton téléphone"
+   ],
+   "fin": "2026-11-30T23:59:00+01:00",
+   "finTxt": "Jusqu'à ce soir 23h59 (30 nov.)",
+   "nouveau": true,
+   "desc": "Petit ebook pratique sur les bases de la médecine chinoise, gratuit au lieu de 4,99 €.",
+   "conditions": "Compte Amazon. Lecture sur liseuse Kindle ou appli Kindle gratuite.",
+   "lien": "https://www.amazon.fr/dp/B0HJMQDBTX",
+   "source": "https://dealbooks.fr/deal/8606",
+   "avis": "Prends-le, ça coûte rien et il reste dans ta bibliothèque.",
+   "emoji": "📗",
+   "fiabilite": "Relevé Dealbooks du 30/11 à 13h07",
+   "prix": "4,99 €"
+  },
+  {
+   "id": "kindle-a-l-ombre-du-passe-gratuit",
+   "acces": "direct",
+   "livre": false,
+   "rayon": "culture",
+   "type": "cadeau",
+   "titre": "Polar Kindle « À l'ombre du passé » (Tania Zermane) gratuit",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 ebook",
+   "contenu": [
+    "Roman policier / thriller en ebook Kindle"
+   ],
+   "pieges": [
+    "Gratuit seulement aujourd'hui : vérifie que le prix affiche 0,00 €",
+    "Compte Amazon nécessaire"
+   ],
+   "etapes": [
+    "Ouvre la page Amazon",
+    "Vérifie « 0,00 € » sur la version Kindle",
+    "Valide l'achat à 0 €",
+    "Lis-le dans l'appli Kindle gratuite"
+   ],
+   "fin": "2026-11-30T23:59:00+01:00",
+   "finTxt": "Jusqu'à ce soir 23h59 (30 nov.)",
+   "nouveau": true,
+   "desc": "Un thriller en ebook offert au lieu de 2,99 €.",
+   "conditions": "Compte Amazon. Appli Kindle gratuite.",
+   "lien": "https://www.amazon.fr/dp/B0DS9KTMHJ",
+   "source": "https://dealbooks.fr/deal/8571",
+   "avis": "Un polar gratuit pour tes trajets, aucune raison de passer à côté.",
+   "emoji": "🔪",
+   "fiabilite": "Relevé Dealbooks du 30/11 à 13h07",
+   "prix": "2,99 €"
+  },
+  {
+   "id": "pc-vovsoft-text-statistics-analyzer",
+   "acces": "direct",
+   "livre": false,
+   "rayon": "applis",
+   "type": "cadeau",
+   "titre": "Vovsoft Text Statistics Analyzer : licence à vie offerte (PC)",
    "rarete": "com",
    "gratuit": true,
    "cout": "0 €",
@@ -2351,29 +2762,220 @@
    "sansCarte": true,
    "qty": "1 licence à vie",
    "contenu": [
-    "JSON to CSV Converter (19 $ d'habitude)"
+    "Logiciel Windows qui compte caractères, mots, expressions et lignes d'un texte",
+    "Licence à vie (19 $ normalement)"
+   ],
+   "pieges": [
+    "Windows 64 bits seulement",
+    "Pas de mises à jour gratuites incluses",
+    "L'heure de fin n'est pas précisée : fais-le aujourd'hui"
+   ],
+   "etapes": [
+    "Ouvre la page du giveaway SharewareOnSale",
+    "Inscris-toi avec ton e-mail pour recevoir la licence",
+    "Télécharge et installe le logiciel avant la fin",
+    "Active avec la licence reçue"
+   ],
+   "fin": "2026-12-01T23:59:00+01:00",
+   "finTxt": "Jusqu'au 1er déc. (heure non précisée)",
+   "nouveau": true,
+   "desc": "Petit utilitaire d'analyse de texte, licence complète offerte.",
+   "conditions": "Windows 11/10/8/7 64 bits. Licence non revendable.",
+   "lien": "https://sharewareonsale.com/s/free-text-statistics-analyzer-100-discount",
+   "source": "https://vovsoft.com/giveaway/free-text-statistics-analyzer-2026/",
+   "avis": "Utile si tu écris des textes ou fais des devoirs, sinon pas indispensable.",
+   "emoji": "📊",
+   "fiabilite": "Page officielle Vovsoft",
+   "prix": "19 $"
+  },
+  {
+   "id": "pc-vovsoft-directory-monitor",
+   "acces": "direct",
+   "livre": false,
+   "rayon": "applis",
+   "type": "cadeau",
+   "titre": "Vovsoft Directory Monitor : licence à vie offerte (PC)",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 licence à vie",
+   "contenu": [
+    "Surveille les dossiers et partages réseau et note les changements",
+    "Export des journaux en TXT ou CSV",
+    "Licence à vie (19 $ normalement)"
    ],
    "pieges": [
     "Windows seulement",
-    "Pas de mises à jour gratuites vers les versions suivantes",
-    "Installe avant le 29 nov."
+    "Pas de mises à jour gratuites incluses",
+    "Installe-le avant la fin de l'offre"
    ],
    "etapes": [
-    "Ouvre la page Vovsoft",
-    "Télécharge et installe",
-    "Entre la clé 4GZAB-M6VD1-XFUTA"
+    "Ouvre la page du giveaway Vovsoft",
+    "Télécharge le logiciel",
+    "Copie la clé de licence affichée sur la page",
+    "Colle-la dans le logiciel pour l'activer"
    ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "desc": "Convertit des fichiers de données JSON en tableau CSV (Excel).",
-   "conditions": "PC Windows",
-   "lien": "https://vovsoft.com/giveaway/free-json-to-csv-converter-2026/",
+   "fin": "2026-12-06T23:59:00+01:00",
+   "finTxt": "Jusqu'au 6 déc.",
+   "nouveau": true,
+   "desc": "Outil qui te prévient quand des fichiers bougent dans un dossier, licence complète offerte.",
+   "conditions": "Windows 11 à XP. Licence non revendable.",
+   "lien": "https://vovsoft.com/giveaway/free-directory-monitor-2026/",
    "source": "https://vovsoft.com/giveaway/",
-   "avis": "Outil de niche, seulement si tu touches un peu à l'informatique.",
-   "emoji": "🧮",
-   "fiabilite": "Officiel Vovsoft, page vérifiée le 23 nov. 2026",
-   "nouveau": false,
-   "livre": false
+   "avis": "Plutôt pour les bidouilleurs, mais c'est gratuit et sans inscription.",
+   "emoji": "📁",
+   "fiabilite": "Page officielle Vovsoft (clé affichée)",
+   "prix": "19 $"
+  },
+  {
+   "id": "ios-growspot",
+   "acces": "direct",
+   "livre": false,
+   "rayon": "applis",
+   "type": "cadeau",
+   "titre": "GrowSpot : entretien des plantes et lumière offert avec un code (iPhone)",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 code promo App Store",
+   "contenu": [
+    "Appli iPhone pour soigner tes plantes et mesurer la lumière"
+   ],
+   "pieges": [
+    "Il faut récupérer un code sur Promies (nombre limité)",
+    "Vérifie que l'achat affiche 0 € avant de valider"
+   ],
+   "etapes": [
+    "Ouvre Promies (rubrique iOS) et récupère un code pour l'appli",
+    "Dans l'App Store, touche ta photo > « Utiliser une carte cadeau ou un code »",
+    "Colle le code : l'appli se télécharge gratuitement"
+   ],
+   "fin": "2026-12-22T08:59:00+01:00",
+   "finTxt": "Jusqu'au 21 déc. (heure du Pacifique), selon les codes",
+   "nouveau": true,
+   "desc": "Appli payante offerte grâce à un code donné par le développeur.",
+   "conditions": "iPhone/iPad. Codes limités.",
+   "lien": "https://apps.apple.com/fr/app/id6780212433",
+   "source": "https://www.promies.net/promotions?platform=ios",
+   "avis": "Utile seulement si tu as des plantes, mais gratuit.",
+   "emoji": "📱",
+   "fiabilite": "Liste Promies consultée le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "zeeman-body-bebe-gratuit",
+   "acces": "direct",
+   "livre": false,
+   "rayon": "bebe",
+   "type": "cadeau",
+   "titre": "Body bébé en coton bio offert chez Zeeman (retrait en magasin)",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 body",
+   "contenu": [
+    "1 body bébé en coton bio"
+   ],
+   "pieges": [
+    "Pas livré : retrait dans le magasin indiqué sur ton bon",
+    "Inscription en ligne obligatoire"
+   ],
+   "etapes": [
+    "Inscris-toi en ligne sur la page Zeeman « body gratuit »",
+    "Reçois ton bon",
+    "Va le retirer dans le magasin indiqué avant le 31/12"
+   ],
+   "fin": "2026-12-31T23:59:00+01:00",
+   "finTxt": "Jusqu'au 31 décembre 2026",
+   "nouveau": true,
+   "desc": "Zeeman offre un body bébé en coton bio aux parents inscrits, à retirer en magasin.",
+   "conditions": "Inscription en ligne, retrait en magasin Zeeman ; voir conditions officielles.",
+   "lien": "https://zeeman.com/fr-fr/juridique/conditions-de-l-offre-body-gratuit",
+   "source": "https://bonsplansmania.fr/article/zeeman-body-bebe-gratuit-coton-bio-2026",
+   "avis": "Gratuit mais il faut un Zeeman près de chez toi : vérifie avant de t'inscrire.",
+   "emoji": "👕",
+   "fiabilite": "Offre vérifiée active le 25/11 par Bons Plans Mania ; lien = conditions officielles Zeeman (non ouvertes)",
+   "prix": ""
+  },
+  {
+   "id": "ios-frame365",
+   "acces": "direct",
+   "livre": false,
+   "rayon": "applis",
+   "type": "cadeau",
+   "titre": "Frame365 : journal photo quotidien offert avec un code (iPhone)",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 code promo App Store",
+   "contenu": [
+    "Appli iPhone pour garder une photo par jour"
+   ],
+   "pieges": [
+    "Il faut récupérer un code sur Promies (nombre limité)",
+    "Vérifie que l'achat affiche 0 € avant de valider"
+   ],
+   "etapes": [
+    "Ouvre Promies (rubrique iOS) et récupère un code pour l'appli",
+    "Dans l'App Store, touche ta photo > « Utiliser une carte cadeau ou un code »",
+    "Colle le code : l'appli se télécharge gratuitement"
+   ],
+   "fin": null,
+   "finTxt": "Environ 7 jours, 100 codes seulement",
+   "nouveau": true,
+   "desc": "Appli payante offerte grâce à un code donné par le développeur.",
+   "conditions": "iPhone/iPad. Codes limités.",
+   "lien": "https://apps.apple.com/fr/app/id6761685595",
+   "source": "https://www.promies.net/promotions?platform=ios",
+   "avis": "Sympa pour un souvenir par jour, mais vite : il n'y a que 100 codes.",
+   "emoji": "📱",
+   "fiabilite": "Liste Promies consultée le 30/11",
+   "prix": "6,99 $"
+  },
+  {
+   "id": "ios-synapad",
+   "acces": "direct",
+   "livre": false,
+   "rayon": "applis",
+   "type": "cadeau",
+   "titre": "SynaPad : notes IA et cartes mentales offert avec un code (iPhone)",
+   "rarete": "com",
+   "gratuit": true,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "1 code promo App Store",
+   "contenu": [
+    "Appli iPhone de notes et cartes mentales avec IA"
+   ],
+   "pieges": [
+    "Il faut récupérer un code sur Promies (nombre limité)",
+    "Vérifie que l'achat affiche 0 € avant de valider"
+   ],
+   "etapes": [
+    "Ouvre Promies (rubrique iOS) et récupère un code pour l'appli",
+    "Dans l'App Store, touche ta photo > « Utiliser une carte cadeau ou un code »",
+    "Colle le code : l'appli se télécharge gratuitement"
+   ],
+   "fin": null,
+   "finTxt": "Environ 1 mois, 2 000 codes",
+   "nouveau": true,
+   "desc": "Appli payante offerte grâce à un code donné par le développeur.",
+   "conditions": "iPhone/iPad. Codes limités.",
+   "lien": "https://apps.apple.com/fr/app/id6833114401",
+   "source": "https://www.promies.net/promotions?platform=ios",
+   "avis": "Bien pour réviser ou organiser tes idées, et il reste des codes.",
+   "emoji": "📱",
+   "fiabilite": "Liste Promies consultée le 30/11",
+   "prix": "9,99 $"
   },
   {
    "id": "pc-coolmuster-pdf-creator-pro",
@@ -5446,6 +6048,188 @@
    "resilier": "Depuis ton compte My Little Box, rubrique Abonnement, bouton Résilier (en un clic), une fois la box de janvier payée."
   },
   {
+   "livre": true,
+   "gratuit": false,
+   "nouveau": true,
+   "sansCarte": false,
+   "prix": "",
+   "fin": null,
+   "id": "lescommis-90-4-paniers",
+   "acces": "abonnement",
+   "rayon": "bouffe",
+   "type": "reduc",
+   "titre": "Les Commis : 90 € offerts sur tes 4 premiers paniers recettes (code DARWIN90)",
+   "rarete": "rar",
+   "cout": "Environ 23 à 38 € la 1re box (6 portions à 8,13–10,13 € l'une, −30 €, + 3,90 à 6,90 € de port)",
+   "coutNum": 23,
+   "qty": "1 panier par semaine (ex. 3 recettes pour 2 personnes = 6 portions)",
+   "contenu": [
+    "Ingrédients frais, de saison, en majorité bio",
+    "Fiches recettes",
+    "Réduction répartie : jusqu'à 30 € sur le 1er panier puis environ 20 € sur les 3 suivants"
+   ],
+   "pieges": [
+    "La réduction est étalée sur 4 commandes : 1 seul panier ne fait économiser que 30 € max",
+    "Livraison payante (3,90 à 6,90 €), pas couverte par le code",
+    "Livraison en camion frigorifique Chronofresh « dans la plupart des régions » : vérifie que ton code postal est livré avant de payer",
+    "Sans action de ta part, un panier part chaque semaine",
+    "N'oublie pas de te désabonner (ou de mettre en pause) avant la date limite de modification de la semaine suivante"
+   ],
+   "etapes": [
+    "Va sur le site Les Commis et entre ton code postal pour voir si tu es livré",
+    "Choisis tes recettes et ton nombre de portions",
+    "Entre le code DARWIN90 (ou AVISDEMILIE90) au paiement",
+    "Après la commande, va dans ton espace client et mets en pause ou résilie si tu ne veux qu'un panier"
+   ],
+   "finTxt": "Pas de date de fin annoncée (code vu valable en novembre 2026)",
+   "desc": "Box repas à cuisiner (ingrédients frais et bio de saison) avec 90 € de réduction sur les 4 premiers paniers, sans engagement.",
+   "conditions": "Nouveaux clients. Sans engagement, pause et annulation dans l'espace client. Le code est donné par des sites partenaires (Darwin Nutrition, Les Avis d'Émilie).",
+   "lien": "https://www.lescommis.com/",
+   "source": "https://www.darwin-nutrition.fr/?p=83916",
+   "avis": "Bien si tu veux tester des repas frais pas chers par portion. Vérifie d'abord que l'Aude est livrée et pense à mettre en pause.",
+   "emoji": "🥕",
+   "fiabilite": "Codes relevés sur Darwin Nutrition (maj 3/09/2026) et Les Avis d'Émilie (nov. 2026), page Les Commis pas ouverte",
+   "prixApres": "Environ 8,13 à 10,13 € la portion + 3,90 à 6,90 € de port par livraison",
+   "resilierLe": null,
+   "resilierTxt": "avant la date limite de modification de ta prochaine livraison",
+   "resilier": "Dans ton espace client Les Commis, mets en pause ou annule l'abonnement avant la date limite de la semaine."
+  },
+  {
+   "livre": true,
+   "gratuit": false,
+   "nouveau": true,
+   "sansCarte": false,
+   "prix": "",
+   "fin": null,
+   "id": "caats-black-days-caatsday26",
+   "acces": "abonnement",
+   "rayon": "animaux",
+   "type": "essai",
+   "titre": "Caats : kit d'essai croquettes/pâtée pour chat à −55 % + 3 cadeaux (code CAATSDAY26)",
+   "rarete": "rar",
+   "cout": "Kit d'essai à −55 %, livraison offerte (prix exact selon ton chat, affiché après le questionnaire)",
+   "coutNum": null,
+   "qty": "1 kit d'essai (environ 15 jours de repas)",
+   "contenu": [
+    "Menu sur mesure pour ton chat (croquettes, pâtée ou mixte)",
+    "3 cadeaux annoncés par la marque pendant les « Black Caats Days »"
+   ],
+   "pieges": [
+    "Abonnement : les livraisons suivantes arrivent automatiquement au prix plein",
+    "Prix plein estimé : environ 21 €/mois en 100 % croquettes, 30 €/mois en mixte, 65 €/mois en 100 % pâtée",
+    "Le site parle selon les endroits de −50 %, −55 % ou −80 % : regarde le prix réel au panier",
+    "Des avis disent que la résiliation en ligne n'est pas toujours simple : garde une trace écrite",
+    "N'oublie pas de te désabonner avant la 2e livraison (pendant les 15 jours d'essai)"
+   ],
+   "etapes": [
+    "Ouvre la page Caats et remplis le profil de ton chat",
+    "Choisis le menu proposé",
+    "Entre le code CAATSDAY26 au paiement et vérifie la remise",
+    "Juste après, dans ton compte (« Mon abonnement »), clique sur Suspendre ou Résilier si tu ne veux que l'essai"
+   ],
+   "finTxt": "Pas de date de fin affichée",
+   "desc": "Nourriture sur mesure pour chat livrée chez toi, avec un gros rabais sur le premier kit et 3 cadeaux pendant les Black Caats Days.",
+   "conditions": "Nouveaux clients, France métropolitaine. Sans engagement, livraison offerte.",
+   "lien": "https://caats.co/code-promo-caats/",
+   "source": "https://caats.co/code-promo-caats/",
+   "avis": "Utile seulement si tu as un chat : tu testes une nourriture premium pour pas cher. Résilie dès la commande passée.",
+   "emoji": "🐱",
+   "fiabilite": "Page officielle Caats (bannière avec le code), réduction exacte pas confirmée",
+   "prixApres": "Environ 21 €/mois (croquettes) à 65 €/mois (pâtée), selon ton chat",
+   "resilierLe": null,
+   "resilierTxt": "avant la fin des 15 jours d'essai",
+   "resilier": "Dans ton compte sur caats.co, rubrique « Mon abonnement », clique sur Résilier."
+  },
+  {
+   "livre": true,
+   "gratuit": false,
+   "nouveau": true,
+   "sansCarte": false,
+   "prix": "",
+   "fin": null,
+   "id": "justr-kit-essai-490",
+   "acces": "abonnement",
+   "rayon": "homme",
+   "type": "essai",
+   "titre": "JUSTR : kit d'essai rasoir 5 lames à 4,90 € livraison comprise",
+   "rarete": "rar",
+   "cout": "4,90 € livraison comprise",
+   "coutNum": 4.9,
+   "qty": "1 manche + 1 lame 5 lames",
+   "contenu": [
+    "Manche de rasoir",
+    "1 cartouche 5 lames",
+    "Livraison offerte"
+   ],
+   "pieges": [
+    "Le kit lance un abonnement : environ 15 jours après, un colis de 24 lames à 2,75 € l'une part, soit environ 66 €",
+    "Certaines versions de la page affichent le kit en rupture de stock",
+    "N'oublie pas de te désabonner avant l'envoi des recharges, environ 15 jours après ta commande"
+   ],
+   "etapes": [
+    "Ouvre la page du kit d'essai JUSTR",
+    "Ajoute le kit au panier et paie 4,90 €",
+    "Crée ton compte",
+    "Va tout de suite dans « Mes abonnements » et annule l'abonnement (ou décale l'envoi)"
+   ],
+   "finTxt": "Pas de date de fin (stock variable)",
+   "desc": "Un rasoir 5 lames avec sa lame pour moins de 5 € livré chez toi, pour tester 15 jours.",
+   "conditions": "Offre liée à un abonnement sans engagement, annulable à tout moment sans frais.",
+   "lien": "https://tryjustr.com/products/kit-dessai-justr",
+   "source": "https://tryjustr.com/products/kit-dessai-justr",
+   "avis": "Le manche reste à toi pour 4,90 €. Annule l'abonnement juste après, sinon c'est 66 € de lames.",
+   "emoji": "🪒",
+   "fiabilite": "Page officielle JUSTR",
+   "prixApres": "24 lames à 2,75 € l'une (environ 66 €) environ 15 jours après, puis selon la fréquence choisie",
+   "resilierLe": null,
+   "resilierTxt": "avant l'envoi des recharges, environ 15 jours après ta commande",
+   "resilier": "Connecte-toi, va dans « Mes abonnements » et annule ou mets en pause, sans frais."
+  },
+  {
+   "livre": true,
+   "gratuit": false,
+   "nouveau": true,
+   "sansCarte": false,
+   "prix": "",
+   "fin": null,
+   "id": "gambettes-chaussettes-inblack50",
+   "acces": "abonnement",
+   "rayon": "vetements",
+   "type": "box",
+   "titre": "Gambettes Box Chaussettes : 3 paires pour 15 € livrées (−50 %, code INBLACK50)",
+   "rarete": "rar",
+   "cout": "15 € livraison incluse",
+   "coutNum": 15,
+   "qty": "3 paires de chaussettes",
+   "contenu": [
+    "3 paires de chaussettes à motifs adaptées à la saison"
+   ],
+   "pieges": [
+    "Avec le code, tu es engagé jusqu'à la box suivante incluse (celle de janvier-février-mars), payée 30 €",
+    "Total réel : 45 € pour 6 paires (2 box)",
+    "Retour possible 14 jours, mais frais de retour vers Barcelone à ta charge",
+    "N'oublie pas de te désabonner juste après la 2e box (celle de janvier-mars)"
+   ],
+   "etapes": [
+    "Ouvre la page Abonnement chaussettes de Gambettes Box",
+    "Choisis la formule sans engagement (30 €/trimestre)",
+    "Entre le code INBLACK50 et paie 15 €",
+    "Après la box de janvier, résilie en 1 clic dans ton compte"
+   ],
+   "finTxt": "Pas de date de fin affichée (offre Black Friday)",
+   "desc": "Box de 3 paires de chaussettes à motifs livrée chez toi pour 15 € au lieu de 30 €.",
+   "conditions": "Nouveaux abonnés, formule sans engagement à 30 €/trimestre ; l'offre −50 % engage jusqu'à la box suivante incluse.",
+   "lien": "https://www.gambettesbox.fr/abonnements-chaussettes2026",
+   "source": "https://www.gambettesbox.fr/abonnements-chaussettes2026",
+   "avis": "5 € la paire pour des chaussettes sympas, mais compte 45 € au total avec la 2e box obligatoire.",
+   "emoji": "🧦",
+   "fiabilite": "Page officielle Gambettes Box",
+   "prixApres": "30 € par trimestre (3 paires)",
+   "resilierLe": null,
+   "resilierTxt": "après la box de janvier-mars (engagement jusqu'à elle incluse)",
+   "resilier": "Dans ton compte Gambettes Box, clique sur Résilier (en 1 clic) une fois la 2e box reçue."
+  },
+  {
    "gratuit": false,
    "sansCarte": false,
    "nouveau": false,
@@ -5812,6 +6596,229 @@
    "resilierTxt": "avant le prochain renouvellement",
    "resilier": "Dans ton compte Tokyo Snack Box, désactive le renouvellement automatique.",
    "livre": true
+  },
+  {
+   "livre": true,
+   "gratuit": false,
+   "nouveau": true,
+   "sansCarte": false,
+   "prix": "",
+   "fin": "2026-11-30T23:59:00+01:00",
+   "id": "cuure-bf-avisemilie20",
+   "acces": "abonnement",
+   "rayon": "sante",
+   "type": "reduc",
+   "titre": "Cuure : jusqu'à −40 % sur ta 1re commande de vitamines sur mesure (Black Friday, code AVISEMILIE20)",
+   "rarete": "com",
+   "cout": "Prix de ta cure −40 % (dépend des compléments choisis par le questionnaire)",
+   "coutNum": null,
+   "qty": "1 mois de compléments en sachets journaliers",
+   "contenu": [
+    "Compléments alimentaires personnalisés après un questionnaire"
+   ],
+   "pieges": [
+    "Abonnement mensuel ou trimestriel : il continue au prix plein si tu ne l'arrêtes pas",
+    "Les −40 % ne marchent que sur certaines formules (FS-3B, MA-05, SR-3C) avec le code ; sinon −20 % (code LMDS20)",
+    "Ce sont des compléments : demande l'avis d'un médecin ou pharmacien en cas de traitement",
+    "N'oublie pas de te désabonner avant le prochain prélèvement"
+   ],
+   "etapes": [
+    "Fais le questionnaire sur le site Cuure",
+    "Entre le code AVISEMILIE20 (ou LMDS20) au paiement et vérifie la remise",
+    "Paie avant ce soir minuit",
+    "Dans ton compte, suspends ou modifie l'abonnement avant le renouvellement"
+   ],
+   "finTxt": "Jusqu'au 30 nov. (Cyber Monday)",
+   "desc": "Vitamines et compléments personnalisés livrés chez toi, avec une grosse remise sur la 1re commande pour le Black Friday.",
+   "conditions": "1re commande. Abonnement modifiable et suspendable à tout moment.",
+   "lien": "https://cuure.com/",
+   "source": "https://www.lesavisdemilie.fr/black-friday-nutrition/",
+   "avis": "Pas indispensable avec un petit budget. Prends-le seulement si tu voulais déjà des vitamines.",
+   "emoji": "💊",
+   "fiabilite": "Les Avis d'Émilie (27/11/2026) et Le Meilleur de la Santé, site Cuure pas ouvert",
+   "prixApres": "Prix plein de ta formule (affiché après le questionnaire)",
+   "resilierLe": null,
+   "resilierTxt": "avant le prochain renouvellement (1 mois ou 3 mois après)",
+   "resilier": "Dans ton espace client Cuure, suspends ou arrête l'abonnement avant le prochain prélèvement."
+  },
+  {
+   "livre": true,
+   "gratuit": false,
+   "nouveau": true,
+   "sansCarte": false,
+   "prix": "",
+   "fin": "2026-11-30T23:59:00+01:00",
+   "id": "unepetitemousse-bierefriday",
+   "acces": "abonnement",
+   "rayon": "alcool",
+   "type": "reduc",
+   "titre": "Une Petite Mousse : −20 % sur l'abonnement box bières (code BIEREFRIDAY)",
+   "rarete": "com",
+   "cout": "Environ 18,36 € (22,95 € −20 %) + frais de port affichés au panier",
+   "coutNum": 18.36,
+   "qty": "1 box de bières par mois",
+   "contenu": [
+    "Bières artisanales sélectionnées chaque mois (box de novembre : 6 bières dont 2 de Noël)"
+   ],
+   "pieges": [
+    "Réservé aux plus de 18 ans",
+    "Frais de port en plus, multipliés par le nombre de box",
+    "Commande avant le 15 pour la box du mois en cours, sinon ça démarre le mois suivant",
+    "La page ne dit pas si l'abonnement se renouvelle tout seul : choisis la durée 1 mois et vérifie dans ton compte",
+    "N'oublie pas de te désabonner avant le prochain envoi si l'abonnement se renouvelle"
+   ],
+   "etapes": [
+    "Ouvre la page abonnement Une Petite Mousse",
+    "Choisis la durée 1 mois",
+    "Entre le code BIEREFRIDAY et vérifie la remise",
+    "Paie avant ce soir minuit, puis vérifie le renouvellement dans l'onglet « Abonnements »"
+   ],
+   "finTxt": "Jusqu'au lundi 30 nov. inclus",
+   "desc": "Box de bières artisanales livrée chez toi avec 20 % de remise sur l'abonnement, jusqu'à ce soir.",
+   "conditions": "Abonnement de 1, 2, 3, 6 ou 12 mois au choix. Code Black Friday valable jusqu'au 30 novembre inclus.",
+   "lien": "https://unepetitemousse.fr/produit/abonnement-box-biere",
+   "source": "https://unepetitemousse.fr/produit/abonnement-box-biere",
+   "avis": "Sympa en cadeau ou pour toi, mais ce n'est pas un gros rabais : à prendre seulement si tu voulais une box bière.",
+   "emoji": "🍺",
+   "fiabilite": "Page officielle Une Petite Mousse",
+   "prixApres": "Dès 22,95 €/mois + port",
+   "resilierLe": null,
+   "resilierTxt": "avant le prochain envoi",
+   "resilier": "Écris à question@unepetitemousse.fr ou appelle le 04 20 88 00 66 ; conditions dans les CGV."
+  },
+  {
+   "livre": true,
+   "gratuit": false,
+   "nouveau": true,
+   "sansCarte": false,
+   "prix": "",
+   "fin": null,
+   "id": "dogchef-essai-35",
+   "acces": "abonnement",
+   "rayon": "animaux",
+   "type": "essai",
+   "titre": "Dog Chef : box d'essai 14 jours de repas frais pour chien à −35 % (code SHIBA30)",
+   "rarete": "com",
+   "cout": "Box d'essai à −35 %, livraison offerte (prix exact selon ton chien)",
+   "coutNum": null,
+   "qty": "1 box d'essai de 14 jours",
+   "contenu": [
+    "Exemple pour un chien moyen : 7 barquettes de repas frais de 400 g",
+    "2 sacs de croquettes de 1 kg",
+    "Quantités calculées selon le profil de ton chien"
+   ],
+   "pieges": [
+    "L'essai lance un abonnement : sans action, les livraisons continuent au prix plein",
+    "Prix plein : dès 1,10 €/jour (partiel) à 2,20 €/jour (100 % frais), selon le profil",
+    "Le site affiche parfois −30 % : le code SHIBA30 donnerait −35 %, vérifie au panier",
+    "N'oublie pas de te désabonner avant la fin des 14 jours d'essai"
+   ],
+   "etapes": [
+    "Ouvre le site Dog Chef et remplis le profil de ton chien",
+    "Choisis la box d'essai",
+    "Remplace le code déjà rempli par SHIBA30 et vérifie la remise",
+    "Dans ton espace client, mets en pause ou arrête l'abonnement avant la fin de l'essai"
+   ],
+   "finTxt": "Pas de date de fin annoncée",
+   "desc": "Repas frais et croquettes pour chien livrés en camion frigorifique, avec une box d'essai de 14 jours à −35 %.",
+   "conditions": "Nouveaux clients, 1re commande seulement. Abonnement modifiable, pause et arrêt possibles.",
+   "lien": "https://www.dogchef.com/",
+   "source": "https://www.sangatheshiba.com/conseils/code-promo-dog-chef/",
+   "avis": "Seulement si tu as un chien et envie de tester du frais. Sinon c'est cher ensuite.",
+   "emoji": "🐶",
+   "fiabilite": "Blog partenaire mis à jour le 10/11/2026, site Dog Chef pas ouvert",
+   "prixApres": "Dès 1,10 €/jour (environ 33 €/mois) à 2,20 €/jour selon la formule",
+   "resilierLe": "2026-12-14T23:59:00+01:00",
+   "resilierTxt": "avant la fin des 14 jours d'essai (environ le 14 déc. si tu commandes aujourd'hui)",
+   "resilier": "Dans ton espace client Dog Chef, mets en pause ou arrête l'abonnement en quelques clics."
+  },
+  {
+   "livre": true,
+   "gratuit": false,
+   "nouveau": true,
+   "sansCarte": false,
+   "prix": "",
+   "fin": null,
+   "id": "tomojo-abo-premiere-commande",
+   "acces": "abonnement",
+   "rayon": "animaux",
+   "type": "reduc",
+   "titre": "Tomojo : −20 % sur ta 1re commande de croquettes aux insectes, puis −10 % à vie en abonnement",
+   "rarete": "com",
+   "cout": "Prix du sac −20 % + 5,50 € de port sous 40 € (3,50 € de 40 à 85 €, gratuit dès 85 €)",
+   "coutNum": null,
+   "qty": "1 commande (quantité et fréquence au choix)",
+   "contenu": [
+    "Croquettes hypoallergéniques aux insectes pour chien ou chat"
+   ],
+   "pieges": [
+    "Le site affiche −20 % dans la bannière et −25 % dans le texte : regarde le prix au panier",
+    "Port de 5,50 € pour une petite commande",
+    "Abonnement : la commande suivante part automatiquement",
+    "N'oublie pas de te désabonner avant la 2e livraison si tu ne veux qu'un sac"
+   ],
+   "etapes": [
+    "Ouvre la page abonnement Tomojo",
+    "Choisis les croquettes, la quantité et la fréquence",
+    "Vérifie la remise de 1re commande au panier et paie",
+    "Dans ton compte, suspends ou annule l'abonnement si tu ne veux pas d'autre envoi"
+   ],
+   "finTxt": "Offre permanente",
+   "desc": "Croquettes françaises aux insectes livrées chez toi, avec une remise sur la 1re commande et −10 % sur les suivantes.",
+   "conditions": "Abonnement flexible, sans engagement, France métropolitaine.",
+   "lien": "https://tomojo.co/pages/lp-abonnement",
+   "source": "https://www.box-az.com/box-animaux/abonnement-croquettes/",
+   "avis": "Petite remise : bien seulement si ton animal a des allergies et que tu cherches une croquette différente.",
+   "emoji": "🦗",
+   "fiabilite": "Page officielle Tomojo",
+   "prixApres": "Prix du sac −10 % + port selon le montant",
+   "resilierLe": null,
+   "resilierTxt": "avant la prochaine livraison",
+   "resilier": "Dans ton compte Tomojo, « suspendre, annuler ou modifier » l'abonnement en un clic."
+  },
+  {
+   "livre": true,
+   "gratuit": false,
+   "nouveau": true,
+   "sansCarte": false,
+   "prix": "",
+   "fin": null,
+   "id": "prescriptionlab-1re-box-1990",
+   "acces": "abonnement",
+   "rayon": "beaute",
+   "type": "box",
+   "titre": "Prescription Lab : 1re box beauté à 19,90 € livraison comprise, sans engagement",
+   "rarete": "com",
+   "cout": "19,90 € livraison standard comprise",
+   "coutNum": 19.9,
+   "qty": "1 box beauté",
+   "contenu": [
+    "Box de soins du mois (ex. novembre : « Sucreries d'hiver »)"
+   ],
+   "pieges": [
+    "Ensuite 24,90 € par box chaque mois si tu ne résilies pas",
+    "Livraison suivie en option à 3,90 €",
+    "Pas cumulable avec la remise newsletter",
+    "N'oublie pas de te désabonner avant la date limite indiquée dans ton espace client (vers le 24 du mois)"
+   ],
+   "etapes": [
+    "Ouvre le site Prescription Lab et choisis l'abonnement mensuel",
+    "Paie 19,90 €",
+    "Dans ton espace client, regarde la date limite et résilie avant",
+    "Garde le mail de confirmation de résiliation"
+   ],
+   "finTxt": "Pas de date de fin annoncée",
+   "desc": "Box de soins beauté livrée chez toi à 19,90 € pour la première, sans engagement.",
+   "conditions": "Nouveaux abonnés. Ensuite 24,90 € par box, sans engagement.",
+   "lien": "https://www.prescriptionlab.com/",
+   "source": "https://touteslesbox.fr/black-friday-2026-box-beaute-3-box-9-90-euros-vrai-prix-sur-un-an/",
+   "avis": "Correct mais pas exceptionnel : les box à 7 ou 9 € de Blissim sont plus rentables aujourd'hui.",
+   "emoji": "🧴",
+   "fiabilite": "Toutes les Box (20/11/2026) et Bons Plans Mania (2/11/2026), site pas ouvert",
+   "prixApres": "24,90 € par box",
+   "resilierLe": null,
+   "resilierTxt": "avant la date limite du mois (vers le 24)",
+   "resilier": "Dans ton espace client Prescription Lab, résilie avant la date limite et garde la confirmation."
   },
   {
    "id": "blissim-garancia-ensorcelante",
@@ -6698,6 +7705,90 @@
    "livre": true
   },
   {
+   "id": "lespetitsculottes-kit-essai",
+   "acces": "port",
+   "livre": true,
+   "rayon": "bebe",
+   "type": "ech",
+   "titre": "Kit d'essai Les Petits Culottés : 6 couches (0 € en pharmacie, 2 € livré)",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "2 € livré chez toi (0 € en pharmacie partenaire)",
+   "coutNum": 2,
+   "sansCarte": false,
+   "qty": "6 couches",
+   "contenu": [
+    "6 couches classiques (T0 à T7) ou couches-culottes (T4 à T6)"
+   ],
+   "pieges": [
+    "La livraison à domicile lance un abonnement mensuel 15 jours après : résilie-le vite dans ton compte",
+    "1 kit par foyer (sinon 4,65 €)",
+    "Vérifie le stock de la pharmacie avant d'y aller"
+   ],
+   "etapes": [
+    "Ouvre la page kit d'essai",
+    "Choisis le modèle et la taille",
+    "Choisis retrait en pharmacie (gratuit) ou livraison (2 €)",
+    "Si livraison : annule l'abonnement juste après"
+   ],
+   "fin": null,
+   "finTxt": "Pas de date de fin annoncée",
+   "nouveau": true,
+   "desc": "Les Petits Culottés donnent 6 couches d'essai : gratuites en pharmacie partenaire, 2 € livrées chez toi.",
+   "conditions": "1 kit par foyer ; pas de livraison DOM-TOM.",
+   "lien": "https://www.lespetitsculottes.com/fr/accueil/8-kit-d-essai.html",
+   "source": "https://bonsplansmania.fr/article/bon-plan-les-petits-culottes-kit-essai-couches-gratuites-2026",
+   "avis": "Prends plutôt le retrait en pharmacie : c'est 0 € et sans abonnement.",
+   "emoji": "👶",
+   "fiabilite": "Conditions vérifiées le 25/09 par Bons Plans Mania ; lien officiel relevé sur P'tit Colis, page non ouverte",
+   "prix": ""
+  },
+  {
+   "id": "lelivrebleu-coffret-future-maman",
+   "acces": "port",
+   "livre": true,
+   "rayon": "bebe",
+   "type": "box",
+   "titre": "Coffret future maman Le Livre Bleu (MAM, Avène, Saugella…) : juste le port",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "Frais de port seulement (montant affiché à la commande)",
+   "coutNum": null,
+   "sansCarte": false,
+   "qty": "1 coffret",
+   "contenu": [
+    "Guide maternité",
+    "Sucette, biberon et coussinets MAM",
+    "Huile lavante Avène 100 ml",
+    "2 couches Les Petits Culottés",
+    "Gel intime Saugella 50 ml",
+    "Tisane Panda Tea",
+    "2 e-books"
+   ],
+   "pieges": [
+    "Tu paies le port",
+    "Le contenu peut varier",
+    "Tes coordonnées servent à de la pub"
+   ],
+   "etapes": [
+    "Ouvre la page du coffret",
+    "Choisis les produits qui t'intéressent",
+    "Remplis nom, adresse, e-mail",
+    "Paie uniquement le port"
+   ],
+   "fin": null,
+   "finTxt": "Pas de date de fin annoncée",
+   "nouveau": true,
+   "desc": "Le Livre Bleu envoie un coffret de produits maternité/bébé de marques connues ; tu ne paies que l'envoi.",
+   "conditions": "Payer les frais de port ; contenu variable selon stocks.",
+   "lien": "https://lelivrebleu.fr/11-coffret-future-maman",
+   "source": "https://www.franceechantillonsgratuits.com/recevez-gratuitement-un-coffret-de-produits-bebe/",
+   "avis": "Bon plan si quelqu'un attend un bébé autour de toi ; regarde le prix du port avant de valider.",
+   "emoji": "🎁",
+   "fiabilite": "Lien relevé sur l'article du 24/10 ; page non ouverte, disponibilité non confirmée",
+   "prix": ""
+  },
+  {
    "id": "rasch-echantillons-papier-peint",
    "acces": "port",
    "rayon": "maison",
@@ -6924,46 +8015,6 @@
    "livre": false
   },
   {
-   "id": "superu-peluche-1m-remboursee",
-   "acces": "rembourse",
-   "rayon": "jouets",
-   "type": "remb",
-   "titre": "Peluche géante d'1 mètre 100 % remboursée sur la carte U",
-   "rarete": "epi",
-   "gratuit": false,
-   "cout": "19,99 € avancés, 19,99 € recrédités sur la carte U",
-   "coutNum": 0,
-   "sansCarte": false,
-   "qty": "Jusqu'à 3 peluches par carte U",
-   "contenu": [
-    "Peluche d'1 mètre (fabrication française selon l'annonce)",
-    "19,99 € rendus en euros sur ta carte U"
-   ],
-   "pieges": [
-    "Seulement du 27 au 29 novembre, en magasin U",
-    "Le remboursement va sur la carte U : à dépenser ensuite chez U",
-    "Stock limité à 20 500 peluches en France : vas-y tôt le vendredi",
-    "Il te faut la carte U (gratuite) au passage en caisse"
-   ],
-   "etapes": [
-    "Prends la carte U (gratuite, à l'accueil ou dans l'appli U)",
-    "Va dans un Super U / Hyper U entre le 27 et le 29 nov.",
-    "Achète la peluche 1 mètre à 19,99 € en présentant ta carte",
-    "Les 19,99 € arrivent sur ta cagnotte U"
-   ],
-   "fin": "2026-11-29T20:00:00+01:00",
-   "finTxt": "Du 27 au 29 nov. (stock limité)",
-   "nouveau": false,
-   "desc": "Pendant le Black Friday U, la peluche d'1 mètre à 19,99 € est entièrement recréditée sur la carte U.",
-   "conditions": "Carte U obligatoire, 3 peluches max par carte, 20 500 pièces, magasins U participants.",
-   "lien": "https://www.magasins-u.com/",
-   "source": "https://anti-crise.fr/les-bons-plans/magasins-u-peluche-1-metre-100-remboursee-sur-la-carte-27-11-29-11/",
-   "avis": "Cadeau de Noël énorme qui te coûte 0 € au final, tu récupères l'argent en cagnotte pour tes courses. Il y a un Super U près de Carcassonne : vas-y vendredi matin.",
-   "emoji": "🧸",
-   "fiabilite": "Catalogue Black Friday U (via anti-crise et Dealabs), vérifié le 24/11",
-   "livre": true
-  },
-  {
    "id": "viva",
    "acces": "rembourse",
    "rayon": "bouffe",
@@ -7118,6 +8169,124 @@
    "sansCarte": true,
    "source": "https://anti-crise.fr/les-offres-de-remboursement/offre-de-remboursement-king-c-gillette-1-rasoir-ou-tondeuse-satisfait-ou-100-rembourse-33555/",
    "livre": false
+  },
+  {
+   "id": "boulanger-samsung-induction-15w-odr",
+   "acces": "rembourse",
+   "livre": false,
+   "rayon": "tech",
+   "type": "remb",
+   "titre": "Chargeur à induction Samsung 15 W à 4,99 € après 20 € remboursés",
+   "rarete": "rar",
+   "gratuit": false,
+   "cout": "24,99 € avancés, 4,99 € après remboursement",
+   "coutNum": 4.99,
+   "sansCarte": false,
+   "qty": "1 par personne",
+   "contenu": [
+    "Chargeur sans fil Samsung 15 W (EP-P2400)"
+   ],
+   "pieges": [
+    "Tu avances le prix complet, l'ODR de 20 € arrive plus tard",
+    "Câble ou bloc secteur non fournis",
+    "Garde la facture et le code-barres pour le dossier",
+    "La date d'achat limite n'est pas précisée : achète vite"
+   ],
+   "etapes": [
+    "Achète le chargeur chez Boulanger (en ligne avec retrait magasin, ou livré)",
+    "Garde ta facture et le code-barres de la boîte",
+    "Remplis le dossier de remboursement Samsung avant le 14 janvier 2027",
+    "Reçois 20 €"
+   ],
+   "fin": null,
+   "finTxt": "ODR : dossier avant le 14 janv. 2027",
+   "nouveau": true,
+   "desc": "Offre de remboursement Samsung de 20 € sur un chargeur vendu 24,99 € chez Boulanger.",
+   "conditions": "ODR Samsung de 20 €, un produit remboursé par personne. Dossier au plus tard le 14 janvier 2027.",
+   "lien": "https://www.boulanger.com/ref/1173447",
+   "source": "https://kulturegeek.fr/news-365117/cybermonday-nombreuses-promotions-produits-electroniques-smartphones-tv-ordinateurs-ssd-accessoires-6",
+   "avis": "Un chargeur sans fil de marque pour 5 €, c'est rentable si tu as un téléphone compatible.",
+   "emoji": "🔌",
+   "fiabilite": "Article KultureGeek du 30/11 (page Boulanger pas ouverte)",
+   "prix": "24,99 €"
+  },
+  {
+   "id": "boulanger-samsung-gan-60w-odr",
+   "acces": "rembourse",
+   "livre": false,
+   "rayon": "tech",
+   "type": "remb",
+   "titre": "Chargeur secteur Samsung GaN 60 W USB-C à 9,99 € après 20 € remboursés",
+   "rarete": "rar",
+   "gratuit": false,
+   "cout": "29,99 € avancés, 9,99 € après remboursement",
+   "coutNum": 9.99,
+   "sansCarte": false,
+   "qty": "1 par personne",
+   "contenu": [
+    "Chargeur secteur Samsung 60 W USB-C (GaN)"
+   ],
+   "pieges": [
+    "Tu avances le prix complet, l'ODR de 20 € arrive plus tard",
+    "Câble ou bloc secteur non fournis",
+    "Garde la facture et le code-barres pour le dossier",
+    "La date d'achat limite n'est pas précisée : achète vite"
+   ],
+   "etapes": [
+    "Achète le chargeur chez Boulanger (en ligne avec retrait magasin, ou livré)",
+    "Garde ta facture et le code-barres de la boîte",
+    "Remplis le dossier de remboursement Samsung avant le 14 janvier 2027",
+    "Reçois 20 €"
+   ],
+   "fin": null,
+   "finTxt": "ODR : dossier avant le 14 janv. 2027",
+   "nouveau": true,
+   "desc": "Offre de remboursement Samsung de 20 € sur un chargeur vendu 29,99 € chez Boulanger.",
+   "conditions": "ODR Samsung de 20 €, un produit remboursé par personne. Dossier au plus tard le 14 janvier 2027.",
+   "lien": "https://www.boulanger.com/ref/1234749",
+   "source": "https://kulturegeek.fr/news-365117/cybermonday-nombreuses-promotions-produits-electroniques-smartphones-tv-ordinateurs-ssd-accessoires-6",
+   "avis": "Chargeur rapide puissant (même pour un PC portable USB-C) à 10 €, très bon prix.",
+   "emoji": "🔌",
+   "fiabilite": "Article KultureGeek du 30/11 (page Boulanger pas ouverte)",
+   "prix": "29,99 €"
+  },
+  {
+   "id": "boulanger-belkin-batterie-20000-odr",
+   "acces": "rembourse",
+   "livre": false,
+   "rayon": "tech",
+   "type": "remb",
+   "titre": "Batterie externe Belkin 20 000 mAh 30 W à 11,99 € après remboursement",
+   "rarete": "rar",
+   "gratuit": false,
+   "cout": "19,99 € avancés, 11,99 € après ODR",
+   "coutNum": 11.99,
+   "sansCarte": false,
+   "qty": "1",
+   "contenu": [
+    "Batterie externe Belkin 20 000 mAh, 30 W"
+   ],
+   "pieges": [
+    "ODR de 40 % limitée aux 4 000 premières participations",
+    "Dossier à envoyer sous 15 jours après l'achat",
+    "Tu avances 19,99 €"
+   ],
+   "etapes": [
+    "Achète la batterie chez Boulanger",
+    "Envoie le dossier ODR Belkin dans les 15 jours",
+    "Reçois environ 8 €"
+   ],
+   "fin": null,
+   "finTxt": "Tant qu'il reste des participations (4 000 max)",
+   "nouveau": true,
+   "desc": "Grosse batterie externe de marque à 12 € une fois remboursée.",
+   "conditions": "ODR de 40 %, 4 000 premières participations, dossier sous 15 jours.",
+   "lien": "https://www.boulanger.com/ref/1251208",
+   "source": "https://kulturegeek.fr/news-365117/cybermonday-nombreuses-promotions-produits-electroniques-smartphones-tv-ordinateurs-ssd-accessoires-6",
+   "avis": "20 000 mAh pour 12 €, c'est un super prix pour recharger ton tel plusieurs fois.",
+   "emoji": "🔋",
+   "fiabilite": "Article KultureGeek du 30/11 (page Boulanger pas ouverte)",
+   "prix": "19,99 €"
   },
   {
    "id": "mapa",
@@ -8917,6 +10086,89 @@
    "livre": false
   },
   {
+   "id": "github-student-developer-pack",
+   "acces": "condition",
+   "livre": false,
+   "rayon": "applis",
+   "type": "cadeau",
+   "titre": "GitHub Student Pack : Copilot, JetBrains, noms de domaine et outils pros gratuits (étudiants)",
+   "rarete": "epi",
+   "gratuit": false,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "Des dizaines d'outils",
+   "contenu": [
+    "GitHub Pro et Copilot Student",
+    "Licences JetBrains (IntelliJ, PyCharm…) renouvelées chaque année",
+    "Domaines gratuits 1 an (Namecheap .me, Name.com, .TECH)",
+    "1Password 2 ans, 100 $ Azure (18+), Heroku, DataCamp 3 mois…"
+   ],
+   "pieges": [
+    "Réservé aux étudiants vérifiés (justificatif demandé)",
+    "Certains avantages durent seulement 1 ou 2 ans"
+   ],
+   "etapes": [
+    "Crée un compte GitHub",
+    "Va sur la page des avantages GitHub Education",
+    "Envoie ta preuve d'étudiant",
+    "Une fois validé, active les offres une par une sur la page du pack"
+   ],
+   "fin": null,
+   "finTxt": "Tant que tu es étudiant",
+   "nouveau": true,
+   "desc": "Le pack de GitHub pour étudiants : plein d'outils payants de développeur offerts.",
+   "conditions": "Être étudiant vérifié. Azure : 18 ans et plus.",
+   "lien": "https://education.github.com/pack",
+   "source": "https://education.github.com/pack",
+   "avis": "Si tu es étudiant et que tu touches au code, c'est énorme : des centaines d'euros d'outils pour 0 €.",
+   "emoji": "🧑‍💻",
+   "fiabilite": "Page officielle GitHub",
+   "prix": ""
+  },
+  {
+   "id": "aude-mediatheque-numerique",
+   "acces": "condition",
+   "livre": false,
+   "rayon": "culture",
+   "type": "cadeau",
+   "titre": "Bibliothèques de l'Aude : films, presse, ebooks et cours en ligne gratuits",
+   "rarete": "epi",
+   "gratuit": false,
+   "cout": "0 €",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "Accès illimité 24h/24",
+   "contenu": [
+    "Presse (PressReader)",
+    "Plus de 18 000 films (CVS)",
+    "1 400 cours : langues, code de la route, soutien scolaire, sport",
+    "250 000 livres, BD et livres audio (Youscribe)",
+    "Concerts et musique (Cité de la Musique)"
+   ],
+   "pieges": [
+    "Il faut être inscrit dans une bibliothèque du réseau audois",
+    "La page parle d'un accès « expérimental » : demande à ta bibliothèque si c'est toujours ouvert",
+    "Pour ceux qui n'ont pas déjà une autre offre numérique"
+   ],
+   "etapes": [
+    "Inscris-toi à la médiathèque de ta commune (souvent gratuit)",
+    "Demande l'accès aux ressources numériques",
+    "Connecte-toi via « Accéder aux collections numériques » sur le site de la Bibliothèque départementale"
+   ],
+   "fin": null,
+   "finTxt": "Sans date de fin annoncée",
+   "nouveau": true,
+   "desc": "Avec ta carte de bibliothèque dans l'Aude, tu as des films, la presse et des cours en ligne gratuits.",
+   "conditions": "Usagers des bibliothèques audoises sans autre offre numérique.",
+   "lien": "https://mediathequedepartementale.aude.fr/Default/le-fonds-complet.aspx",
+   "source": "https://mediathequedepartementale.aude.fr/Default/le-fonds-complet.aspx",
+   "avis": "Pépite locale : code de la route, films et magazines gratuits juste avec ta carte de bibli.",
+   "emoji": "📚",
+   "fiabilite": "Site officiel du Département de l'Aude (texte présenté comme expérimental)",
+   "prix": ""
+  },
+  {
    "id": "hello-one-80",
    "acces": "condition",
    "rayon": "services",
@@ -9031,46 +10283,6 @@
    "emoji": "🧺",
    "fiabilite": "Site officiel",
    "nouveau": false,
-   "livre": false
-  },
-  {
-   "id": "carrefour-jouets-2plus1-bf",
-   "acces": "condition",
-   "rayon": "jouets",
-   "type": "remb",
-   "titre": "Carrefour : 2 jouets achetés, le 3e remboursé sur la carte",
-   "rarete": "rar",
-   "gratuit": false,
-   "cout": "Prix de 2 jouets",
-   "coutNum": null,
-   "sansCarte": false,
-   "qty": "Le moins cher des 3 jouets remboursé",
-   "contenu": [
-    "Le jouet le moins cher des 3 recrédité sur ta carte Carrefour",
-    "Promotions incluses"
-   ],
-   "pieges": [
-    "Seulement en magasin, du 27 au 29 novembre",
-    "Le remboursement va sur la carte de fidélité, pas en cash",
-    "C'est le moins cher des 3 qui est remboursé : prends 3 jouets de prix proches",
-    "Il y a des exclusions : regarde l'étiquette en rayon"
-   ],
-   "etapes": [
-    "Crée ta carte Carrefour (gratuite, appli Carrefour)",
-    "Va dans un Carrefour entre le 27 et le 29 nov.",
-    "Mets 3 jouets de prix proches dans ton panier",
-    "Présente ta carte en caisse : le moins cher est recrédité"
-   ],
-   "fin": "2026-11-29T21:00:00+01:00",
-   "finTxt": "Du 27 au 29 nov.",
-   "nouveau": false,
-   "desc": "Pour le Black Friday, Carrefour rembourse sur la carte le moins cher des 3 jouets achetés, même ceux déjà en promo.",
-   "conditions": "Carte Carrefour obligatoire, en magasin, hors exclusions.",
-   "lien": "https://www.carrefour.fr/",
-   "source": "https://www.dealabs.com/bons-plans/carte-club-en-magasin-offre-21-rembourse-sur-les-jouets-promotions-incluses-chez-carrefour-du-27-au-2911-3463000",
-   "avis": "Seulement si tu as déjà des cadeaux de Noël à acheter : ça fait -33 % sur 3 jouets de même prix. Sinon, passe ton tour.",
-   "emoji": "🎁",
-   "fiabilite": "Dealabs (catalogue Carrefour), vérifié le 24/11",
    "livre": false
   },
   {
@@ -9347,6 +10559,44 @@
    "sansCarte": true,
    "source": "https://www.paris-friendly.fr/bon_plan_paris_detaille.php?id=3566",
    "livre": false
+  },
+  {
+   "id": "popcarte-echantillons-personnalises",
+   "acces": "condition",
+   "livre": true,
+   "rayon": "papeterie",
+   "type": "ech",
+   "titre": "2 échantillons personnalisés de faire-part de mariage Popcarte",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "Échantillons offerts (frais de port non précisés)",
+   "coutNum": null,
+   "sansCarte": false,
+   "qty": "2 échantillons",
+   "contenu": [
+    "2 faire-part de mariage imprimés avec ton texte"
+   ],
+   "pieges": [
+    "Uniquement faire-part de mariage (hors dorure et découpe)",
+    "Frais de port non indiqués",
+    "1 code par compte"
+   ],
+   "etapes": [
+    "Ouvre un faire-part de mariage sur Popcarte",
+    "Clique sur « Envie de tester ? Échantillons personnalisés offerts »",
+    "Utilise le code reçu"
+   ],
+   "fin": "2026-12-31T23:59:00+01:00",
+   "finTxt": "Jusqu'au 31 décembre 2026",
+   "nouveau": true,
+   "desc": "Popcarte offre 2 échantillons personnalisés de faire-part de mariage via un code.",
+   "conditions": "1 code par compte ; catégorie mariage hors dorure/découpe.",
+   "lien": "https://www.mariages.net/faire-part-mariage/popcarte--e125347/promotions/vos-echantillons-personnalises-gratuits--pr71760",
+   "source": "https://www.mariages.net/faire-part-mariage/popcarte--e125347/promotions/vos-echantillons-personnalises-gratuits--pr71760",
+   "avis": "Seulement si un mariage se prépare ; vérifie le port avant de payer quoi que ce soit.",
+   "emoji": "💍",
+   "fiabilite": "Promo affichée sur Mariages.net (fiche Popcarte) le 30/11 ; site Popcarte non ouvert",
+   "prix": ""
   },
   {
    "contenu": [
@@ -11195,41 +12445,78 @@
    "livre": true
   },
   {
-   "gratuit": false,
-   "sansCarte": false,
-   "nouveau": false,
-   "conditions": "Carte bancaire : Oui. Code VINDREDI.",
-   "fin": "2026-11-30T10:00:00+01:00",
-   "id": "lepetitballon",
+   "id": "amazon-ugreen-nexode-20000-cyber",
    "acces": "pascher",
-   "rayon": "alcool",
+   "livre": false,
+   "rayon": "tech",
    "type": "promo",
-   "titre": "−15 % sur les coffrets vin (code VINDREDI)",
+   "titre": "Batterie UGREEN Nexode 45 W 20 000 mAh à 25,64 € (Cyber Monday)",
    "rarete": "com",
-   "cout": "Ex. coffret Vincognito 33,15 € au lieu de 39 €",
-   "coutNum": 33.15,
-   "qty": "Selon le coffret",
+   "gratuit": false,
+   "cout": "25,64 €",
+   "coutNum": 25.64,
+   "sansCarte": false,
+   "qty": "1",
    "contenu": [
-    "−15 % sur la plupart des coffrets : Vincognito 2026 (39 €), Astro Signe Scorpion (29 €), Exploravin (54,90 €), Tour du Monde (69,90 €)…"
+    "Batterie externe UGREEN 20 000 mAh, charge rapide 45 W"
    ],
    "pieges": [
-    "Exclu : l'abonnement pour soi, les accessoires et les éditions limitées",
-    "Non cumulable",
-    "Réservé aux majeurs, à consommer avec modération"
+    "Prix Cyber Monday qui peut remonter dès ce soir",
+    "Vérifie le vendeur (Amazon) et le prix au panier"
    ],
    "etapes": [
-    "Ouvre la page Black Friday du Petit Ballon",
-    "Choisis un coffret éligible",
-    "Entre VINDREDI au paiement"
+    "Ouvre la page Amazon",
+    "Vérifie que le prix est autour de 25,64 €",
+    "Commande (livraison gratuite si Prime ou selon montant)"
    ],
-   "finTxt": "Jusqu'au 30 nov. 10h",
-   "desc": "Code Black Friday VINDREDI : −15 % sur la plupart des coffrets vin du Petit Ballon.",
-   "lien": "https://www.lepetitballon.com/pages/black-friday",
-   "source": "https://touteslesbox.fr/le-petit-ballon-black-friday-2026-15-pourcent-vindredi/",
-   "avis": "Petite remise, plutôt pour un cadeau. Pas une affaire pour toi. À consommer avec modération.",
-   "emoji": "🍷",
-   "fiabilite": "Le Petit Ballon",
-   "livre": true
+   "fin": "2026-11-30T23:59:00+01:00",
+   "finTxt": "Cyber Monday, prix du 30 nov.",
+   "nouveau": true,
+   "desc": "Batterie rapide de bonne marque à -36 %.",
+   "conditions": "Prix relevé le 30/11, peut changer.",
+   "lien": "https://www.amazon.fr/dp/B0DSPVDYQ9",
+   "source": "https://kulturegeek.fr/news-365117/cybermonday-nombreuses-promotions-produits-electroniques-smartphones-tv-ordinateurs-ssd-accessoires-6",
+   "avis": "Plus chère que la Belkin remboursée, mais 45 W et pas de dossier ODR à faire.",
+   "emoji": "🔋",
+   "fiabilite": "Article KultureGeek du 30/11",
+   "prix": "39,99 €"
+  },
+  {
+   "id": "amazon-dji-mic-mini-cyber",
+   "acces": "pascher",
+   "livre": false,
+   "rayon": "tech",
+   "type": "promo",
+   "titre": "Micro sans fil DJI Mic Mini (émetteur) à 25 € (Cyber Monday)",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "25 €",
+   "coutNum": 25,
+   "sansCarte": false,
+   "qty": "1 émetteur",
+   "contenu": [
+    "Émetteur micro DJI Mic Mini, coloris blanc"
+   ],
+   "pieges": [
+    "C'est seulement l'émetteur : il faut un récepteur DJI compatible ou un appareil DJI qui le prend en charge",
+    "Prix Cyber Monday qui peut remonter"
+   ],
+   "etapes": [
+    "Ouvre la page Amazon",
+    "Vérifie la compatibilité avec ton matériel",
+    "Commande si le prix est toujours à 25 €"
+   ],
+   "fin": "2026-11-30T23:59:00+01:00",
+   "finTxt": "Cyber Monday, prix du 30 nov.",
+   "nouveau": true,
+   "desc": "Micro-cravate sans fil DJI à -36 %.",
+   "conditions": "Prix relevé le 30/11.",
+   "lien": "https://www.amazon.fr/dp/B0DDLC57C3",
+   "source": "https://kulturegeek.fr/news-365117/cybermonday-nombreuses-promotions-produits-electroniques-smartphones-tv-ordinateurs-ssd-accessoires-6",
+   "avis": "Intéressant seulement si tu fais des vidéos et que tu as déjà le récepteur DJI.",
+   "emoji": "🎙️",
+   "fiabilite": "Article KultureGeek du 30/11",
+   "prix": "39,12 €"
   },
   {
    "id": "red-250go-1299",
@@ -12436,203 +13723,6 @@
    "livre": true
   },
   {
-   "id": "bose-quietcomfort-testerdesproduits",
-   "acces": "selection",
-   "livre": true,
-   "rayon": "tech",
-   "type": "test",
-   "titre": "Test : 3 casques Bose QuietComfort à tester (Tester des Produits)",
-   "rarete": "epi",
-   "gratuit": false,
-   "cout": "0 € si tu es choisi",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "3 casques au total",
-   "contenu": [
-    "1 casque Bose QuietComfort noir par testeur sélectionné"
-   ],
-   "pieges": [
-    "Seulement 3 places : très peu de chances",
-    "Il faut donner un avis après le test"
-   ],
-   "etapes": [
-    "Crée un compte gratuit sur Tester des Produits",
-    "Inscris-toi au test Bose QuietComfort",
-    "Attends la sélection du 21 déc."
-   ],
-   "fin": "2026-12-21T00:00:00+01:00",
-   "finTxt": "Sélection le 21 déc. (inscris-toi avant)",
-   "nouveau": true,
-   "desc": "Tester des Produits fait tester 3 casques Bose QuietComfort, à garder selon l'article.",
-   "conditions": "Compte gratuit, sélection non garantie, avis demandé.",
-   "lien": "https://bonsplansmania.fr/go/test-bose-quietcomfort-testerdesproduits-decembre-2026",
-   "source": "https://bonsplansmania.fr/article/test-bose-quietcomfort-testerdesproduits-decembre-2026",
-   "avis": "Un casque à environ 300 € : ça coûte rien de tenter, mais 3 places seulement.",
-   "emoji": "🎧",
-   "fiabilite": "Article BonsPlansMania du 28/11 (lien de redirection vers Tester des Produits)",
-   "prix": "≈ 300 €"
-  },
-  {
-   "id": "charal",
-   "acces": "selection",
-   "rayon": "bouffe",
-   "titre": "Pièce de bœuf à effilocher Charal",
-   "rarete": "epi",
-   "gratuit": false,
-   "cout": "0 € avec le bon",
-   "qty": "1 pièce de bœuf (380 places)",
-   "contenu": [
-    "1 bon de réduction de la valeur intégrale de « La Pièce de bœuf à effilocher » Charal (bœuf cuit longuement, épices et paprika fumé)"
-   ],
-   "pieges": [
-    "Pas livré : tu reçois un bon à utiliser en magasin",
-    "Sélection par Sampleo, rien de garanti",
-    "Sampleo dit que partager la campagne augmente tes chances"
-   ],
-   "etapes": [
-    "Garde le lien de la campagne",
-    "Dès l'ouverture, connecte-toi à Sampleo et candidate",
-    "Si tu es pris : utilise le bon en magasin"
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "nouveau": false,
-   "desc": "Les ambassadeurs retenus reçoivent un bon couvrant tout le prix de la pièce de bœuf à effilocher Charal, à utiliser en magasin.",
-   "conditions": "",
-   "lien": "https://www.sampleo.com/fr/campaign/charal",
-   "avis": "De la viande gratuite, c'est rare. Mais c'est un bon en magasin, pas une livraison. 380 places, fin ≈ 29 nov. : candidate tôt.",
-   "emoji": "🥩",
-   "fiabilite": "Sampleo",
-   "type": "test",
-   "coutNum": 0,
-   "sansCarte": true,
-   "source": "https://www.mesechantillonsgratuits.fr/tests-de-produits/tests-de-produits-alimentaires/380-pieces-de-boeuf-a-effilocher-charal-gratuites-a-tester-avec-sampleo/",
-   "livre": false
-  },
-  {
-   "id": "ducros",
-   "acces": "selection",
-   "rayon": "bouffe",
-   "titre": "Assaisonnements Ducros Tendance (Hot Honey, Smash Burger…)",
-   "rarete": "epi",
-   "gratuit": false,
-   "cout": "0 €, livré",
-   "qty": "1 pack, une sélection de mélanges (500 ambassadeurs)",
-   "contenu": [
-    "Une sélection de mélanges de la gamme Ducros Tendance, que tu indiques dans le formulaire",
-    "Les 7 mélanges de la gamme : BBQ Coréen, Smash Burger, Hot Honey, Arrabbiata, Sésame Crush, Yassa, Sumac",
-    "Nombre exact de pots par pack non précisé"
-   ],
-   "pieges": [
-    "Mission : utiliser les épices dans tes recettes, donner un avis ET faire découvrir tes recettes à ton entourage et sur tes réseaux sociaux",
-    "Sélection non garantie : 500 places",
-    "Candidatures jusqu'au 30 nov. (Sampleo affiche « fin dans 13 jours »)"
-   ],
-   "etapes": [
-    "Ouvre la campagne Ducros sur Sampleo",
-    "Connecte-toi ou crée ton compte, clique « Je candidate »",
-    "Indique les mélanges que tu veux tester et valide avant le 30 nov."
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "nouveau": false,
-   "desc": "Campagne ouverte : 500 ambassadeurs reçoivent un pack de nouveaux mélanges Ducros Tendance (BBQ Coréen, Smash Burger, Hot Honey, Arrabbiata, Sésame Crush, Yassa, Sumac) à tester dans leurs recettes.",
-   "conditions": "",
-   "lien": "https://www.sampleo.com/fr/campaign/ducros",
-   "avis": "Bouffe livrée gratuite avec 500 places, parfait pour relever des plats pas chers. Il faudra montrer tes recettes sur tes réseaux. Même compte Sampleo que Vahiné et Subway.",
-   "emoji": "🌶️",
-   "fiabilite": "Sampleo",
-   "type": "test",
-   "coutNum": 0,
-   "sansCarte": true,
-   "source": "https://www.mesechantillonsgratuits.fr/tests-de-produits/tests-de-produits-alimentaires/500-packs-dassaisonnements-ducros-gratuits-a-tester-avec-sampleo/",
-   "livre": false
-  },
-  {
-   "id": "subway",
-   "acces": "selection",
-   "rayon": "bouffe",
-   "titre": "Menu Subway SUB30 Frenchie Raclette + dessert",
-   "rarete": "epi",
-   "gratuit": false,
-   "cout": "0 € après remboursement (max 16,50 €)",
-   "qty": "1 menu SUB30 + 1 dessert (200 places)",
-   "contenu": [
-    "1 menu SUB30 Frenchie Raclette : sandwich 30 cm + boisson 50 cl + cookie",
-    "1 Dip & Crunch sucré solo",
-    "Remboursés sur ticket de caisse, dans la limite de 16,50 €"
-   ],
-   "pieges": [
-    "Pas livré : il faut aller dans un restaurant Subway près de chez toi",
-    "Tu AVANCES le prix, puis Sampleo rembourse sur présentation du ticket (max 16,50 €, mode de remboursement non précisé sur la page)",
-    "Seulement 200 places, sélection par Sampleo",
-    "Le menu est disponible du 18 nov. 2026 au 5 janv. 2027",
-    "Avis à donner sur le menu ; partager la campagne augmente tes chances (pas obligatoire)",
-    "Tout achat en plus n'est pas remboursé"
-   ],
-   "etapes": [
-    "Ouvre la campagne Subway sur Sampleo",
-    "Connecte-toi ou crée ton compte et clique « Je candidate »",
-    "Si tu es pris : va chez Subway à partir du 18 nov., garde le ticket et envoie-le pour être remboursé"
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Candidatures jusqu'au 29 nov. (≈ 8 jours sur Sampleo)",
-   "nouveau": false,
-   "desc": "Nouveau sur Sampleo : 200 ambassadeurs testent le menu SUB30 Frenchie Raclette (sandwich 30 cm, boisson, cookie) et un Dip & Crunch sucré, remboursés jusqu'à 16,50 €.",
-   "conditions": "",
-   "lien": "https://www.sampleo.com/fr/campaign/subway--1793741180",
-   "avis": "Un vrai repas complet gratuit au final, et 200 places. Mais ce n'est pas livré et il faut avancer l'argent au resto. Même compte Sampleo que Vahiné et Ducros : postule aux trois.",
-   "emoji": "🥪",
-   "fiabilite": "Sampleo",
-   "type": "remb",
-   "coutNum": 0,
-   "sansCarte": true,
-   "source": "https://www.sampleo.com/fr/",
-   "livre": false
-  },
-  {
-   "id": "kerargan",
-   "acces": "selection",
-   "rayon": "beaute",
-   "titre": "Routine kératine Kerargan : 3 produits 250 ml",
-   "rarete": "epi",
-   "gratuit": false,
-   "cout": "0 €, livré",
-   "qty": "3 produits de 250 ml (30 places)",
-   "contenu": [
-    "Gommage du cuir chevelu Kerargan à la kératine 250 ml",
-    "Shampooing Kerargan à la kératine 250 ml",
-    "Masque Kerargan à la kératine 250 ml"
-   ],
-   "pieges": [
-    "Vidéo TikTok OBLIGATOIRE au plus tard le 20 déc. (partenariat non rémunéré) : les 3 produits, leur application et un avant/après",
-    "Mentions et hashtags imposés : « Partenariat non rémunéré – produits offerts », #VictoirePharmacieKeratine, #AmbassadeurKerargan, mention des Victoires de la Pharmacie",
-    "Questions sur tes cheveux ET sur tes réseaux sociaux dans le formulaire",
-    "Seulement 30 places",
-    "Test du 14 au 20 déc.",
-    "Compte ambassadeur Kerargan (Trustt) obligatoire"
-   ],
-   "etapes": [
-    "Ouvre le lien de la mission Kerargan",
-    "Connecte-toi ou crée ton compte ambassadeur Kerargan (Trustt)",
-    "Réponds aux questions sur tes cheveux et tes réseaux avant le 29 nov."
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "nouveau": false,
-   "desc": "Nouveau : 30 routines complètes à la kératine (gommage cuir chevelu, shampooing, masque, 250 ml chacun) envoyées aux ambassadeurs retenus, test du 14 au 20 déc.",
-   "conditions": "",
-   "lien": "https://bonsplansmania.fr/go/test-produit-kerargan-routine-keratine-victoires-pharmacie-2026",
-   "avis": "3 vrais produits en grand format, mais il faut un TikTok et poster une vidéo avant/après. Seulement si ça ne te dérange pas de filmer tes cheveux (marche pour femme ou homme).",
-   "emoji": "💆",
-   "fiabilite": "Kerargan · Trustt",
-   "type": "test",
-   "coutNum": 0,
-   "sansCarte": true,
-   "source": "https://bonsplansmania.fr/article/test-produit-kerargan-routine-keratine-victoires-pharmacie-2026",
-   "livre": true
-  },
-  {
    "id": "eyecare-makeup-fetes-tiktok",
    "acces": "selection",
    "livre": true,
@@ -12717,6 +13807,43 @@
    "sansCarte": true,
    "source": "https://bonsplansmania.fr/article/test-produit-opinagora-the-glace-sticks-decembre-2026",
    "livre": true
+  },
+  {
+   "id": "bose-quietcomfort-testerdesproduits",
+   "acces": "selection",
+   "livre": true,
+   "rayon": "tech",
+   "type": "test",
+   "titre": "Test : 3 casques Bose QuietComfort à tester (Tester des Produits)",
+   "rarete": "epi",
+   "gratuit": false,
+   "cout": "0 € si tu es choisi",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "3 casques au total",
+   "contenu": [
+    "1 casque Bose QuietComfort noir par testeur sélectionné"
+   ],
+   "pieges": [
+    "Seulement 3 places : très peu de chances",
+    "Il faut donner un avis après le test"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Tester des Produits",
+    "Inscris-toi au test Bose QuietComfort",
+    "Attends la sélection du 21 déc."
+   ],
+   "fin": "2026-12-21T00:00:00+01:00",
+   "finTxt": "Sélection le 21 déc. (inscris-toi avant)",
+   "nouveau": false,
+   "desc": "Tester des Produits fait tester 3 casques Bose QuietComfort, à garder selon l'article.",
+   "conditions": "Compte gratuit, sélection non garantie, avis demandé.",
+   "lien": "https://bonsplansmania.fr/go/test-bose-quietcomfort-testerdesproduits-decembre-2026",
+   "source": "https://bonsplansmania.fr/article/test-bose-quietcomfort-testerdesproduits-decembre-2026",
+   "avis": "Un casque à environ 300 € : ça coûte rien de tenter, mais 3 places seulement.",
+   "emoji": "🎧",
+   "fiabilite": "Article BonsPlansMania du 28/11 (lien de redirection vers Tester des Produits)",
+   "prix": "≈ 300 €"
   },
   {
    "nouveau": false,
@@ -12875,80 +14002,232 @@
    "nouveau": false
   },
   {
-   "id": "consobaby-cybex-anoris",
+   "id": "consobaby-nuk-perfect-match-singe",
    "acces": "selection",
+   "livre": true,
    "rayon": "bebe",
    "type": "test",
-   "titre": "Siège auto Cybex Anoris Si Airbag (700 €) à tester",
+   "titre": "Biberon NUK Perfect Match 150 ml à tester (30 places)",
    "rarete": "rar",
    "gratuit": false,
-   "cout": "0 €",
+   "cout": "0 € si tu es sélectionné",
    "coutNum": 0,
    "sansCarte": true,
-   "qty": "3 places",
+   "qty": "30 testeurs",
    "contenu": [
-    "Siège auto Cybex Anoris Si Style + base S (699,95 €)"
+    "Biberon NUK Perfect Match 150 ml décor singe, indicateur de température"
    ],
    "pieges": [
-    "Il faut 3 avis publiés sur ConsoBaby&Kid depuis moins de 90 jours",
-    "Sélection pas garantie"
+    "Il faut déjà avoir publié 3 avis de moins de 90 jours sur ConsoBaby",
+    "Tirage au sort parmi les candidats",
+    "Réservé aux parents (profil enfant demandé)"
    ],
    "etapes": [
-    "Crée ou complète ton profil ConsoBaby&Kid",
-    "Publie 3 avis sincères",
-    "Candidate avant le 29 nov. 23 h 59 (résultats le 30 à midi)"
+    "Crée ou connecte ton compte ConsoBaby&Kid",
+    "Complète ton profil parent et publie 3 avis",
+    "Candidate sur la fiche Baby Test avant le 6/12 à 23 h 59"
    ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "desc": "Test bébé gratuit sur ConsoBaby&Kid.",
-   "conditions": "Profil à jour + 3 avis de moins de 90 jours.",
-   "lien": "https://bonsplansmania.fr/go/test-cybex-anoris-si-style-consobaby-novembre-2026",
-   "source": "https://bonsplansmania.fr/article/test-cybex-anoris-si-style-consobaby-novembre-2026",
-   "avis": "Énorme valeur mais 3 places et il faut un enfant. Idéal pour un proche parent.",
-   "emoji": "🚗",
-   "fiabilite": "BonsPlansMania (article lu le 23/11) ; page officielle non ouverte (accès bloqué), lien = destination du lien de candidature",
-   "nouveau": false,
-   "livre": true
+   "fin": "2026-12-06T23:59:00+01:00",
+   "finTxt": "Candidatures jusqu'au 6 déc. 23 h 59 (résultats le 7 déc.)",
+   "nouveau": true,
+   "desc": "ConsoBaby&Kid envoie le produit gratuitement aux parents tirés au sort, en échange d'un avis.",
+   "conditions": "Compte ConsoBaby&Kid à jour, 3 avis récents, sélection par tirage au sort.",
+   "lien": "https://www.consobaby.com/baby-test/bb_nuk_05_2026",
+   "source": "https://bonsplansmania.fr/article/test-consobaby-nuk-perfect-match-singe-6-decembre-2026",
+   "avis": "Seulement si tu as un enfant en bas âge (ou attends un bébé).",
+   "emoji": "🍼",
+   "fiabilite": "Fiche ConsoBaby relevée par Bons Plans Mania, candidatures ouvertes au 30/11",
+   "prix": ""
   },
   {
-   "id": "boiron",
+   "id": "consobaby-babynat-postpartum",
    "acces": "selection",
-   "rayon": "hygiene",
-   "titre": "Sirop StoPlants Nez & Gorge Boiron",
+   "livre": true,
+   "rayon": "bebe",
+   "type": "test",
+   "titre": "Complément Babynat Maternité Post-partum (Babybio) à tester (50 places)",
    "rarete": "rar",
    "gratuit": false,
-   "cout": "0 €, livré",
-   "qty": "1 sirop (15 places)",
-   "contenu": [
-    "Sirop StoPlants Nez & Gorge Boiron (complément alimentaire à base d'extraits de plantes, avec godet doseur)",
-    "Contenance non précisée"
-   ],
-   "pieges": [
-    "Seulement 15 places, sélection par La Tribu Boiron (Trustt)",
-    "Question obligatoire sur ton lieu de résidence : vérifie que tu es éligible",
-    "Avis à déposer sur Trustt ET sur Farmaline après l'essai (goût, texture, godet doseur)",
-    "Aucune obligation réseaux sociaux annoncée",
-    "Complément alimentaire : lis la notice avant d'en prendre"
-   ],
-   "etapes": [
-    "Ouvre le lien de la campagne",
-    "Connecte-toi ou crée ton compte ambassadeur Trustt (La Tribu Boiron)",
-    "Réponds au questionnaire (dont ton lieu de résidence) et envoie avant le 29 nov."
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "nouveau": false,
-   "desc": "Nouveau ce soir : La Tribu Boiron fait tester gratuitement son sirop StoPlants Nez & Gorge à 15 ambassadeurs, envoyé à domicile.",
-   "conditions": "",
-   "lien": "https://bonsplansmania.fr/go/test-gratuit-boiron-stoplants-nez-gorge-sirop-novembre-2026",
-   "avis": "Pile pour l'hiver (gorge qui gratte), livré gratuit et rien à poster : juste deux avis. Mais seulement 15 places.",
-   "emoji": "🍯",
-   "fiabilite": "Boiron · Trustt",
-   "type": "test",
+   "cout": "0 € si tu es sélectionné",
    "coutNum": 0,
    "sansCarte": true,
-   "source": "https://bonsplansmania.fr/article/test-gratuit-boiron-stoplants-nez-gorge-sirop-novembre-2026",
-   "livre": true
+   "qty": "50 testeuses",
+   "contenu": [
+    "Complément alimentaire pour la maman après l'accouchement"
+   ],
+   "pieges": [
+    "Il faut déjà avoir publié 3 avis de moins de 90 jours sur ConsoBaby",
+    "Tirage au sort parmi les candidats",
+    "Réservé aux parents (profil enfant demandé)"
+   ],
+   "etapes": [
+    "Crée ou connecte ton compte ConsoBaby&Kid",
+    "Complète ton profil parent et publie 3 avis",
+    "Candidate sur la fiche Baby Test avant le 6/12 à 23 h 59"
+   ],
+   "fin": "2026-12-06T23:59:00+01:00",
+   "finTxt": "Candidatures jusqu'au 6 déc. 23 h 59 (résultats le 7 déc.)",
+   "nouveau": true,
+   "desc": "ConsoBaby&Kid envoie le produit gratuitement aux parents tirés au sort, en échange d'un avis.",
+   "conditions": "Compte ConsoBaby&Kid à jour, 3 avis récents, sélection par tirage au sort.",
+   "lien": "https://www.consobaby.com/baby-test/bb_babybio3_11_2026",
+   "source": "https://bonsplansmania.fr/article/test-consobaby-babynat-postpartum-6-decembre-2026",
+   "avis": "Seulement si tu as un enfant en bas âge (ou attends un bébé).",
+   "emoji": "🤱",
+   "fiabilite": "Fiche ConsoBaby relevée par Bons Plans Mania, candidatures ouvertes au 30/11",
+   "prix": ""
+  },
+  {
+   "id": "consobaby-cloudb-owlie",
+   "acces": "selection",
+   "livre": true,
+   "rayon": "bebe",
+   "type": "test",
+   "titre": "Réveil éducatif Owlie (Cloud b) à tester (35 places)",
+   "rarete": "rar",
+   "gratuit": false,
+   "cout": "0 € si tu es sélectionné",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "35 testeurs",
+   "contenu": [
+    "Réveil éducatif Owlie pour enfant dès 3 ans"
+   ],
+   "pieges": [
+    "Il faut déjà avoir publié 3 avis de moins de 90 jours sur ConsoBaby",
+    "Tirage au sort parmi les candidats",
+    "Réservé aux parents (profil enfant demandé)"
+   ],
+   "etapes": [
+    "Crée ou connecte ton compte ConsoBaby&Kid",
+    "Complète ton profil parent et publie 3 avis",
+    "Candidate sur la fiche Baby Test avant le 6/12 à 23 h 59"
+   ],
+   "fin": "2026-12-06T23:59:00+01:00",
+   "finTxt": "Candidatures jusqu'au 6 déc. 23 h 59 (résultats le 7 déc.)",
+   "nouveau": true,
+   "desc": "ConsoBaby&Kid envoie le produit gratuitement aux parents tirés au sort, en échange d'un avis.",
+   "conditions": "Compte ConsoBaby&Kid à jour, 3 avis récents, sélection par tirage au sort.",
+   "lien": "https://www.consobaby.com/baby-test/bb_cloudb_09_2026",
+   "source": "https://bonsplansmania.fr/article/test-consobaby-cloudb-owlie-6-decembre-2026",
+   "avis": "Seulement si tu as un enfant en bas âge (ou attends un bébé).",
+   "emoji": "🦉",
+   "fiabilite": "Fiche ConsoBaby relevée par Bons Plans Mania, candidatures ouvertes au 30/11",
+   "prix": ""
+  },
+  {
+   "id": "belleaunaturel-boho-green-palette",
+   "acces": "selection",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Palette 5 ombres à paupières bio Boho Green à tester (20 places)",
+   "rarete": "rar",
+   "gratuit": false,
+   "cout": "0 € si tu es sélectionné",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "20 places",
+   "contenu": [
+    "Palette Shadow & Light 5 ombres à paupières bio"
+   ],
+   "pieges": [
+    "Seulement 20 places",
+    "Avis à donner après le test"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Belle au Naturel",
+    "Ouvre la fiche du produit",
+    "Clique sur « Je participe »",
+    "Si tu es choisi, tu reçois un e-mail puis le colis"
+   ],
+   "fin": "2026-12-25T23:59:00+01:00",
+   "finTxt": "Candidatures jusqu'au 25 décembre",
+   "nouveau": true,
+   "desc": "Le Club des testeuses de Belle au Naturel envoie gratuitement le produit à 20 personnes sélectionnées.",
+   "conditions": "Compte gratuit ; sélection sur candidature ; avis demandé.",
+   "lien": "https://www.belleaunaturel.fr/club-des-testeuses/89-20-palettes-5-ombres-a-paupieres-bio-de-boho-green-a-tester",
+   "source": "https://www.belleaunaturel.fr/le-club-des-testeuses",
+   "avis": "Ouvert à tout le monde, pas que aux filles : candidate, ça prend 1 minute.",
+   "emoji": "🎨",
+   "fiabilite": "Page officielle Belle au Naturel vérifié le 30/11",
+   "prix": "14,99 €"
+  },
+  {
+   "id": "belleaunaturel-bomoi-veloute-corps",
+   "acces": "selection",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Velouté corps nourrissant Bomoï à tester (20 places)",
+   "rarete": "rar",
+   "gratuit": false,
+   "cout": "0 € si tu es sélectionné",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "20 places",
+   "contenu": [
+    "Velouté corps nourrissant Bomoï 150 ml"
+   ],
+   "pieges": [
+    "Seulement 20 places",
+    "Avis à donner après le test"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Belle au Naturel",
+    "Ouvre la fiche du produit",
+    "Clique sur « Je participe »",
+    "Si tu es choisi, tu reçois un e-mail puis le colis"
+   ],
+   "fin": "2026-12-25T23:59:00+01:00",
+   "finTxt": "Candidatures jusqu'au 25 décembre",
+   "nouveau": true,
+   "desc": "Le Club des testeuses de Belle au Naturel envoie gratuitement le produit à 20 personnes sélectionnées.",
+   "conditions": "Compte gratuit ; sélection sur candidature ; avis demandé.",
+   "lien": "https://www.belleaunaturel.fr/club-des-testeuses/100-20-veloutes-corps-nourrissants-de-bomoi-a-tester",
+   "source": "https://www.belleaunaturel.fr/le-club-des-testeuses",
+   "avis": "Ouvert à tout le monde, pas que aux filles : candidate, ça prend 1 minute.",
+   "emoji": "🧴",
+   "fiabilite": "Page officielle Belle au Naturel vérifié le 30/11",
+   "prix": "30 €"
+  },
+  {
+   "id": "belleaunaturel-belle-oemine-creme",
+   "acces": "selection",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Crème lissante bio Belle Oemine à tester (20 places)",
+   "rarete": "rar",
+   "gratuit": false,
+   "cout": "0 € si tu es sélectionné",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "20 places",
+   "contenu": [
+    "Crème Redensifiante Jeunesse Intense 50 ml"
+   ],
+   "pieges": [
+    "Seulement 20 places",
+    "Avis à donner après le test"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Belle au Naturel",
+    "Ouvre la fiche du produit",
+    "Clique sur « Je participe »",
+    "Si tu es choisi, tu reçois un e-mail puis le colis"
+   ],
+   "fin": "2026-12-25T23:59:00+01:00",
+   "finTxt": "Candidatures jusqu'au 25 décembre",
+   "nouveau": true,
+   "desc": "Le Club des testeuses de Belle au Naturel envoie gratuitement le produit à 20 personnes sélectionnées.",
+   "conditions": "Compte gratuit ; sélection sur candidature ; avis demandé.",
+   "lien": "https://www.belleaunaturel.fr/club-des-testeuses/101-20-cremes-lissantes-bio-de-belle-oemine-a-tester",
+   "source": "https://www.belleaunaturel.fr/le-club-des-testeuses",
+   "avis": "Ouvert à tout le monde, pas que aux filles : candidate, ça prend 1 minute.",
+   "emoji": "✨",
+   "fiabilite": "Page officielle Belle au Naturel vérifié le 30/11",
+   "prix": "39,90 €"
   },
   {
    "id": "kerargan-noel",
@@ -13461,187 +14740,42 @@
    "fiabilite": "Formulaire officiel Coslys (relevé via Testons Ensemble, page de la marque non chargée de mon côté)"
   },
   {
-   "id": "dove-cremes-mains-tryandreview",
+   "id": "testerdesproduits-bougie-woodwick",
    "acces": "selection",
    "livre": true,
-   "rayon": "beaute",
+   "rayon": "maison",
    "type": "test",
-   "titre": "Test : crèmes pour les mains Dove (Try and Review, 10 places)",
+   "titre": "Bougie WoodWick qui crépite à tester (Tester des Produits)",
    "rarete": "com",
    "gratuit": false,
-   "cout": "0 € si tu es choisi",
+   "cout": "0 € si tu es sélectionné",
    "coutNum": 0,
    "sansCarte": true,
-   "qty": "10 produits au total",
+   "qty": "Sélection parmi 18 produits",
    "contenu": [
-    "1 crème mains Dove (Essential Care, avocat-calendula ou coco-amande)"
+    "Bougie WoodWick à mèche en bois qui crépite"
    ],
    "pieges": [
-    "Seulement 10 places",
-    "Avis à laisser après le test"
+    "Sélection au hasard, pas garantie",
+    "Questionnaire de 5 min à remplir après 5-7 jours"
    ],
    "etapes": [
-    "Crée un compte gratuit sur Try and Review",
-    "Clique sur Je postule pour le test Dove",
-    "Attends la sélection"
+    "Crée un compte gratuit sur testerdesproduits.fr",
+    "Ouvre la fiche de la bougie",
+    "Clique sur « S'inscrire pour participer »",
+    "Attends l'e-mail de sélection (envoi en 1 à 2 semaines)"
    ],
-   "fin": "2027-01-03T23:59:00+01:00",
-   "finTxt": "Candidatures jusqu'au 3 janv. 2027",
+   "fin": "2027-03-01T23:59:00+01:00",
+   "finTxt": "Sélection le 1er mars 2027",
    "nouveau": true,
-   "desc": "Try and Review cherche 10 testeurs pour les crèmes mains Dove, envoyées chez toi si tu es choisi.",
-   "conditions": "Compte gratuit, sélection non garantie.",
-   "lien": "https://bonsplansmania.fr/go/test-dove-cremes-mains-try-and-review-2026",
-   "source": "https://bonsplansmania.fr/article/test-dove-cremes-mains-try-and-review-2026",
-   "avis": "Petit produit, mais ça prend 2 minutes à postuler.",
-   "emoji": "🧴",
-   "fiabilite": "Article BonsPlansMania du 28/11 (lien de redirection vers Try and Review)",
+   "desc": "Tester des Produits envoie gratuitement une bougie WoodWick à des membres sélectionnés, qui la gardent.",
+   "conditions": "Compte gratuit ; sélection ; court questionnaire après test.",
+   "lien": "https://www.testerdesproduits.fr/details-produit/585/bougie-woodwick-qui-crepite",
+   "source": "https://www.testerdesproduits.fr/produits-a-tester",
+   "avis": "Tu as jusqu'à mars : inscris-toi maintenant et oublie, tu seras prévenu par mail.",
+   "emoji": "🕯️",
+   "fiabilite": "Fiche officielle Tester des Produits vérifié le 30/11",
    "prix": ""
-  },
-  {
-   "id": "eno-enoliss-test",
-   "acces": "selection",
-   "rayon": "beaute",
-   "type": "test",
-   "titre": "Peeling quotidien ENOLISS 20 AHA d'ENO à tester (25 places)",
-   "rarete": "com",
-   "gratuit": false,
-   "cout": "0 €",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "1 peeling (25 testeurs)",
-   "contenu": [
-    "1 peeling quotidien ENOLISS 20 AHA de la marque française ENO"
-   ],
-   "pieges": [
-    "Seulement 25 places : pas sûr d'être pris",
-    "Il faut donner ton avis après le test",
-    "Compte à créer sur Mes Échantillons Gratuits"
-   ],
-   "etapes": [
-    "Crée un compte gratuit sur Mes Échantillons Gratuits",
-    "Ouvre la campagne ENOLISS 20 AHA",
-    "Clique sur Postuler avant le 29 novembre",
-    "Si tu es pris, teste et laisse ton avis"
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Candidatures jusqu'au 29 nov.",
-   "nouveau": false,
-   "desc": "Candidature pour recevoir un peeling ENO gratuit en échange de ton avis.",
-   "conditions": "Sur sélection, 25 testeurs.",
-   "lien": "https://www.mesechantillonsgratuits.fr/tests-de-produits/test-de-soins-corporels/25-peelings-quotidiens-enoliss-20-aha-deno-a-tester-gratuitement/",
-   "source": "https://www.mesechantillonsgratuits.fr/",
-   "avis": "Peu de places mais ça prend 2 minutes. Le peeling aux acides n'est pas pour les peaux très sensibles.",
-   "emoji": "✨",
-   "fiabilite": "Mes Échantillons Gratuits (plateforme de test), vérifié le 24/11",
-   "livre": true
-  },
-  {
-   "id": "consobaby-maxicosi-biberons",
-   "acces": "selection",
-   "rayon": "bebe",
-   "type": "test",
-   "titre": "3 biberons en verre Maxi-Cosi (50 €) à tester",
-   "rarete": "com",
-   "gratuit": false,
-   "cout": "0 €",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "40 places",
-   "contenu": [
-    "1 biberon 160 ml + 2 biberons 330 ml en verre (49,99 €)"
-   ],
-   "pieges": [
-    "Il faut 3 avis publiés sur ConsoBaby&Kid depuis moins de 90 jours",
-    "Sélection pas garantie"
-   ],
-   "etapes": [
-    "Crée ou complète ton profil ConsoBaby&Kid",
-    "Publie 3 avis sincères",
-    "Candidate avant le 29 nov. 23 h 59 (résultats le 30 à midi)"
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "desc": "Test bébé gratuit sur ConsoBaby&Kid.",
-   "conditions": "Profil à jour + 3 avis de moins de 90 jours.",
-   "lien": "https://bonsplansmania.fr/go/test-maxi-cosi-biberons-precious-feeding-consobaby-novembre-2026",
-   "source": "https://bonsplansmania.fr/article/test-maxi-cosi-biberons-precious-feeding-consobaby-novembre-2026",
-   "avis": "Pour un proche avec bébé.",
-   "emoji": "🍼",
-   "fiabilite": "BonsPlansMania (article lu le 23/11) ; page officielle non ouverte (accès bloqué), lien = destination du lien de candidature",
-   "nouveau": false,
-   "livre": true
-  },
-  {
-   "id": "consobaby-biolane-pate",
-   "acces": "selection",
-   "rayon": "bebe",
-   "type": "test",
-   "titre": "Pâte à l'eau Biolane Expert à tester",
-   "rarete": "com",
-   "gratuit": false,
-   "cout": "0 €",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "50 places",
-   "contenu": [
-    "Pâte à l'eau Biolane Expert (6,90 €)"
-   ],
-   "pieges": [
-    "Il faut 3 avis publiés sur ConsoBaby&Kid depuis moins de 90 jours",
-    "Sélection pas garantie"
-   ],
-   "etapes": [
-    "Crée ou complète ton profil ConsoBaby&Kid",
-    "Publie 3 avis sincères",
-    "Candidate avant le 29 nov. 23 h 59 (résultats le 30 à midi)"
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "desc": "Test bébé gratuit sur ConsoBaby&Kid.",
-   "conditions": "Profil à jour + 3 avis de moins de 90 jours.",
-   "lien": "https://bonsplansmania.fr/go/test-biolane-expert-pate-eau-consobaby-novembre-2026",
-   "source": "https://bonsplansmania.fr/article/test-biolane-expert-pate-eau-consobaby-novembre-2026",
-   "avis": "Petit produit, pour un proche avec bébé.",
-   "emoji": "👶",
-   "fiabilite": "BonsPlansMania (article lu le 23/11) ; page officielle non ouverte (accès bloqué), lien = destination du lien de candidature",
-   "nouveau": false,
-   "livre": true
-  },
-  {
-   "id": "consobaby-babybio-maman",
-   "acces": "selection",
-   "rayon": "bebe",
-   "type": "test",
-   "titre": "Huile Babybio Maman Babynat à tester (grossesse)",
-   "rarete": "com",
-   "gratuit": false,
-   "cout": "0 €",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "50 places",
-   "contenu": [
-    "Huile Maman Babynat Maternité 25 cl"
-   ],
-   "pieges": [
-    "Il faut 3 avis publiés sur ConsoBaby&Kid depuis moins de 90 jours",
-    "Sélection pas garantie"
-   ],
-   "etapes": [
-    "Crée ou complète ton profil ConsoBaby&Kid",
-    "Publie 3 avis sincères",
-    "Candidate avant le 29 nov. 23 h 59 (résultats le 30 à midi)"
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "desc": "Test bébé gratuit sur ConsoBaby&Kid.",
-   "conditions": "Profil à jour + 3 avis de moins de 90 jours.",
-   "lien": "https://bonsplansmania.fr/go/test-babybio-huile-maman-babynat-consobaby-novembre-2026",
-   "source": "https://bonsplansmania.fr/article/test-babybio-huile-maman-babynat-consobaby-novembre-2026",
-   "avis": "Pour une future maman de ton entourage.",
-   "emoji": "🤰",
-   "fiabilite": "BonsPlansMania (article lu le 23/11) ; page officielle non ouverte (accès bloqué), lien = destination du lien de candidature",
-   "nouveau": false,
-   "livre": true
   },
   {
    "id": "boiron-stoplants-kids",
@@ -13755,6 +14889,43 @@
    "fiabilite": "Lien officiel trnd relevé sur testons-ensemble le 25/11 ; date de fin vue sur moins-depenser ; page trnd non consultable",
    "prix": null,
    "nouveau": false
+  },
+  {
+   "id": "dove-cremes-mains-tryandreview",
+   "acces": "selection",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Test : crèmes pour les mains Dove (Try and Review, 10 places)",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € si tu es choisi",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "10 produits au total",
+   "contenu": [
+    "1 crème mains Dove (Essential Care, avocat-calendula ou coco-amande)"
+   ],
+   "pieges": [
+    "Seulement 10 places",
+    "Avis à laisser après le test"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Try and Review",
+    "Clique sur Je postule pour le test Dove",
+    "Attends la sélection"
+   ],
+   "fin": "2027-01-03T23:59:00+01:00",
+   "finTxt": "Candidatures jusqu'au 3 janv. 2027",
+   "nouveau": false,
+   "desc": "Try and Review cherche 10 testeurs pour les crèmes mains Dove, envoyées chez toi si tu es choisi.",
+   "conditions": "Compte gratuit, sélection non garantie.",
+   "lien": "https://bonsplansmania.fr/go/test-dove-cremes-mains-try-and-review-2026",
+   "source": "https://bonsplansmania.fr/article/test-dove-cremes-mains-try-and-review-2026",
+   "avis": "Petit produit, mais ça prend 2 minutes à postuler.",
+   "emoji": "🧴",
+   "fiabilite": "Article BonsPlansMania du 28/11 (lien de redirection vers Try and Review)",
+   "prix": ""
   },
   {
    "nouveau": false,
@@ -14398,114 +15569,6 @@
    "coutNum": 0,
    "sansCarte": true,
    "source": "https://bonsplansmania.fr/article/test-produit-lego-botanicals-rocking-plants-14-testeurs-2026",
-   "livre": true
-  },
-  {
-   "id": "entremont-sweats",
-   "acces": "tirage",
-   "rayon": "vetements",
-   "type": "cadeau",
-   "titre": "Entremont : 200 sweats « #JPEUXPASJAIRACLETTE » à gagner",
-   "rarete": "rar",
-   "gratuit": false,
-   "cout": "0 € (tirage au sort)",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "200 sweats",
-   "contenu": [
-    "1 sweat collector (66,40 €)"
-   ],
-   "pieges": [
-    "Fin le 29 novembre"
-   ],
-   "etapes": [
-    "Ouvre la page du jeu Entremont",
-    "Remplis le formulaire en ligne"
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "desc": "200 sweats raclette à gagner, sans achat.",
-   "conditions": "Gratuit et sans obligation d'achat.",
-   "lien": "https://jeujepeuxpasjairaclette.entremont.com/",
-   "source": "https://www.mesechantillonsgratuits.fr/jeux-concours/bijoux-accessoires/jeu-concours-entremont-200-sweats-collector-offerts/",
-   "avis": "200 gagnants : bonnes chances pour un sweat à 66 €.",
-   "emoji": "🧀",
-   "fiabilite": "Jeu officiel Entremont",
-   "nouveau": false,
-   "livre": true
-  },
-  {
-   "id": "proplan-chien",
-   "acces": "tirage",
-   "rayon": "animaux",
-   "titre": "Croquettes Pro Plan Protein&Energy",
-   "rarete": "rar",
-   "gratuit": false,
-   "cout": "0 €",
-   "qty": "1 sac (150 gagnants)",
-   "contenu": [
-    "Croquettes Pro Plan Protein&Energy pour chien adulte actif"
-   ],
-   "pieges": [
-    "Tirage au sort",
-    "Il faut un chien (nom et date de naissance demandés)",
-    "Pense à décocher le consentement pub"
-   ],
-   "etapes": [
-    "Ouvre l'article puis le lien Wamiz",
-    "Remplis le formulaire (France métropolitaine)",
-    "Décoche le consentement pub si tu n'en veux pas"
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "nouveau": false,
-   "desc": "150 sacs de croquettes pour chien adulte actif, tirés au sort parmi les inscrits.",
-   "conditions": "",
-   "lien": "https://wamiz.com/actu/204472/pro-plan-r-proteinandenergy-parfait-pour-votre-chien-actif",
-   "avis": "Seulement si tu as un chien (on te demande son nom et sa date de naissance).",
-   "emoji": "🐕",
-   "fiabilite": "Wamiz",
-   "type": "test",
-   "coutNum": 0,
-   "sansCarte": true,
-   "source": "https://bonsplansmania.fr/article/test-pro-plan-protein-energy-wamiz-novembre-2026",
-   "livre": true
-  },
-  {
-   "id": "terraillon",
-   "acces": "tirage",
-   "rayon": "colis",
-   "titre": "Bouillotte électrique Terraillon",
-   "rarete": "rar",
-   "gratuit": false,
-   "cout": "0 €",
-   "qty": "1 bouillotte (8 testeurs)",
-   "contenu": [
-    "Bouillotte électrique rechargeable Terraillon"
-   ],
-   "pieges": [
-    "Tirage au sort le 30 nov. : seulement 8 places",
-    "Profil à compléter",
-    "Retour d'expérience demandé"
-   ],
-   "etapes": [
-    "Ouvre la fiche Tester Des Produits",
-    "Connecte-toi ou crée ton compte",
-    "Clique « Participer » avant le tirage du 30 nov."
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Tirage le 30 nov. (inscris-toi avant)",
-   "nouveau": false,
-   "desc": "8 bouillottes électriques rechargeables Terraillon tirées au sort parmi les inscrits, à tester chez soi.",
-   "conditions": "",
-   "lien": "https://www.testerdesproduits.fr/details-produit/570/bouillotte-electrique",
-   "avis": "Objet utile pour l'hiver, livré gratuitement, mais très peu de places (tirage).",
-   "emoji": "🔥",
-   "fiabilite": "Tester Des Produits",
-   "type": "test",
-   "coutNum": 0,
-   "sansCarte": true,
-   "source": "https://bonsplansmania.fr/article/test-produit-terraillon-bouillotte-electrique-8-testeurs-novembre-2026",
    "livre": true
   },
   {
@@ -15459,146 +16522,422 @@
    "livre": true
   },
   {
-   "id": "m6-billie-livres",
+   "id": "fct-123cosme-pochette-velours",
    "acces": "tirage",
-   "rayon": "culture",
-   "type": "cadeau",
-   "titre": "M6+ : 10 livres du film Disney « Billie »",
-   "rarete": "com",
-   "gratuit": false,
-   "cout": "0 €",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "10 livres (5,90 €)",
-   "contenu": [
-    "Livre « Billie, à la croisée des mondes »"
-   ],
-   "pieges": [
-    "Petit lot"
-   ],
-   "etapes": [
-    "Remplis le formulaire M6+",
-    "Valide ta participation"
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "desc": "Livre du film Disney à gagner.",
-   "conditions": "Majeur, France métropolitaine, sans achat.",
-   "lien": "https://bonsplansmania.fr/go/concours-m6-billie-livre-film-novembre-2026",
-   "source": "https://bonsplansmania.fr/article/concours-m6-billie-livre-film-novembre-2026",
-   "avis": "Rapide, petit lot.",
-   "emoji": "📘",
-   "fiabilite": "BonsPlansMania (article lu le 23/11) ; page officielle non ouverte (accès bloqué), lien = destination du lien de candidature",
-   "nouveau": false,
-   "livre": false
-  },
-  {
-   "id": "familiscope-coup-de-froid",
-   "acces": "tirage",
-   "rayon": "culture",
-   "type": "cadeau",
-   "titre": "Familiscope : 5 romans « Coup de froid pour cœur chaud »",
-   "rarete": "com",
-   "gratuit": false,
-   "cout": "0 €",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "5 romans (12,90 €)",
-   "contenu": [
-    "Roman de Nathalie Somers (Milan)"
-   ],
-   "pieges": [
-    "Roman ado (dès 11 ans)"
-   ],
-   "etapes": [
-    "Ouvre le module de jeu",
-    "Clique sur « Participer ! »"
-   ],
-   "fin": "2026-11-29T23:59:00+01:00",
-   "finTxt": "Jusqu'au 29 nov.",
-   "desc": "Roman à gagner.",
-   "conditions": "Selon règlement Familiscope.",
-   "lien": "https://bonsplansmania.fr/go/concours-familiscope-coup-froid-coeur-chaud-romance-2026",
-   "source": "https://bonsplansmania.fr/article/concours-familiscope-coup-froid-coeur-chaud-romance-2026",
-   "avis": "Idée cadeau pour un ado.",
-   "emoji": "📖",
-   "fiabilite": "BonsPlansMania (article lu le 23/11) ; page officielle non ouverte (accès bloqué), lien = destination du lien de candidature",
-   "nouveau": false,
-   "livre": false
-  },
-  {
-   "id": "catit-friandises",
-   "acces": "tirage",
-   "rayon": "animaux",
-   "type": "cadeau",
-   "titre": "Catit : 3 lots de friandises pour chat (39,80 €)",
-   "rarete": "com",
-   "gratuit": false,
-   "cout": "0 € (tirage au sort)",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "3 lots",
-   "contenu": [
-    "1 multipack Creamy Bisque + 1 multipack Creamy Broth"
-   ],
-   "pieges": [
-    "Inscription à la newsletter incluse",
-    "Seulement 3 lots"
-   ],
-   "etapes": [
-    "Ouvre le magazine My Cat de novembre",
-    "Remplis le formulaire du concours"
-   ],
-   "fin": "2026-11-30T11:00:00+01:00",
-   "finTxt": "Jusqu'au 30 nov.",
-   "desc": "Pour ton chat, si tu en as un.",
-   "conditions": "Majeur, France, 1 participation.",
-   "lien": "https://www.catit.com/fr-fr/magazine-catit/my-cat-exclusive-novembre-2026/",
-   "source": "https://bonsplansmania.fr/article/concours-catit-creamy-bisque-broth-novembre-2026",
-   "avis": "Très peu de lots, seulement si tu as un chat.",
-   "emoji": "🐾",
-   "fiabilite": "Jeu officiel Catit",
-   "nouveau": false,
-   "livre": true
-  },
-  {
-   "nouveau": false,
-   "gratuit": false,
-   "prix": "",
-   "sansCarte": true,
    "livre": true,
-   "conditions": "Tirage au sort le lundi 30 novembre.",
-   "id": "nivea-men-calendrier-oneclinic",
-   "acces": "tirage",
-   "rayon": "homme",
-   "type": "cadeau",
-   "titre": "Calendrier de l'Avent NIVEA MEN (24 soins homme) à gagner",
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Mini pochette en velours côtelé 123 Cosmé à gagner",
    "rarete": "com",
-   "cout": "0 €",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
    "coutNum": 0,
-   "qty": "1 seul gagnant",
+   "sansCarte": true,
+   "qty": "12 exemplaires",
    "contenu": [
-    "1 calendrier de l'Avent NIVEA MEN : 24 surprises soins pour homme"
+    "Mini pochette en velours côtelé 123 Cosmé (123 Cosmé)"
    ],
    "pieges": [
-    "1 seul gagnant",
-    "Compte Instagram obligatoire",
-    "Concours organisé par une clinique (One Clinic), pas par Nivea directement"
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
    ],
    "etapes": [
-    "Ouvre le compte Instagram @oneclinic_fr et trouve le post Movember / NIVEA MEN",
-    "Like le post",
-    "Abonne-toi à @oneclinic_fr et @pointgyn_",
-    "Identifie 2 personnes en commentaire"
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
    ],
-   "fin": "2026-11-30T12:00:00+01:00",
-   "finTxt": "Tirage le 30 nov.",
-   "desc": "Pour Movember, One Clinic et NIVEA MEN font gagner un calendrier de l'Avent de soins homme sur Instagram.",
-   "lien": "https://www.instagram.com/oneclinic_fr/",
-   "source": "https://www.mesechantillonsgratuits.fr/jeux-concours/produits-beaute/un-calendrier-de-lavent-nivea-men-a-gagner/",
-   "avis": "Peu de participants sur ce genre de petit compte : tes chances sont meilleures que sur les gros concours.",
-   "emoji": "🧔",
-   "fiabilite": "Instagram One Clinic (relevé via Mes Échantillons Gratuits)"
+   "fin": "2026-12-02T23:59:00+01:00",
+   "finTxt": "Tirage le 2 déc. 2026",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 12 personnes qui reçoivent gratuitement ce produit 123 Cosmé chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "👝",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "fct-123cosme-tapis-pinceaux",
+   "acces": "tirage",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Tapis de nettoyage pour pinceaux 123 Cosmé à gagner",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "10 exemplaires",
+   "contenu": [
+    "Tapis de nettoyage pour pinceaux 123 Cosmé (123 Cosmé)"
+   ],
+   "pieges": [
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
+   ],
+   "fin": "2026-12-09T23:59:00+01:00",
+   "finTxt": "Tirage le 9 déc. 2026",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 10 personnes qui reçoivent gratuitement ce produit 123 Cosmé chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "🖌️",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "fct-modelones-6-vernis",
+   "acces": "tirage",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Lot de 6 vernis à séchage rapide Modelones à gagner",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "10 exemplaires",
+   "contenu": [
+    "Lot de 6 vernis (Modelones)"
+   ],
+   "pieges": [
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
+   ],
+   "fin": "2026-12-16T23:59:00+01:00",
+   "finTxt": "Tirage le 16 déc. 2026",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 10 personnes qui reçoivent gratuitement ce produit Modelones chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "💅",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "fct-syoss-ultra-laque",
+   "acces": "tirage",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Laque Syoss Ultra 3 en 1 à gagner",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "12 exemplaires",
+   "contenu": [
+    "Laque Syoss Ultra 3 en 1 (Syoss)"
+   ],
+   "pieges": [
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
+   ],
+   "fin": "2026-12-23T23:59:00+01:00",
+   "finTxt": "Tirage le 23 déc. 2026",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 12 personnes qui reçoivent gratuitement ce produit Syoss chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "💇",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "fct-123cosme-gloss-miel",
+   "acces": "tirage",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Gloss au miel 123 Cosmé à gagner",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "10 exemplaires",
+   "contenu": [
+    "Gloss au miel 123 Cosmé (123 Cosmé)"
+   ],
+   "pieges": [
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
+   ],
+   "fin": "2026-12-30T23:59:00+01:00",
+   "finTxt": "Tirage le 30 déc. 2026",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 10 personnes qui reçoivent gratuitement ce produit 123 Cosmé chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "💋",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "fct-nivea-patchs-purifiants",
+   "acces": "tirage",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Patchs ultra purifiants Nivea à gagner",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "14 exemplaires",
+   "contenu": [
+    "Patchs ultra purifiants Nivea (Nivea)"
+   ],
+   "pieges": [
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
+   ],
+   "fin": "2027-01-13T23:59:00+01:00",
+   "finTxt": "Tirage le 13 janv. 2027",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 14 personnes qui reçoivent gratuitement ce produit Nivea chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "🩹",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "fct-essence-hydra-kiss",
+   "acces": "tirage",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Huile à lèvres Essence Hydra Kiss à gagner",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "10 exemplaires",
+   "contenu": [
+    "Huile (Essence)"
+   ],
+   "pieges": [
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
+   ],
+   "fin": "2027-01-20T23:59:00+01:00",
+   "finTxt": "Tirage le 20 janv. 2027",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 10 personnes qui reçoivent gratuitement ce produit Essence chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "💄",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "fct-petit-marseillais-soin-levres",
+   "acces": "tirage",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Soin lèvres 3 en 1 Le Petit Marseillais à gagner",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "15 exemplaires",
+   "contenu": [
+    "Soin lèvres 3 en 1 Le Petit Marseillais (Le Petit Marseillais)"
+   ],
+   "pieges": [
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
+   ],
+   "fin": "2027-01-27T23:59:00+01:00",
+   "finTxt": "Tirage le 27 janv. 2027",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 15 personnes qui reçoivent gratuitement ce produit Le Petit Marseillais chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "🫦",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "fct-dove-trousse-voyage",
+   "acces": "tirage",
+   "livre": true,
+   "rayon": "hygiene",
+   "type": "test",
+   "titre": "Trousse de toilette de voyage Dove à gagner",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "10 exemplaires",
+   "contenu": [
+    "Trousse de toilette de voyage Dove (Dove)"
+   ],
+   "pieges": [
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
+   ],
+   "fin": "2027-02-24T23:59:00+01:00",
+   "finTxt": "Tirage le 24 févr. 2027",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 10 personnes qui reçoivent gratuitement ce produit Dove chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "🧳",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "fct-nuxe-prodigieuse-boost",
+   "acces": "tirage",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Gel-crème Nuxe Prodigieuse Boost à gagner",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "6 exemplaires",
+   "contenu": [
+    "Gel-crème Nuxe Prodigieuse Boost (Nuxe)"
+   ],
+   "pieges": [
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
+   ],
+   "fin": "2027-03-10T23:59:00+01:00",
+   "finTxt": "Tirage le 10 mars 2027",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 6 personnes qui reçoivent gratuitement ce produit Nuxe chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "🌸",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
+  },
+  {
+   "id": "fct-nyx-buttermelt-highlighter",
+   "acces": "tirage",
+   "livre": true,
+   "rayon": "beaute",
+   "type": "test",
+   "titre": "Highlighter NYX Buttermelt à gagner",
+   "rarete": "com",
+   "gratuit": false,
+   "cout": "0 € (si tu es tiré au sort)",
+   "coutNum": 0,
+   "sansCarte": true,
+   "qty": "8 exemplaires",
+   "contenu": [
+    "Highlighter NYX Buttermelt (NYX)"
+   ],
+   "pieges": [
+    "Tirage au sort : peu d'exemplaires",
+    "Il faut être membre du site pour participer"
+   ],
+   "etapes": [
+    "Crée un compte gratuit sur Free Cosmetic Testing",
+    "Ouvre la page « Produits à tester »",
+    "Clique sur « Je veux tester ce produit ! » sous le produit",
+    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
+   ],
+   "fin": "2027-03-17T23:59:00+01:00",
+   "finTxt": "Tirage le 17 mars 2027",
+   "nouveau": true,
+   "desc": "Free Cosmetic Testing tire au sort 8 personnes qui reçoivent gratuitement ce produit NYX chez elles, en échange d'un avis.",
+   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
+   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
+   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
+   "emoji": "🌟",
+   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
+   "prix": ""
   },
   {
    "nouveau": false,
