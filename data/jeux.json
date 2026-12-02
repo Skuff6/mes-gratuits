@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T13:45:00+01:00",
+ "maj": "2026-12-02T13:45:00+01:00",
  "offres": [
   {
    "cat": "code",
@@ -193,73 +193,6 @@
     "Officiel"
    ],
    "source": ""
-  },
-  {
-   "id": "deadgodland",
-   "cat": "jeu",
-   "titre": "Dead God Land – Light Survival (Android)",
-   "plateforme": "android",
-   "via": "",
-   "rarete": "rar",
-   "acces": "direct",
-   "gratuit": true,
-   "prix": "7,99 €",
-   "fin": "2026-12-01T23:59:00+01:00",
-   "finTxt": "Jusqu'au 1er déc.",
-   "nouveau": false,
-   "desc": "Jeu Android normalement payant (7,99 €), gratuit à garder sur le Play Store pour un temps limité.",
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "etapes": [
-    "Page Play Store",
-    "« Installer » (affiché 0 €)"
-   ],
-   "fiabilite": "Officiel",
-   "lien": "https://play.google.com/store/apps/details?id=com.devvisiongames.dglandlight.survival",
-   "source": "https://www.techbook.de/mobile-lifestyle/apps/donnappstag-gratis-apps-android-kw47-2026",
-   "avis": "Prends-le sur ton téléphone : il reste dans ta bibliothèque Play Store même après.",
-   "emoji": "",
-   "genre": "Survie",
-   "tags": [
-    "Mobile",
-    "À garder"
-   ]
-  },
-  {
-   "cat": "pack",
-   "via": "",
-   "rarete": "rar",
-   "acces": "direct",
-   "gratuit": true,
-   "prix": "—",
-   "fin": "2026-12-02T03:00:00+01:00",
-   "finTxt": "Jusqu'au 2 déc. 3h (PC)",
-   "nouveau": false,
-   "desc": "Check-in Event (3) : connecte-toi au lobby PUBG plusieurs jours pour la veste Snowstorm, les lunettes Snowstorm et 2 500 BP.",
-   "conditions": "",
-   "pieges": [
-    "Ne pas confondre avec les check-in IVE / G-Coin"
-   ],
-   "etapes": [
-    "Lance PUBG",
-    "Onglet Événements → « Check-in Event (3) »",
-    "Connecte-toi chaque jour jusqu'au 2 déc."
-   ],
-   "fiabilite": "Officiel + vérifié (theclick.gg)",
-   "lien": "https://pubg.com/en/events/notice/11328?category=event&period=PROGRESS",
-   "avis": "Plus que 2 jours : connecte-toi aujourd'hui et demain.",
-   "emoji": "",
-   "genre": "Battle royale",
-   "tags": [
-    "FPS",
-    "Multijoueur"
-   ],
-   "source": "https://www.theclick.gg/?p=111617",
-   "id": "pubgcheckin3",
-   "titre": "PUBG – veste + lunettes Snowstorm + 2 500 BP (connexion)",
-   "plateforme": "steam"
   },
   {
    "id": "breadfred",
@@ -812,7 +745,7 @@
   {
    "id": "pt-keys",
    "cat": "beta",
-   "titre": "Clés playtest : Scallywags, Chop Shop, Fathom Reach",
+   "titre": "Clés playtest : Scallywags, Chop Shop",
    "plateforme": "steam",
    "via": "",
    "rarete": "rar",
@@ -964,102 +897,101 @@
    "source": ""
   },
   {
-   "id": "babi",
+   "id": "avalarpremium",
+   "acces": "direct",
    "cat": "jeu",
-   "titre": "Ba Bị",
-   "plateforme": "itch",
-   "via": "",
-   "genre": "Horreur / aventure indé",
+   "titre": "Avalar: Shadow War Premium (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Action RPG",
    "tags": [
     "Solo",
-    "À garder"
-   ],
-   "acces": "direct",
-   "rarete": "com",
-   "gratuit": true,
-   "prix": "4,99 $",
-   "fin": "2026-12-04T23:59:00+01:00",
-   "finTxt": "Jusqu'au 4 déc. environ",
-   "nouveau": true,
-   "desc": "Petit jeu indé vietnamien inspiré du croque-mitaine « Ông Ba Bị », à 100 % de réduction sur itch.io.",
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 $"
-   ],
-   "etapes": [
-    "Ouvre la page itch.io",
-    "« Download Now » à 0 $",
-    "« No thanks, just take me to the downloads »"
-   ],
-   "fiabilite": "Site connu (NerdZap)",
-   "lien": "https://babi-electric.itch.io/ba-bi",
-   "source": "https://nerdzap.com/free-games/",
-   "avis": "Petit bonus à garder, ça ne coûte rien.",
-   "emoji": ""
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "com",
-   "acces": "direct",
-   "gratuit": true,
-   "prix": "0,79 €",
-   "fin": "2026-12-01T23:59:00+01:00",
-   "finTxt": "Jusqu'au 1er déc. environ",
-   "nouveau": false,
-   "desc": "Gère des héros (VIP).",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [
-    "Ouvre la fiche Play Store",
-    "Installer (prix 0 €)"
-   ],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://play.google.com/store/apps/details?id=com.bigshotgames.hero_managervip",
-   "avis": "Vérifie que le prix affiché est bien 0 € avant d'installer.",
-   "emoji": "",
-   "genre": "Gestion / RPG",
-   "tags": [
     "Mobile"
    ],
-   "source": "https://www.techbook.de/mobile-lifestyle/apps/donnappstag-gratis-apps-android-kw48-2026",
-   "id": "heromanagervip",
-   "titre": "Extreme Job Hero's Manager VIP (Android)",
-   "plateforme": "android"
-  },
-  {
-   "id": "contractor2",
-   "cat": "jeu",
-   "titre": "Contractor: The Clean Up Part 2",
-   "plateforme": "epic",
-   "via": "",
    "rarete": "com",
-   "acces": "direct",
    "gratuit": true,
-   "prix": "4,99 $",
-   "fin": "2026-12-02T11:00:00+01:00",
-   "finTxt": "Jusqu'au 2 déc. 11h",
-   "nouveau": false,
-   "desc": "Petit jeu de simulation offert sur l'Epic Games Store : tu pilotes une chargeuse pour déblayer des chantiers. À garder.",
+   "prix": "0,99 €",
+   "fin": "2026-12-08T23:59:00+01:00",
+   "finTxt": "Jusqu'au 8 déc. (environ)",
+   "nouveau": true,
+   "desc": "Version Premium d'un jeu d'action en ombres, gratuite à garder temporairement sur le Play Store.",
    "conditions": "",
    "pieges": [
-    "Signalé « VPN requis » sur mydealz : peut-être pas visible en France",
-    "Vérifie que le prix affiché est 0 €"
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
    ],
    "etapes": [
-    "Page Epic du jeu",
-    "« Obtenir » (prix 0 €)"
+    "Ouvre la page Play Store",
+    "Installe (0 €)"
    ],
-   "fiabilite": "Confirmé (GamerPower, Pepper.pl)",
-   "lien": "https://store.epicgames.com/p/contractor-the-clean-up-part-ii-1b1b57",
-   "avis": "Pas un FPS, mais gratuit et rapide : ajoute-le si la page te le propose à 0 €.",
-   "emoji": "",
-   "genre": "Simulation de chantier",
+   "fiabilite": "Play Store officiel",
+   "lien": "https://play.google.com/store/apps/details?id=com.avalar.athree.epl.gp",
+   "source": "https://www.appsapk.com/paid-games-free-today-maya-dec-1-2026/",
+   "avis": "Bonus mobile sans risque."
+  },
+  {
+   "id": "stickmanmaster",
+   "acces": "direct",
+   "cat": "jeu",
+   "titre": "Stickman Master Premium (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Action",
    "tags": [
     "Solo",
-    "À garder"
+    "Mobile"
    ],
-   "source": "https://nerdzap.com/free-games/"
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "1,99 €",
+   "fin": "2026-12-15T23:59:00+01:00",
+   "finTxt": "Jusqu'au 15 déc. (environ)",
+   "nouveau": true,
+   "desc": "Version Premium (sans pub) d'un jeu d'action stickman, normalement payante, gratuite à garder sur le Play Store.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Installe (0 €)"
+   ],
+   "fiabilite": "Play Store officiel",
+   "lien": "https://play.google.com/store/apps/details?id=com.unimob.stickman.master.shadow.premium",
+   "source": "https://www.appsapk.com/paid-games-free-today-maya-dec-1-2026/",
+   "avis": "Petit jeu mobile sympa, à prendre puisqu'il reste dans ta bibliothèque."
+  },
+  {
+   "id": "steamf2p-dec1",
+   "acces": "direct",
+   "cat": "jeu",
+   "titre": "Nouveaux gratuits Steam : NAQOO: BOLTFIRE, Smashboom, Elementys, Crownfront",
+   "plateforme": "steam",
+   "via": "",
+   "genre": "Arena shooter / Action multi",
+   "tags": [
+    "Multijoueur",
+    "Gratuit",
+    "FPS"
+   ],
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "0 €",
+   "fin": null,
+   "finTxt": "Gratuit en permanence",
+   "nouveau": true,
+   "desc": "4 jeux sortis gratuits sur Steam début décembre : NAQOO: BOLTFIRE (arène laser 2-4 joueurs en local, décor destructible), Smashboom (action 3D en ligne basée sur feintes et renvois de projectiles), Elementys (RPG pixel en ligne), Crownfront (stratégie au tour par tour solo).",
+   "conditions": "Elementys demande un compte Elementys en plus.",
+   "pieges": [
+    "Free-to-play : boutiques en jeu possibles"
+   ],
+   "etapes": [
+    "Ouvre la page Steam",
+    "Clique sur Jouer / Ajouter à la bibliothèque"
+   ],
+   "fiabilite": "Officiel (Steam)",
+   "lien": "https://store.steampowered.com/app/5238090/",
+   "source": "https://www.ubergizmo.com/2026/12/steam-december-free-pc-games/",
+   "avis": "Smashboom et BOLTFIRE sont les plus intéressants pour un fan de multi ; les autres liens : app 4859520 (Smashboom), 5300300 (Elementys), 4914650 (Crownfront)."
   },
   {
    "via": "",
@@ -1187,6 +1119,40 @@
     "Officiel"
    ],
    "source": ""
+  },
+  {
+   "id": "babi",
+   "cat": "jeu",
+   "titre": "Ba Bị",
+   "plateforme": "itch",
+   "via": "",
+   "genre": "Horreur / aventure indé",
+   "tags": [
+    "Solo",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "4,99 $",
+   "fin": "2026-12-04T23:59:00+01:00",
+   "finTxt": "Jusqu'au 4 déc. environ",
+   "nouveau": false,
+   "desc": "Petit jeu indé vietnamien inspiré du croque-mitaine « Ông Ba Bị », à 100 % de réduction sur itch.io.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 $"
+   ],
+   "etapes": [
+    "Ouvre la page itch.io",
+    "« Download Now » à 0 $",
+    "« No thanks, just take me to the downloads »"
+   ],
+   "fiabilite": "Site connu (NerdZap)",
+   "lien": "https://babi-electric.itch.io/ba-bi",
+   "source": "https://nerdzap.com/free-games/",
+   "avis": "Petit bonus à garder, ça ne coûte rien.",
+   "emoji": ""
   },
   {
    "id": "secrettowervip",
@@ -1333,7 +1299,7 @@
    "nouveau": false,
    "id": "itch-nov30",
    "cat": "jeu",
-   "titre": "Autres gratuits itch.io : Tim-Tim 2, Lonely in the Winter, Boots Quest DX",
+   "titre": "Autres gratuits itch.io : Lonely in the Winter (jusqu'au 6 déc.), Tim-Tim 2 (fin ce soir)",
    "plateforme": "itch",
    "genre": "Indés",
    "acces": "direct",
@@ -1349,7 +1315,7 @@
     "Fais pareil pour les deux autres (pages itch.io de soyer et discountrealms)"
    ],
    "fiabilite": "Site connu (GamerPower)",
-   "lien": "https://spoonweaver.itch.io/tim-tim-2-the-almighty-gnome",
+   "lien": "https://soyer.itch.io/lonely-in-the-winter",
    "source": "https://www.gamerpower.com/all/free-games",
    "avis": "Petits bonus pour ta bibliothèque itch, rien d'indispensable."
   },
@@ -4244,18 +4210,19 @@
    "gratuit": false,
    "prix": "≈ 10 €",
    "fin": null,
-   "finTxt": "Demain 2 déc. à 18 h · jusqu'à épuisement des clés",
+   "finTxt": "Dès aujourd'hui 2 déc. 18h, tant qu'il reste des clés",
    "nouveau": false,
-   "desc": "Le jeu de base Fallout: New Vegas en clé Steam à garder, distribué par Lenovo le mercredi 2 déc. à 18 h (heure de Paris), monde entier. Énorme scène de modding.",
-   "conditions": "Compte Lenovo Legion Gaming gratuit + compte Twitch (e-mail vérifié), suivre la chaîne demandée. Clé via un bon Gamesplanet.",
+   "desc": "Fallout: New Vegas (clé Steam à garder) distribué par Lenovo Legion à partir du 2 déc. à 18h (heure de Paris), file d'attente, premier arrivé premier servi.",
+   "conditions": "Compte Lenovo Legion Gaming Community + compte Twitch avec e-mail vérifié (suivre la chaîne). Le bon est ensuite échangé sur Gamesplanet contre la clé Steam.",
    "pieges": [
     "Clés limitées, distribuées par file d'attente : pas garanti",
     "Extensions (Dead Money, Old World Blues…) non incluses"
    ],
    "etapes": [
-    "Crée ton compte Lenovo Legion et lie Twitch avant le 2 déc.",
-    "Le 2 déc. à 18 h : ouvre la page et rejoins la file",
-    "Échange le bon sur Gamesplanet, puis active la clé sur Steam"
+    "Crée ton compte Legion avant 18h",
+    "Lie et vérifie ton compte Twitch",
+    "À 18h pile, recharge la page et rejoins la file",
+    "Échange le bon sur Gamesplanet pour la clé Steam"
    ],
    "fiabilite": "Officiel (Lenovo) + sources concordantes",
    "lien": "https://gaming.lenovo.com/fallout-new-vegas-key-drops",
@@ -4268,7 +4235,7 @@
     "Stock limité",
     "À garder"
    ],
-   "source": "https://gaminghq.eu/2026/11/27/fallout-new-vegas-for-free-steam/"
+   "source": "https://www.ggrecon.com/articles/fallout-new-vegas-free-steam-lenovo/"
   },
   {
    "id": "wrcgen",
@@ -4567,7 +4534,7 @@
   {
    "id": "primeautres",
    "cat": "jeu",
-   "titre": "Autres jeux Prime (KIBORG, Trash Goblin, Squirrel with a Gun, Caravan SandWitch, Arcadia Fallen, Warbreeds)",
+   "titre": "Autres jeux Prime (Squirrel with a Gun, Caravan SandWitch, Arcadia Fallen, Warbreeds ; KIBORG et Trash Goblin finissent ce soir)",
    "plateforme": "prime",
    "via": "Amazon Luna",
    "rarete": "rar",
@@ -5007,38 +4974,6 @@
    "source": ""
   },
   {
-   "id": "humblechoicenov",
-   "cat": "jeu",
-   "titre": "Humble Choice novembre (Mafia: The Old Country, The Outer Worlds 2…)",
-   "plateforme": "humble",
-   "via": "Humble Choice",
-   "genre": "Pack de 8 jeux",
-   "tags": [
-    "Pack"
-   ],
-   "acces": "pascher",
-   "rarete": "epi",
-   "gratuit": false,
-   "prix": "≈ 12-15 € pour 8 jeux",
-   "fin": "2026-12-01T19:00:00+01:00",
-   "finTxt": "Jusqu'au 1er déc.",
-   "desc": "Un mois d'abonnement = 8 clés Steam dont Mafia: The Old Country, The Outer Worlds 2 et Yakuza 6.",
-   "conditions": "Payant ; abonnement résiliable.",
-   "pieges": [
-    "C'est un abonnement : résilie après si tu ne veux pas décembre"
-   ],
-   "etapes": [
-    "Page Humble Choice",
-    "Prends un mois",
-    "Récupère les clés puis résilie"
-   ],
-   "fiabilite": "Fiable",
-   "lien": "https://www.humblebundle.com/membership",
-   "source": "dlcompare (novembre 2026)",
-   "avis": "Deux jeux récents à 50-70 € pour le prix d'un petit.",
-   "nouveau": false
-  },
-  {
    "cat": "jeu",
    "via": "",
    "acces": "pascher",
@@ -5135,150 +5070,6 @@
    "lien": "https://store.steampowered.com/app/1238860/",
    "source": "https://steamdb.info/app/1328670",
    "avis": "Le Battlefield préféré de beaucoup, pour moins de 2 €.",
-   "nouveau": false
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "≈2 € (8,99 zł) (au lieu de ≈40 €)",
-   "fin": "2026-12-01T17:00:00+01:00",
-   "finTxt": "Jusqu'au 1er déc. 17h",
-   "nouveau": false,
-   "desc": "BF4 complet avec tous ses DLC pour le prix d'un café.",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://store.epicgames.com/p/battlefield-4-412248",
-   "avis": "BF4 complet avec tous ses DLC pour le prix d'un café.",
-   "emoji": "",
-   "genre": "FPS multijoueur",
-   "tags": [
-    "FPS",
-    "Multijoueur"
-   ],
-   "source": "https://www.digitalcitizen.life/epic-games-store-black-friday-sale-2026-dates-deluxe-editions/",
-   "id": "bf4prem-epic",
-   "titre": "Battlefield 4 Premium Edition à -95 %",
-   "plateforme": "epic"
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "≈4,60 € (19,48 zł) (au lieu de ≈30 €)",
-   "fin": "2026-12-01T17:00:00+01:00",
-   "finTxt": "Jusqu'au 1er déc. 17h",
-   "nouveau": false,
-   "desc": "Une des meilleures campagnes FPS, multi nerveux.",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://store.epicgames.com/p/titanfall-2-6231e2",
-   "avis": "Une des meilleures campagnes FPS, multi nerveux.",
-   "emoji": "",
-   "genre": "FPS",
-   "tags": [
-    "FPS",
-    "Multijoueur"
-   ],
-   "source": "https://www.purepc.pl/",
-   "id": "titanfall2-epic",
-   "titre": "Titanfall 2 Ultimate à -85 %",
-   "plateforme": "epic"
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "≈6,60 € (27,98 zł) (au lieu de ≈33 €)",
-   "fin": "2026-12-01T17:00:00+01:00",
-   "finTxt": "Jusqu'au 1er déc. 17h",
-   "nouveau": false,
-   "desc": "Batailles Star Wars à 40 joueurs, tout le contenu inclus.",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://store.epicgames.com/p/star-wars-battlefront-2",
-   "avis": "Batailles Star Wars à 40 joueurs, tout le contenu inclus.",
-   "emoji": "",
-   "genre": "Shooter multi",
-   "tags": [
-    "FPS",
-    "Multijoueur"
-   ],
-   "source": "https://www.purepc.pl/",
-   "id": "swbf2-epic",
-   "titre": "Star Wars Battlefront II à -80 %",
-   "plateforme": "epic"
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "rar",
-   "acces": "pascher",
-   "gratuit": false,
-   "prix": "≈3,25 € (13,80 zł) (au lieu de ≈16 €)",
-   "fin": "2026-12-01T17:00:00+01:00",
-   "finTxt": "Jusqu'au 1er déc. 17h",
-   "nouveau": false,
-   "desc": "Le premier Battlefront de DICE avec tous les DLC.",
-   "conditions": "",
-   "pieges": [],
-   "etapes": [],
-   "fiabilite": "Vérifié via sources",
-   "lien": "https://store.epicgames.com/en-US/p/star-wars-battlefront",
-   "avis": "Le premier Battlefront de DICE avec tous les DLC.",
-   "emoji": "",
-   "genre": "Shooter multi",
-   "tags": [
-    "FPS",
-    "Multijoueur"
-   ],
-   "source": "https://www.purepc.pl/",
-   "id": "swbf1-epic",
-   "titre": "Star Wars Battlefront Ultimate à -80 %",
-   "plateforme": "epic"
-  },
-  {
-   "id": "ridersrepublic-90",
-   "cat": "jeu",
-   "titre": "Riders Republic à -90 %",
-   "plateforme": "ubi",
-   "via": "",
-   "genre": "Sports extrêmes",
-   "tags": [
-    "Multijoueur"
-   ],
-   "acces": "pascher",
-   "rarete": "rar",
-   "gratuit": false,
-   "prix": "3,99 € au lieu de 39,99 €",
-   "fin": "2026-12-01T23:59:00+01:00",
-   "finTxt": "Jusqu'au 1er déc.",
-   "desc": "VTT, ski, wingsuit en monde ouvert avec courses massives en ligne.",
-   "conditions": "Payant : 3,99 €",
-   "pieges": [
-    "Compte Ubisoft obligatoire"
-   ],
-   "etapes": [
-    "Page Steam",
-    "Acheter",
-    "Lier Ubisoft"
-   ],
-   "fiabilite": "Fiable",
-   "lien": "https://store.steampowered.com/app/2290180/",
-   "source": "https://news.ubisoft.com/en-us/article/DMoSyesS7zNPfGu6suvmP/ubisofts-black-friday-sale-save-25-of-assassins-creed-black-flag-resynced-preorder-rayman-legends-retold-and-more",
-   "avis": "Énorme contenu pour moins de 4 €.",
    "nouveau": false
   },
   {
@@ -5586,36 +5377,6 @@
    "tags": [
     "FPS",
     "Pas cher"
-   ]
-  },
-  {
-   "cat": "jeu",
-   "via": "",
-   "rarete": "com",
-   "acces": "pascher",
-   "gratuit": false,
-   "fin": "2026-12-01T23:59:00+01:00",
-   "nouveau": false,
-   "conditions": "",
-   "pieges": [],
-   "fiabilite": "Fiable",
-   "emoji": "",
-   "tags": [
-    "Multijoueur"
-   ],
-   "source": "https://news.ubisoft.com/en-us/article/DMoSyesS7zNPfGu6suvmP/ubisofts-black-friday-sale-save-25-of-assassins-creed-black-flag-resynced-preorder-rayman-legends-retold-and-more",
-   "id": "forhonor85",
-   "titre": "For Honor à -85 %",
-   "plateforme": "ubi",
-   "genre": "Combat multijoueur",
-   "prix": "~4,50 €",
-   "finTxt": "Jusqu'au 1er déc.",
-   "desc": "For Honor à -85 % sur l'Ubisoft Store.",
-   "lien": "https://store.ubisoft.com/fr/for-honor/5638d3a3ca1a64ac4f06e0a8.html",
-   "avis": "Moins de 5 € pour un gros jeu multi.",
-   "etapes": [
-    "Ouvre la page",
-    "Récupère-le"
    ]
   },
   {
