@@ -1,6 +1,40 @@
 {
- "maj": "2026-12-02T13:45:00+01:00",
+ "maj": "2026-12-03T13:30:00+01:00",
  "offres": [
+  {
+   "id": "overclocked-gog",
+   "cat": "jeu",
+   "titre": "Overclocked: A History of Violence",
+   "plateforme": "gog",
+   "via": "",
+   "genre": "Aventure / thriller psychologique",
+   "tags": [
+    "Solo",
+    "À garder",
+    "Limité"
+   ],
+   "acces": "direct",
+   "rarete": "epi",
+   "gratuit": true,
+   "prix": "14,99 $",
+   "fin": "2026-12-05T15:00:00+01:00",
+   "finTxt": "Jusqu'au 5 déc. 15h",
+   "nouveau": true,
+   "desc": "Thriller psychologique point & click (House of Tales, 2008) : un psychiatre militaire interroge des étudiants traumatisés après une fusillade. Offert à garder sur GOG, sans DRM.",
+   "conditions": "",
+   "pieges": [
+    "Le bouton « Get it free » est sur la bannière de la page d'accueil GOG"
+   ],
+   "etapes": [
+    "Ouvre la page GOG du jeu (ou la bannière sur gog.com)",
+    "Connecte-toi à GOG",
+    "Clique sur « Go to giveaway » / « Get it free »"
+   ],
+   "fiabilite": "Officiel (GOG)",
+   "lien": "https://www.gog.com/en/game/overclocked_a_history_of_violence",
+   "source": "https://www.gamerpower.com/overclocked-a-history-of-violence-gog-giveaway",
+   "avis": "Jeu payant offert sans DRM : prends-le avant samedi 15h, ça ne coûte rien."
+  },
   {
    "cat": "code",
    "via": "",
@@ -193,6 +227,39 @@
     "Officiel"
    ],
    "source": ""
+  },
+  {
+   "id": "starblaster",
+   "cat": "jeu",
+   "titre": "Star Blaster: Offline Premium (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Shoot'em up spatial",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "rar",
+   "gratuit": true,
+   "prix": "1 $",
+   "fin": null,
+   "finTxt": "Durée limitée (quelques jours)",
+   "nouveau": true,
+   "desc": "Shoot'em up spatial hors ligne, version premium sans pub offerte.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable (9to5Toys 2 déc.)",
+   "lien": "https://play.google.com/store/apps/details?id=com.starblaster.athree.epl.gp",
+   "source": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+   "avis": "Gratuit à garder sur ton téléphone, prends-le même si tu n'y joues pas tout de suite."
   },
   {
    "id": "breadfred",
@@ -897,134 +964,294 @@
    "source": ""
   },
   {
-   "id": "avalarpremium",
-   "acces": "direct",
+   "id": "cursedarsenal",
    "cat": "jeu",
-   "titre": "Avalar: Shadow War Premium (Android)",
+   "titre": "CURSED ARSENAL (Android)",
    "plateforme": "android",
    "via": "Google Play",
-   "genre": "Action RPG",
+   "genre": "Action / shooter",
    "tags": [
-    "Solo",
-    "Mobile"
-   ],
-   "rarete": "com",
-   "gratuit": true,
-   "prix": "0,99 €",
-   "fin": "2026-12-08T23:59:00+01:00",
-   "finTxt": "Jusqu'au 8 déc. (environ)",
-   "nouveau": true,
-   "desc": "Version Premium d'un jeu d'action en ombres, gratuite à garder temporairement sur le Play Store.",
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "etapes": [
-    "Ouvre la page Play Store",
-    "Installe (0 €)"
-   ],
-   "fiabilite": "Play Store officiel",
-   "lien": "https://play.google.com/store/apps/details?id=com.avalar.athree.epl.gp",
-   "source": "https://www.appsapk.com/paid-games-free-today-maya-dec-1-2026/",
-   "avis": "Bonus mobile sans risque."
-  },
-  {
-   "id": "stickmanmaster",
-   "acces": "direct",
-   "cat": "jeu",
-   "titre": "Stickman Master Premium (Android)",
-   "plateforme": "android",
-   "via": "Google Play",
-   "genre": "Action",
-   "tags": [
-    "Solo",
-    "Mobile"
-   ],
-   "rarete": "com",
-   "gratuit": true,
-   "prix": "1,99 €",
-   "fin": "2026-12-15T23:59:00+01:00",
-   "finTxt": "Jusqu'au 15 déc. (environ)",
-   "nouveau": true,
-   "desc": "Version Premium (sans pub) d'un jeu d'action stickman, normalement payante, gratuite à garder sur le Play Store.",
-   "conditions": "",
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 € avant d'installer"
-   ],
-   "etapes": [
-    "Ouvre la page Play Store",
-    "Installe (0 €)"
-   ],
-   "fiabilite": "Play Store officiel",
-   "lien": "https://play.google.com/store/apps/details?id=com.unimob.stickman.master.shadow.premium",
-   "source": "https://www.appsapk.com/paid-games-free-today-maya-dec-1-2026/",
-   "avis": "Petit jeu mobile sympa, à prendre puisqu'il reste dans ta bibliothèque."
-  },
-  {
-   "id": "steamf2p-dec1",
-   "acces": "direct",
-   "cat": "jeu",
-   "titre": "Nouveaux gratuits Steam : NAQOO: BOLTFIRE, Smashboom, Elementys, Crownfront",
-   "plateforme": "steam",
-   "via": "",
-   "genre": "Arena shooter / Action multi",
-   "tags": [
-    "Multijoueur",
-    "Gratuit",
-    "FPS"
-   ],
-   "rarete": "com",
-   "gratuit": true,
-   "prix": "0 €",
-   "fin": null,
-   "finTxt": "Gratuit en permanence",
-   "nouveau": true,
-   "desc": "4 jeux sortis gratuits sur Steam début décembre : NAQOO: BOLTFIRE (arène laser 2-4 joueurs en local, décor destructible), Smashboom (action 3D en ligne basée sur feintes et renvois de projectiles), Elementys (RPG pixel en ligne), Crownfront (stratégie au tour par tour solo).",
-   "conditions": "Elementys demande un compte Elementys en plus.",
-   "pieges": [
-    "Free-to-play : boutiques en jeu possibles"
-   ],
-   "etapes": [
-    "Ouvre la page Steam",
-    "Clique sur Jouer / Ajouter à la bibliothèque"
-   ],
-   "fiabilite": "Officiel (Steam)",
-   "lien": "https://store.steampowered.com/app/5238090/",
-   "source": "https://www.ubergizmo.com/2026/12/steam-december-free-pc-games/",
-   "avis": "Smashboom et BOLTFIRE sont les plus intéressants pour un fan de multi ; les autres liens : app 4859520 (Smashboom), 5300300 (Elementys), 4914650 (Crownfront)."
-  },
-  {
-   "via": "",
-   "tags": [
-    "Solo",
+    "Mobile",
     "À garder"
    ],
-   "pieges": [
-    "Vérifie que le prix affiché est bien 0 $"
-   ],
-   "conditions": "",
-   "nouveau": false,
-   "id": "outbreakbreaker",
-   "cat": "jeu",
-   "titre": "OUTBREAK BREAKER",
-   "plateforme": "itch",
-   "genre": "Action / boss rush",
    "acces": "direct",
    "rarete": "com",
    "gratuit": true,
-   "prix": "3,99 $",
-   "fin": "2026-12-02T23:59:00+01:00",
-   "finTxt": "Jusqu'au 2 déc. environ",
-   "desc": "Jeu d'action indé : nettoie l'épidémie, bats le boss et développe ta recherche. À 100 % de réduction sur itch.io.",
-   "etapes": [
-    "Ouvre la page itch.io",
-    "« Download Now » / « Buy Now » à 0 $",
-    "« No thanks, just take me to the downloads »"
+   "prix": "3,75 $",
+   "fin": null,
+   "finTxt": "Durée limitée (quelques jours)",
+   "nouveau": true,
+   "desc": "Jeu d'action premium normalement payant, gratuit pour quelques jours.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
    ],
-   "fiabilite": "Site connu (GamerPower)",
-   "lien": "https://hallangmallang.itch.io/outbreak-breaker",
-   "source": "https://drophunter.app/free-games",
-   "avis": "Petit jeu d'action gratuit, ça se prend."
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable (9to5Toys 2 déc.)",
+   "lien": "https://play.google.com/store/apps/details?id=com.workuniverse.cursedarsenal",
+   "source": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+   "avis": "Gratuit à garder sur ton téléphone, prends-le même si tu n'y joues pas tout de suite."
+  },
+  {
+   "id": "frontlinegrid",
+   "cat": "jeu",
+   "titre": "FrontlineGrid (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Stratégie",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "1 $",
+   "fin": null,
+   "finTxt": "Durée limitée (quelques jours)",
+   "nouveau": true,
+   "desc": "Petit jeu de stratégie militaire premium, gratuit pour quelques jours.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable (9to5Toys 2 déc.)",
+   "lien": "https://play.google.com/store/apps/details?id=com.thunderingsky.frontlinegrid",
+   "source": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+   "avis": "Gratuit à garder sur ton téléphone, prends-le même si tu n'y joues pas tout de suite."
+  },
+  {
+   "id": "blastik",
+   "cat": "jeu",
+   "titre": "Blastik (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Arcade",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "1 $",
+   "fin": null,
+   "finTxt": "Durée limitée (quelques jours)",
+   "nouveau": true,
+   "desc": "Jeu d'arcade premium normalement payant, offert quelques jours.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable (9to5Toys 2 déc.)",
+   "lien": "https://play.google.com/store/apps/details?id=com.gametribe.blastik",
+   "source": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+   "avis": "Gratuit à garder sur ton téléphone, prends-le même si tu n'y joues pas tout de suite."
+  },
+  {
+   "id": "dungeonmerge",
+   "cat": "jeu",
+   "titre": "Dungeon Merge! (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Puzzle / donjon",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "0,50 $",
+   "fin": null,
+   "finTxt": "Durée limitée (quelques jours)",
+   "nouveau": true,
+   "desc": "Jeu de fusion façon donjon, version payante offerte.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable (9to5Toys 2 déc.)",
+   "lien": "https://play.google.com/store/apps/details?id=com.brilbox.dungeonmerge",
+   "source": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+   "avis": "Gratuit à garder sur ton téléphone, prends-le même si tu n'y joues pas tout de suite."
+  },
+  {
+   "id": "barnardsstar",
+   "cat": "jeu",
+   "titre": "Barnard's Star (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Aventure SF",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "4 $",
+   "fin": null,
+   "finTxt": "Durée limitée (quelques jours)",
+   "nouveau": true,
+   "desc": "Jeu d'aventure de science-fiction normalement à 4 $, gratuit quelques jours.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable (9to5Toys 2 déc.)",
+   "lien": "https://play.google.com/store/apps/details?id=games.pollywog.barnardsstar",
+   "source": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+   "avis": "Gratuit à garder sur ton téléphone, prends-le même si tu n'y joues pas tout de suite."
+  },
+  {
+   "id": "survivalislandevolve",
+   "cat": "jeu",
+   "titre": "Survival Island: Evolve Pro (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Survie",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "0,50 $",
+   "fin": null,
+   "finTxt": "Durée limitée (quelques jours)",
+   "nouveau": true,
+   "desc": "Jeu de survie sur île, version Pro sans pub offerte.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable (9to5Toys 2 déc.)",
+   "lien": "https://play.google.com/store/apps/details?id=com.pgstudio.survival.evo.pro",
+   "source": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+   "avis": "Gratuit à garder sur ton téléphone, prends-le même si tu n'y joues pas tout de suite."
+  },
+  {
+   "id": "trainsimmetro",
+   "cat": "jeu",
+   "titre": "Train Simulator: Metro 3D Pro (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Simulation",
+   "tags": [
+    "Mobile",
+    "À garder"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "1 $",
+   "fin": null,
+   "finTxt": "Durée limitée (quelques jours)",
+   "nouveau": true,
+   "desc": "Simulateur de métro 3D, version Pro offerte.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Appuie sur « Installer » (affiché 0 €)",
+    "Le jeu reste dans ta bibliothèque Play"
+   ],
+   "fiabilite": "Fiable (9to5Toys 2 déc.)",
+   "lien": "https://play.google.com/store/apps/details?id=com.notfoundgames.subway.pro",
+   "source": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+   "avis": "Gratuit à garder sur ton téléphone, prends-le même si tu n'y joues pas tout de suite."
+  },
+  {
+   "id": "packsdec3",
+   "cat": "pack",
+   "titre": "Nouveaux packs : WoT Blitz Welcome Bundle, Everwind AW-51, Kettlebell, Idle Champions Lae'zel, Without a Hitch…",
+   "plateforme": "autre",
+   "via": "",
+   "genre": "Packs / DLC",
+   "tags": [
+    "Packs"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "",
+   "fin": null,
+   "finTxt": "Tant qu'il reste des clés",
+   "nouveau": true,
+   "desc": "Nouveaux packs gratuits : World of Tanks Blitz Welcome Bundle (Steam), Everwind AW-51 Pack (Steam), Kettlebell Inferno Hotel Afterimage Effect, Fantasy Grounds Dice Pack, Idle Champions Lae'zel, chapeau UFO de Without a Hitch.",
+   "conditions": "Certains passent par Alienware Arena (compte gratuit).",
+   "pieges": [],
+   "etapes": [
+    "Ouvre la liste",
+    "Choisis le pack",
+    "Récupère la clé et active-la"
+   ],
+   "fiabilite": "Fiable (GamerPower)",
+   "lien": "https://www.gamerpower.com/all/free-dlc",
+   "source": "https://www.gamerpower.com/all/free-dlc",
+   "avis": "Seulement si tu joues à l'un de ces jeux ; WoT Blitz est le plus intéressant."
+  },
+  {
+   "id": "steamf2p-dec2",
+   "cat": "jeu",
+   "titre": "Nouveaux gratuits Steam : Treeworld: Sky Haven, Abyss Floors, Operator",
+   "plateforme": "steam",
+   "via": "",
+   "genre": "Idle / MMO / gestion",
+   "tags": [
+    "Nouveau F2P"
+   ],
+   "acces": "direct",
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "Gratuit",
+   "fin": null,
+   "finTxt": "Permanent",
+   "nouveau": true,
+   "desc": "Trois nouveaux jeux gratuits sur Steam : un RPG idle cosy, un MMORPG semi-idle et un jeu de gestion d'ascenseur.",
+   "conditions": "",
+   "pieges": [],
+   "etapes": [
+    "Cherche le jeu sur Steam",
+    "« Jouer »"
+   ],
+   "fiabilite": "ScreenRant (2 déc.)",
+   "lien": "https://store.steampowered.com/search/?term=Abyss%20Floors",
+   "source": "https://screenrant.com/steam-free-games-play-december-2-2026/",
+   "avis": "Rien d'indispensable pour un fan de FPS."
   },
   {
    "id": "firestonepack",
@@ -1299,7 +1526,7 @@
    "nouveau": false,
    "id": "itch-nov30",
    "cat": "jeu",
-   "titre": "Autres gratuits itch.io : Lonely in the Winter (jusqu'au 6 déc.), Tim-Tim 2 (fin ce soir)",
+   "titre": "Autre gratuit itch.io : Lonely in the Winter (jusqu'au 6 déc.)",
    "plateforme": "itch",
    "genre": "Indés",
    "acces": "direct",
@@ -1307,17 +1534,48 @@
    "gratuit": true,
    "prix": "3–10 $",
    "fin": "2026-12-06T23:59:00+01:00",
-   "finTxt": "Boots Quest DX : aujourd'hui ; Tim-Tim 2 : 2 déc. ; Lonely in the Winter : 6 déc.",
-   "desc": "Trois petits jeux indés à 100 % de réduction sur itch.io : Tim-Tim 2: The Almighty Gnome, Lonely in the Winter et Boots Quest DX (9,99 $, dernier jour).",
+   "finTxt": "Jusqu'au 6 déc.",
+   "desc": "Petit jeu indé à 100 % de réduction sur itch.io (2,99 $).",
    "etapes": [
-    "Ouvre la page de Tim-Tim 2",
-    "« Download Now » à 0 $",
-    "Fais pareil pour les deux autres (pages itch.io de soyer et discountrealms)"
+    "Ouvre la page itch.io",
+    "« Download Now » à 0 $"
    ],
    "fiabilite": "Site connu (GamerPower)",
    "lien": "https://soyer.itch.io/lonely-in-the-winter",
    "source": "https://www.gamerpower.com/all/free-games",
    "avis": "Petits bonus pour ta bibliothèque itch, rien d'indispensable."
+  },
+  {
+   "id": "avalarpremium",
+   "acces": "direct",
+   "cat": "jeu",
+   "titre": "Avalar: Shadow War Premium (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Action RPG",
+   "tags": [
+    "Solo",
+    "Mobile"
+   ],
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "0,99 €",
+   "fin": "2026-12-08T23:59:00+01:00",
+   "finTxt": "Jusqu'au 8 déc. (environ)",
+   "nouveau": false,
+   "desc": "Version Premium d'un jeu d'action en ombres, gratuite à garder temporairement sur le Play Store.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Installe (0 €)"
+   ],
+   "fiabilite": "Play Store officiel",
+   "lien": "https://play.google.com/store/apps/details?id=com.avalar.athree.epl.gp",
+   "source": "https://www.appsapk.com/paid-games-free-today-maya-dec-1-2026/",
+   "avis": "Bonus mobile sans risque."
   },
   {
    "cat": "jeu",
@@ -1381,6 +1639,38 @@
    ],
    "lien": "https://www.gamerpower.com/open/the-sims-4-free-maker-packs",
    "avis": "Hors de tes genres, mais gratuit."
+  },
+  {
+   "id": "stickmanmaster",
+   "acces": "direct",
+   "cat": "jeu",
+   "titre": "Stickman Master Premium (Android)",
+   "plateforme": "android",
+   "via": "Google Play",
+   "genre": "Action",
+   "tags": [
+    "Solo",
+    "Mobile"
+   ],
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "1,99 €",
+   "fin": "2026-12-15T23:59:00+01:00",
+   "finTxt": "Jusqu'au 15 déc. (environ)",
+   "nouveau": false,
+   "desc": "Version Premium (sans pub) d'un jeu d'action stickman, normalement payante, gratuite à garder sur le Play Store.",
+   "conditions": "",
+   "pieges": [
+    "Vérifie que le prix affiché est bien 0 € avant d'installer"
+   ],
+   "etapes": [
+    "Ouvre la page Play Store",
+    "Installe (0 €)"
+   ],
+   "fiabilite": "Play Store officiel",
+   "lien": "https://play.google.com/store/apps/details?id=com.unimob.stickman.master.shadow.premium",
+   "source": "https://www.appsapk.com/paid-games-free-today-maya-dec-1-2026/",
+   "avis": "Petit jeu mobile sympa, à prendre puisqu'il reste dans ta bibliothèque."
   },
   {
    "via": "",
@@ -1476,6 +1766,39 @@
    "emoji": "",
    "id": "dbd100k",
    "titre": "Dead by Daylight – 100 000 Bloodpoints"
+  },
+  {
+   "id": "steamf2p-dec1",
+   "acces": "direct",
+   "cat": "jeu",
+   "titre": "Nouveaux gratuits Steam : NAQOO: BOLTFIRE, Smashboom, Elementys, Crownfront",
+   "plateforme": "steam",
+   "via": "",
+   "genre": "Arena shooter / Action multi",
+   "tags": [
+    "Multijoueur",
+    "Gratuit",
+    "FPS"
+   ],
+   "rarete": "com",
+   "gratuit": true,
+   "prix": "0 €",
+   "fin": null,
+   "finTxt": "Gratuit en permanence",
+   "nouveau": false,
+   "desc": "4 jeux sortis gratuits sur Steam début décembre : NAQOO: BOLTFIRE (arène laser 2-4 joueurs en local, décor destructible), Smashboom (action 3D en ligne basée sur feintes et renvois de projectiles), Elementys (RPG pixel en ligne), Crownfront (stratégie au tour par tour solo).",
+   "conditions": "Elementys demande un compte Elementys en plus.",
+   "pieges": [
+    "Free-to-play : boutiques en jeu possibles"
+   ],
+   "etapes": [
+    "Ouvre la page Steam",
+    "Clique sur Jouer / Ajouter à la bibliothèque"
+   ],
+   "fiabilite": "Officiel (Steam)",
+   "lien": "https://store.steampowered.com/app/5238090/",
+   "source": "https://www.ubergizmo.com/2026/12/steam-december-free-pc-games/",
+   "avis": "Smashboom et BOLTFIRE sont les plus intéressants pour un fan de multi ; les autres liens : app 4859520 (Smashboom), 5300300 (Elementys), 4914650 (Crownfront)."
   },
   {
    "id": "religioninc2",
@@ -2898,14 +3221,14 @@
     "« Jouer »"
    ],
    "fiabilite": "Nouveau F2P",
-   "lien": "https://80.lv/articles/explore-a-decaying-megastructure-photograph-strange-plants-in-this-free-surreal-game",
+   "lien": "https://store.steampowered.com/app/5190580/HELENA_Cloud_District/",
    "avis": "Pour une petite session atmosphérique, et l'ambiance 3D vaut le détour si tu aimes la modélisation.",
    "emoji": "",
    "genre": "Exploration surréaliste · photo · horreur",
    "tags": [
     "Nouveau F2P"
    ],
-   "source": ""
+   "source": "https://80.lv/articles/explore-a-decaying-megastructure-photograph-strange-plants-in-this-free-surreal-game"
   },
   {
    "id": "fear2reborn",
@@ -4534,7 +4857,7 @@
   {
    "id": "primeautres",
    "cat": "jeu",
-   "titre": "Autres jeux Prime (Squirrel with a Gun, Caravan SandWitch, Arcadia Fallen, Warbreeds ; KIBORG et Trash Goblin finissent ce soir)",
+   "titre": "Autres jeux Prime (Squirrel with a Gun, Caravan SandWitch, Arcadia Fallen, Warbreeds)",
    "plateforme": "prime",
    "via": "Amazon Luna",
    "rarete": "rar",
@@ -4542,9 +4865,9 @@
    "gratuit": false,
    "prix": "15–40 €",
    "fin": "2027-01-08T23:59:00+01:00",
-   "finTxt": "KIBORG et Trash Goblin finissent le 2 déc.",
+   "finTxt": "Squirrel with a Gun : 9 déc. ; Caravan SandWitch : 16 déc. ; Arcadia Fallen : 28 déc. ; Warbreeds : 8 janv.",
    "nouveau": false,
-   "desc": "Avec Prime : KIBORG et Trash Goblin (jusqu'au 2 déc.), Squirrel with a Gun (9 déc.), Caravan SandWitch (16 déc.), Arcadia Fallen (28 déc.), Warbreeds sur GOG (8 janv.). Pas encore de jeux de décembre annoncés.",
+   "desc": "Avec Prime : Squirrel with a Gun (9 déc.), Caravan SandWitch (16 déc.), Arcadia Fallen (28 déc.), Warbreeds sur GOG (8 janv.).",
    "conditions": "Abonnement Amazon Prime déjà actif.",
    "pieges": [
     "Certains passent par l'appli Amazon Games"
@@ -4553,9 +4876,9 @@
     "luna.amazon.com/claims",
     "Réclame chaque jeu"
    ],
-   "fiabilite": "Confirmé (NerdZap 29 nov.)",
+   "fiabilite": "Confirmé (NerdZap 3 déc.)",
    "lien": "https://luna.amazon.com/claims/home",
-   "avis": "Prends KIBORG (action/roguelite) avant le 2 déc.",
+   "avis": "Squirrel with a Gun (écureuil armé, délirant) en premier, il part le 9 déc.",
    "emoji": "",
    "genre": "Divers",
    "tags": [
