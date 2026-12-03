@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T13:43:21+01:00",
+ "maj": "2026-12-03T13:10:59+01:00",
  "offres": [
   {
    "acces": "direct",
@@ -38,7 +38,7 @@
    "avis": "Un sérum de luxe à 0 €, 1 minute de formulaire : fonce.",
    "emoji": "🧴",
    "fiabilite": "Page officielle Sephora vérifiée le 02/12 : formulaire actif (bouton « JE REÇOIS mon échantillon offert »), pas de date de fin affichée",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "acces": "direct",
@@ -75,7 +75,7 @@
    "avis": "Galénic c'est du soin de pharmacie haut de gamme. Si le formulaire est encore ouvert, c'est un joli petit cadeau (même à offrir).",
    "emoji": "✨",
    "fiabilite": "Relayé par franceechantillonsgratuits le 03/10/2026 ; page officielle Galénic pas accessible depuis mon outil le 02/12 : statut non confirmé",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "purina-one-protein-extra-chat-wamiz",
@@ -233,7 +233,7 @@
    "avis": "Sympa si tu aimes bricoler ou pour des idées de déco de Noël maison. Plein d'idées DIY sans rien dépenser.",
    "emoji": "✂️",
    "fiabilite": "Relayé par franceechantillonsgratuits (03/10/2026) et echantillonsclub ; page officielle 10doigts.fr pas accessible depuis mon outil le 02/12 : stock non confirmé",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "always-discreet-ech",
@@ -535,7 +535,7 @@
    "avis": "Un petit magazine de recettes gratuit dans ta boîte aux lettres. Bonus : plein d'idées de plats pas chers à base de patates.",
    "emoji": "🥔",
    "fiabilite": "Lien du formulaire donné par bonsplansmania (article d'octobre 2026) et echantillonsclub (09/10/2026) ; formulaire pas ouvrable depuis mon outil le 02/12",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "coloplast-brava-deo-lubrifiant",
@@ -572,7 +572,7 @@
    "emoji": "🩺",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "coloplast-brava-retrait-adhesif",
@@ -609,7 +609,7 @@
    "emoji": "🩺",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "coloplast-conveen-etui-penien",
@@ -646,7 +646,7 @@
    "emoji": "🩺",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "coloplast-speedicath-compact-eve",
@@ -682,7 +682,7 @@
    "emoji": "🩺",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "convatec-echantillons-stomie",
@@ -719,7 +719,7 @@
    "emoji": "🩺",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "bbraun-echantillons-stomie",
@@ -756,7 +756,7 @@
    "emoji": "🩺",
    "fiabilite": "Page officielle vérifiée le 02/12 (le mode d'envoi est confirmé par l'équipe au rappel)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "coloplast-sensura-mio-poches",
@@ -792,7 +792,7 @@
    "emoji": "🩺",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "coloplast-speedicath-hommes",
@@ -828,7 +828,7 @@
    "emoji": "🩺",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "coloplast-luja-femme",
@@ -864,7 +864,7 @@
    "emoji": "🩺",
    "fiabilite": "Listée sur la page officielle des échantillons de sondes Coloplast, vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "moo-cartes-visite-echantillons",
@@ -904,7 +904,7 @@
    "emoji": "📇",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "livre": true,
@@ -1894,45 +1894,7 @@
    "source": "https://malwaretips.com/forums/giveaways-promotions-and-contests.75/",
    "avis": "Le plus gros paquet de logiciels gratuits du moment : prends au moins Ashampoo Snap et Backup Pro.",
    "fiabilite": "Page officielle WinXDVD vérifiée le 02/12",
-   "nouveau": true
-  },
-  {
-   "acces": "direct",
-   "rayon": "applis",
-   "type": "cadeau",
-   "gratuit": true,
-   "cout": "0 €",
-   "coutNum": 0,
-   "sansCarte": true,
-   "contenu": [
-    "Compresseur audio KAMI",
-    "VST3, AU, AAX",
-    "Windows et Mac"
-   ],
-   "pieges": [
-    "Gratuit seulement les 2 premières semaines après la sortie (vers le 2 déc.)",
-    "Ensuite 39 $"
-   ],
-   "etapes": [
-    "Ouvre la page KAMI chez fedDSP",
-    "Ajoute-le au panier à 0",
-    "Crée ton compte et télécharge"
-   ],
-   "fin": "2026-12-02T23:59:00+01:00",
-   "nouveau": false,
-   "conditions": "",
-   "id": "plugin-feddsp-kami",
-   "titre": "fedDSP KAMI : compresseur offert (au lieu de 39 $)",
-   "rarete": "rar",
-   "emoji": "🎚️",
-   "qty": "1 plugin",
-   "finTxt": "Jusqu'au 2 déc. environ",
-   "desc": "Nouveau compresseur de fedDSP, gratuit pendant les 2 semaines suivant sa sortie, puis 39 $.",
-   "lien": "https://feddsp.com/products/kami/",
-   "source": "https://thebeatcommunity.com/?p=110103",
-   "avis": "Si tu fais du son, prends-le maintenant : il passera payant début décembre.",
-   "fiabilite": "The Beat Community (18 nov.) + Bedroom Producers Blog (MAJ 23 nov.), vérifié le 24/11",
-   "livre": false
+   "nouveau": false
   },
   {
    "acces": "direct",
@@ -3145,7 +3107,7 @@
    "source": "https://www.elementsofai.fr/",
    "avis": "Facile, en français, et le certificat fait bien sur un CV.",
    "fiabilite": "Site officiel vérifié le 02/12",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "livre": false,
@@ -3183,7 +3145,7 @@
    "source": "https://cs50.harvard.edu/x/certificate/",
    "avis": "Un des meilleurs cours de code au monde, et le certificat ne coûte rien (seul celui d'edX est payant).",
    "fiabilite": "Page officielle CS50 vérifiée le 02/12",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "livre": false,
@@ -3221,7 +3183,7 @@
    "source": "https://skillsbuild.org/fr",
    "avis": "Bien pour booster ton CV gratuitement.",
    "fiabilite": "Site officiel IBM SkillsBuild vérifié le 02/12",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "pc-vovsoft-directory-monitor",
@@ -6145,7 +6107,7 @@
    "resilierLe": null,
    "resilierTxt": "juste après l'expédition, avant le prélèvement suivant",
    "resilier": "Dans ton espace client Glowria (lien « Résilier » en bas de page), possible dès que ta commande est expédiée.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "contenu": [
@@ -6327,7 +6289,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-renault5-n1",
@@ -6372,7 +6334,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-citroen-sm-n1",
@@ -6417,7 +6379,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-julesverne-n1",
@@ -6462,7 +6424,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-disney-platine-n1",
@@ -6507,7 +6469,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-warhammer-combat-patrol-n1",
@@ -6552,7 +6514,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-recettes-grand-mere-n1",
@@ -6597,7 +6559,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-banquet-asterix-n1",
@@ -6642,7 +6604,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-disney-romans-n1",
@@ -6687,7 +6649,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-gaston-n1",
@@ -6731,7 +6693,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-marvel-origines-n1",
@@ -6776,7 +6738,7 @@
    "resilierLe": null,
    "resilierTxt": "dès réception du 1er colis, avant l'envoi du 2e",
    "resilier": "Depuis ton compte sur hachette-collections.com, par téléphone ou par courrier, possible dès le 1er envoi ; tu gardes ce que tu as reçu.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "gratuit": false,
@@ -7231,7 +7193,7 @@
    "resilierLe": null,
    "resilierTxt": "avant le prélèvement de janvier",
    "resilier": "Dans ton compte Blissim, rubrique abonnement : résiliable à tout instant.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "gratuit": false,
@@ -8018,7 +7980,7 @@
    "avis": "Seulement si tu as un bébé dans l'entourage, et pense à couper l'abonnement direct.",
    "emoji": "👶",
    "fiabilite": "Relayé par echantillonsclub (24/09/2026) ; page Joone pas accessible depuis mon outil le 02/12",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "lespetitsculottes-kit-essai",
@@ -8765,7 +8727,7 @@
    "emoji": "🍼",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "cruz",
@@ -9468,7 +9430,7 @@
    "resilierLe": "2026-12-31T23:59:00+01:00",
    "resilierTxt": "avant le 31 déc.",
    "resilier": "Dans Réglages > ton nom > Abonnements (iPhone) ou dans l'appli Apple Music sur Android, choisis Annuler.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "livre": false,
@@ -9511,7 +9473,7 @@
    "resilierLe": "2026-12-31T23:59:00+01:00",
    "resilierTxt": "avant le 31 déc.",
    "resilier": "Dans Canva : Paramètres > Facturation et forfaits > Annuler l'abonnement.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "livre": false,
@@ -9554,7 +9516,7 @@
    "resilierLe": "2026-12-31T23:59:00+01:00",
    "resilierTxt": "avant le 31 déc.",
    "resilier": "Sur account.microsoft.com/services, choisis Gérer puis Annuler l'abonnement.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "livre": false,
@@ -9597,7 +9559,7 @@
    "resilierLe": "2026-12-08T23:59:00+01:00",
    "resilierTxt": "avant le 8 déc.",
    "resilier": "Dans ton compte Crunchyroll > Abonnement > Annuler (ou via Google Play/App Store si tu t'es abonné là).",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "livre": false,
@@ -9639,7 +9601,7 @@
    "resilierLe": "2027-01-31T23:59:00+01:00",
    "resilierTxt": "avant le 31 janv.",
    "resilier": "Dans ton compte Cafeyn (site ou appli) > Mon abonnement > Résilier.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "livre": false,
@@ -9681,7 +9643,7 @@
    "resilierLe": "2026-12-15T23:59:00+01:00",
    "resilierTxt": "avant le 15 déc.",
    "resilier": "Dans ton compte Headspace (ou Réglages Google Play/App Store) > Abonnement > Annuler.",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "nextory-essai-30j",
@@ -10955,7 +10917,7 @@
    "emoji": "🐱",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "nouveau": false,
@@ -11583,45 +11545,6 @@
    "emoji": "💄",
    "fiabilite": "page officielle lue le 25/11 (frais d'envoi non précisés)",
    "nouveau": false
-  },
-  {
-   "acces": "pascher",
-   "livre": false,
-   "rayon": "abo",
-   "type": "promo",
-   "rarete": "epi",
-   "gratuit": false,
-   "cout": "4 € pour 4 mois",
-   "coutNum": 4,
-   "sansCarte": false,
-   "qty": "4 mois de Deezer Premium",
-   "contenu": [
-    "Deezer Premium individuel : musique sans pub, hors ligne, sauts illimités",
-    "4 mois à 1 €/mois au lieu de 11,99 €"
-   ],
-   "pieges": [
-    "Réservé à ceux qui n'ont JAMAIS eu d'essai, de promo ou d'abonnement payant Deezer",
-    "Passe à 11,99 €/mois après 4 mois si tu ne résilies pas (résilie au moins 48 h avant)",
-    "Carte bancaire obligatoire"
-   ],
-   "etapes": [
-    "Ouvre la page des offres Deezer",
-    "Choisis Premium avec l'offre 1 € pendant 4 mois",
-    "Mets un rappel pour résilier avant la fin du 4e mois"
-   ],
-   "fin": "2026-12-02T23:59:00+01:00",
-   "finTxt": "Jusqu'au 2 déc.",
-   "nouveau": false,
-   "desc": "Deezer Premium à 1 € par mois pendant 4 mois, soit 4 € au lieu de 48 €.",
-   "conditions": "Nouveaux clients Deezer seulement, sans engagement.",
-   "lien": "https://www.deezer.com/fr/offers/premium",
-   "source": "https://www.clubic.com/bons-plans-639718-black-friday-deezer-premium-passe-a-1-par-mois-pendant-4-mois.html",
-   "avis": "Si tu n'as jamais eu Deezer : 4 mois de musique pour 4 €, c'est imbattable. Résilie fin mars.",
-   "emoji": "🎵",
-   "fiabilite": "Clubic (23/11) + Méga Bonnes Affaires",
-   "prix": "11,99 €/mois",
-   "id": "deezer-bf-1-euro-4-mois",
-   "titre": "Deezer Premium : 4 mois à 1 €/mois (Black Friday)"
   },
   {
    "id": "lio-1euro-dec",
@@ -12727,7 +12650,7 @@
    "emoji": "🖼️",
    "fiabilite": "Page officielle vérifiée le 02/12",
    "prix": "1 €",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "bolt-flixbus-flixfr26",
@@ -14137,83 +14060,6 @@
    "nouveau": false
   },
   {
-   "id": "sampleo-ducros-assaisonnements-tendance",
-   "acces": "selection",
-   "livre": true,
-   "rayon": "bouffe",
-   "type": "test",
-   "titre": "Assaisonnements Ducros « Tendance » offerts (500 ambassadeurs Sampleo)",
-   "rarete": "rar",
-   "gratuit": false,
-   "cout": "0 € si sélectionné",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "500 ambassadeurs",
-   "contenu": [
-    "Une sélection parmi les 7 nouveaux mélanges Ducros Tendance (Hot Honey, Smash Burger, BBQ Coréen…)"
-   ],
-   "pieges": [
-    "Ça ferme très vite : « Fin dans 1 jour » le 1er déc.",
-    "Sur sélection",
-    "Avis et partage de recettes demandés"
-   ],
-   "etapes": [
-    "Ouvre la campagne Ducros sur Sampleo",
-    "Connecte-toi ou crée un compte",
-    "Clique sur « Je candidate » et réponds au questionnaire"
-   ],
-   "fin": "2026-12-02T23:59:00+01:00",
-   "finTxt": "Clôture vers le 2 déc.",
-   "desc": "Sampleo cherche 500 ambassadeurs pour tester les nouveaux mélanges d'épices Ducros, envoyés chez toi.",
-   "conditions": "Compte Sampleo, candidature acceptée.",
-   "lien": "https://www.sampleo.com/fr/campaign/ducros",
-   "source": "https://bonsplansmania.fr/article/test-produit-sampleo-ducros-novembre-2026",
-   "avis": "Fonce aujourd'hui, ça ferme demain.",
-   "emoji": "🌶️",
-   "fiabilite": "Page Sampleo ouverte le 01/12/2026 : candidature ouverte",
-   "prix": "",
-   "nouveau": false
-  },
-  {
-   "acces": "selection",
-   "livre": true,
-   "type": "test",
-   "rarete": "rar",
-   "gratuit": false,
-   "cout": "0 € si choisi",
-   "coutNum": 0,
-   "sansCarte": true,
-   "nouveau": false,
-   "prix": "",
-   "fiabilite": "Formulaire Google de Vista Pets",
-   "id": "vista-pets-complement-chat",
-   "rayon": "animaux",
-   "titre": "Étude Vista Pets : complément pour chat offert à tester",
-   "qty": "1 complément (places non précisées)",
-   "contenu": [
-    "Complément alimentaire en pâte pour chat, à mélanger aux croquettes",
-    "Friandises pour chat envoyées après le test"
-   ],
-   "pieges": [
-    "Seulement si tu as un chat adulte en bonne santé",
-    "Il faut peser les restes de croquettes pendant 9 jours",
-    "Pré-inscription ≠ sélection"
-   ],
-   "etapes": [
-    "Ouvre le formulaire",
-    "Pré-inscris-toi avant le 2 déc.",
-    "Si choisi, fais le protocole de 9 jours avant le 27 déc."
-   ],
-   "fin": "2026-12-02T23:59:00+01:00",
-   "finTxt": "Jusqu'au 2 déc.",
-   "desc": "Un complément pour chat et des friandises envoyés aux foyers choisis pour une petite étude.",
-   "conditions": "Chat adulte (+12 mois), seul à manger dans sa gamelle, croquettes uniquement pendant l'étude.",
-   "lien": "https://docs.google.com/forms/d/e/1FAIpQLSeu0XcHkrHXl9iy39EpqHTNAXt2KiLBtvgV9nKaNAOlEYo1Jw/viewform",
-   "source": "https://bonsplansmania.fr/article/test-vista-pets-complement-alimentaire-chats-decembre-2026",
-   "avis": "Seulement si tu as un chat. Même organisme que l'étude croquettes déjà dans l'appli.",
-   "emoji": "🐱"
-  },
-  {
    "id": "crinex",
    "acces": "selection",
    "rayon": "hygiene",
@@ -15055,7 +14901,7 @@
    "emoji": "🧴",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "just-france-ambassadeur",
@@ -15093,7 +14939,7 @@
    "emoji": "🌿",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "algologie-testez-nos-produits",
@@ -15131,7 +14977,7 @@
    "emoji": "🌊",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "minimaliste-ambassadeurs",
@@ -15169,7 +15015,7 @@
    "emoji": "🫧",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "gum-smile-club",
@@ -15207,7 +15053,7 @@
    "emoji": "🪥",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "wamiz-tests-produits-animaux",
@@ -15245,7 +15091,7 @@
    "emoji": "🐶",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "testez-pour-nous-epanel",
@@ -15283,7 +15129,7 @@
    "emoji": "📋",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "easypara-club-testeurs",
@@ -15321,7 +15167,7 @@
    "emoji": "💊",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "inhaircare-ambassadeur",
@@ -15359,7 +15205,7 @@
    "emoji": "💇",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "nivea-test-avis",
@@ -15397,7 +15243,7 @@
    "emoji": "🔵",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "ibsa-care-ambassadeur",
@@ -15435,7 +15281,7 @@
    "emoji": "🩹",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "phytoceutic-ambassadeur",
@@ -15473,7 +15319,7 @@
    "emoji": "🌱",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "inebios-ambassadrices",
@@ -15511,7 +15357,7 @@
    "emoji": "🍃",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "dermeden-ambassadeurs",
@@ -15549,7 +15395,7 @@
    "emoji": "🧪",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "plab-beauty-ambassadeur",
@@ -15587,7 +15433,7 @@
    "emoji": "💄",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "topicrem-topifamily",
@@ -15625,7 +15471,7 @@
    "emoji": "🧴",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "isispharma-ambassadeur",
@@ -15663,7 +15509,7 @@
    "emoji": "🩺",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "collosol-campagnes",
@@ -15701,7 +15547,7 @@
    "emoji": "🫧",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "malab-ambassadeur",
@@ -15739,7 +15585,7 @@
    "emoji": "🧬",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "centifolia-ambassadeurs",
@@ -15777,7 +15623,7 @@
    "emoji": "🌼",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "cattier-crew",
@@ -15815,7 +15661,7 @@
    "emoji": "🍀",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "purobio-ambassadeurs",
@@ -15853,7 +15699,7 @@
    "emoji": "💋",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "marilou-bio-ambassadeur",
@@ -15891,7 +15737,7 @@
    "emoji": "🌸",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "eno-codexial-ambassadeur",
@@ -15929,7 +15775,7 @@
    "emoji": "🧴",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "blissim-communaute-testez",
@@ -15967,7 +15813,7 @@
    "emoji": "🎀",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "tryandreview-plateforme",
@@ -16005,7 +15851,7 @@
    "emoji": "🧪",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "trnd-plateforme",
@@ -16043,7 +15889,7 @@
    "emoji": "📦",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "sampleo-plateforme",
@@ -16081,7 +15927,7 @@
    "emoji": "🛍️",
    "fiabilite": "Programme décrit dans l'article Bons Plans Mania lu le 02/12 ; adresse officielle donnée par l'article ou sa redirection",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "boiron-stoplants-kids",
@@ -16828,7 +16674,7 @@
    "emoji": "🛒",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "carrefour-voyages-winter",
@@ -17096,7 +16942,7 @@
    "emoji": "🚲",
    "fiabilite": "Article Bons Plans Mania (règlement résumé) lu le 02/12 ; lien officiel obtenu par la redirection du site",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "nescafe-calendrier-avent-2026-dolce-gusto",
@@ -17136,7 +16982,7 @@
    "emoji": "☕",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "auchan-jeu-avent-2026-ps5-switch2",
@@ -17175,7 +17021,7 @@
    "emoji": "🎮",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil) ; règlement : jeu.auchan.fr/avent/Content/Pdf/reglement.html",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "rochas-calendrier-avent-2026-24-parfums",
@@ -17215,7 +17061,7 @@
    "emoji": "🌸",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "produit-en-bretagne-calendrier-avent-2026",
@@ -17252,7 +17098,7 @@
    "emoji": "🥞",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "leclerc-disney",
@@ -18199,7 +18045,7 @@
    "emoji": "🎁",
    "fiabilite": "Article Bons Plans Mania (règlement résumé) lu le 02/12 ; lien officiel obtenu par la redirection du site ; règlement Qualifio Nestlé",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "didier-jeunesse-calendrier-avent-2026",
@@ -18232,7 +18078,7 @@
    "emoji": "📖",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "but-calendrier-avent-2026",
@@ -18270,7 +18116,7 @@
    "emoji": "🛋️",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "intersport-calendrier-avent-2026-app",
@@ -18306,7 +18152,7 @@
    "emoji": "🏃",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "kiabi-calendrier-avent-2026",
@@ -18344,7 +18190,7 @@
    "emoji": "👕",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "mr-bricolage-calendrier-avent-2026",
@@ -18382,7 +18228,7 @@
    "emoji": "🔧",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil) ; règlement : storage.kimple.co (PDF)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "la-redoute-calendrier-avent-2026",
@@ -18420,7 +18266,7 @@
    "emoji": "🎄",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "v33-calendrier-avent-2026",
@@ -18458,7 +18304,7 @@
    "emoji": "🕯️",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "fleurance-nature-calendrier-avent-2026",
@@ -18498,7 +18344,7 @@
    "emoji": "🌿",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "routard-calendrier-avent-2026",
@@ -18535,7 +18381,7 @@
    "emoji": "🗺️",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "gouiran-beaute-calendrier-avent-2026",
@@ -18574,7 +18420,7 @@
    "emoji": "💇",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "besson-chaussures-calendrier-avent-2026",
@@ -18613,7 +18459,7 @@
    "emoji": "🍟",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "milleret-calendrier-avent-2026-jbl",
@@ -18651,7 +18497,7 @@
    "emoji": "🔊",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "fransat-calendrier-avent-2026",
@@ -18692,7 +18538,7 @@
    "emoji": "📺",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "speedy-jeu-noel-2026",
@@ -18733,7 +18579,7 @@
    "emoji": "🏎️",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "sergent-major-calendrier-avent-2026",
@@ -18768,7 +18614,7 @@
    "emoji": "🧸",
    "fiabilite": "Vu dans la liste de l'agrégateur le 02/12 ; lien officiel obtenu par redirection (règlement non relu)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "perles-and-co-calendrier-avent-2026",
@@ -18806,7 +18652,7 @@
    "emoji": "📿",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "illicado-grand-jeu-noel-2026",
@@ -18841,7 +18687,7 @@
    "emoji": "💳",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "bzb-calendrier-avent-2026",
@@ -18880,7 +18726,7 @@
    "emoji": "🧣",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "codes-rousseau-calendrier-avent-2026",
@@ -18920,7 +18766,7 @@
    "emoji": "🚗",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "idees-box-calendrier-avent-2026",
@@ -18958,7 +18804,7 @@
    "emoji": "📸",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "copmed-calendrier-avent-2026",
@@ -18995,7 +18841,7 @@
    "emoji": "💊",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "project-x-paris-calendrier-avent-2026",
@@ -19035,7 +18881,7 @@
    "emoji": "💸",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "whoppah-calendrier-avent-2026",
@@ -19072,7 +18918,7 @@
    "emoji": "🪑",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "point-s-calendrier-avent-2026",
@@ -19106,7 +18952,7 @@
    "emoji": "🎯",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "yelloh-village-calendrier-avent-2026",
@@ -19145,7 +18991,7 @@
    "emoji": "🏕️",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "des-hotels-des-iles-calendrier-avent-2026",
@@ -19182,7 +19028,7 @@
    "emoji": "🏝️",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "404-editions-concours-noel-2026",
@@ -19221,7 +19067,7 @@
    "emoji": "🕵️",
    "fiabilite": "Article Bons Plans Mania (règlement résumé) lu le 02/12 ; lien officiel obtenu par la redirection du site",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "carte-noire-gout-avent-2026",
@@ -19258,7 +19104,7 @@
    "emoji": "☕",
    "fiabilite": "Article Bons Plans Mania (règlement résumé) lu le 02/12 ; lien officiel obtenu par la redirection du site",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "hachette-calendrier-avent-livres-2026",
@@ -19294,7 +19140,7 @@
    "emoji": "📚",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "esthederm-calendrier-avent-2026",
@@ -19327,7 +19173,7 @@
    "emoji": "🧴",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "urban-comics-calendrier-avent-2026",
@@ -19361,7 +19207,7 @@
    "emoji": "🦇",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "4-pieds-carte-cadeau-500-noel-2026",
@@ -19398,7 +19244,7 @@
    "emoji": "🪑",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "gmf-calendrier-avent-2026",
@@ -19435,7 +19281,7 @@
    "emoji": "🛴",
    "fiabilite": "Article Bons Plans Mania (règlement résumé) lu le 02/12 ; lien officiel obtenu par la redirection du site ; lien = page règlement officielle (le lien direct du jeu n'a pas pu être lu)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "photobox-calendrier-avent-instagram-2026",
@@ -19474,7 +19320,7 @@
    "emoji": "📷",
    "fiabilite": "Conditions lues sur l'article (règlement Photobox cité) le 02/12 ; compte Instagram officiel @photoboxfr",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "voyagespirates-calendrier-avent-2026",
@@ -19513,7 +19359,7 @@
    "emoji": "✈️",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "ancel-cartes-cadeaux-kits-apero-dec-2026",
@@ -19547,7 +19393,7 @@
    "emoji": "🥨",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "aubert-noel-2026-17-jouets",
@@ -19582,7 +19428,7 @@
    "emoji": "🧸",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "afflelou-ephemere-un-an-lentilles-2026",
@@ -19620,7 +19466,7 @@
    "emoji": "👁️",
    "fiabilite": "Conditions lues sur l'article + règlement cité le 02/12 ; lien officiel obtenu par la redirection de l'agrégateur (page de la marque non chargée par mon outil)",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "gibsons-british-district-londres",
@@ -19658,7 +19504,7 @@
    "emoji": "🇬🇧",
    "fiabilite": "Article Bons Plans Mania (règlement résumé) lu le 02/12 ; lien officiel obtenu par la redirection du site",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "maison-verte-coffrets-labelleadresse",
@@ -19695,7 +19541,7 @@
    "emoji": "🧺",
    "fiabilite": "Article Bons Plans Mania (règlement résumé) lu le 02/12 ; lien officiel obtenu par la redirection du site",
    "prix": "",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "id": "aufeminin-colgate-max-white",
@@ -19733,45 +19579,7 @@
    "emoji": "🦷",
    "fiabilite": "Article Bons Plans Mania (règlement résumé) lu le 02/12 ; lien officiel obtenu par la redirection du site ; lien = page règlement officielle du jeu (formulaire sur le même site)",
    "prix": "",
-   "nouveau": true
-  },
-  {
-   "id": "fct-123cosme-pochette-velours",
-   "acces": "tirage",
-   "livre": true,
-   "rayon": "beaute",
-   "type": "test",
-   "titre": "Mini pochette en velours côtelé 123 Cosmé à gagner",
-   "rarete": "com",
-   "gratuit": false,
-   "cout": "0 € (si tu es tiré au sort)",
-   "coutNum": 0,
-   "sansCarte": true,
-   "qty": "12 exemplaires",
-   "contenu": [
-    "Mini pochette en velours côtelé 123 Cosmé (123 Cosmé)"
-   ],
-   "pieges": [
-    "Tirage au sort : peu d'exemplaires",
-    "Il faut être membre du site pour participer"
-   ],
-   "etapes": [
-    "Crée un compte gratuit sur Free Cosmetic Testing",
-    "Ouvre la page « Produits à tester »",
-    "Clique sur « Je veux tester ce produit ! » sous le produit",
-    "Si tu es tiré au sort, tu reçois le produit chez toi et tu donnes ton avis"
-   ],
-   "fin": "2026-12-02T23:59:00+01:00",
-   "finTxt": "Tirage le 2 déc. 2026",
-   "nouveau": false,
-   "desc": "Free Cosmetic Testing tire au sort 12 personnes qui reçoivent gratuitement ce produit 123 Cosmé chez elles, en échange d'un avis.",
-   "conditions": "Être membre (inscription gratuite) ; tirage au sort parmi les inscrits ; avis demandé après test.",
-   "lien": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
-   "source": "https://www.free-cosmetic-testing.com/fr/produit-a-tester",
-   "avis": "Inscris-toi une fois et coche plusieurs produits : ça ne coûte rien et ça multiplie tes chances.",
-   "emoji": "👝",
-   "fiabilite": "Page officielle Free Cosmetic Testing vérifié le 30/11",
-   "prix": ""
+   "nouveau": false
   },
   {
    "acces": "tirage",
